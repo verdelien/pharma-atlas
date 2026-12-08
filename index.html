@@ -80,6 +80,8 @@ main{position:relative;overflow:hidden;min-height:0}
 .years{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px 12px}
 .years input{flex:1;accent-color:var(--ink);min-width:80px}
 .years output{color:var(--ink);font-weight:600;min-width:2.6em;text-align:right}
+.years select{font:inherit;font-size:13px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:2px 4px;cursor:pointer}
+.years output{white-space:nowrap}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted)}
 .legend button{display:flex;align-items:center;gap:6px;background:none;border:0;padding:2px 0;cursor:pointer;color:inherit}
 .legend button[aria-pressed="false"]{opacity:.35}
@@ -330,7 +332,7 @@ dialog#howto .x{float:right}
       </div>
       <div class="overlay dock">
         <div class="snapnote" id="snap-note" hidden></div>
-        <label class="years">Signed by <input id="year" type="range" min="1977" max="2026" step="1" value="2026" aria-label="Show collaborations signed up to year"><output id="year-out">2026</output></label>
+        <div class="years"><select id="year-mode" aria-label="Time axis for the slider"><option value="deal">Signed by</option><option value="founded">Founded by</option><option value="root">Oldest roots by</option></select><input id="year" type="range" min="1977" max="2026" step="1" value="2026" aria-label="Show collaborations signed up to year"><output id="year-out">2026</output></div>
         <div class="legend" id="legend"></div>
       </div>
       <aside class="panel" id="panel" aria-live="polite">
@@ -443,8 +445,8 @@ dialog#howto .x{float:right}
 
         <h2>Products and loss of exclusivity</h2>
         <p>Phase 3 added profiles (founding year, headquarters, description, areas of strength) and FY2025 top-five products for the prototype companies. Product revenue comes from company FY2025 results announcements, 10-K / 20-F filings, and the FY2025 best-selling drug tables compiled by Drug Discovery &amp; Development from primary documents. The denominator for revenue share is the company's drug revenue; Merck and Novartis use the drug sales basis the companies disclose themselves, as stated on the card.</p>
-        <p>LOE (loss of exclusivity) is listed line by line by region and basis, for example US 2028 core patent expiry, EU patent plus SPC, and the generic launch date set by a patent settlement. A specific year is written only when the company discloses it explicitly or it is widely reported; otherwise it is marked "to be verified" (待核实), to be checked against 10-K patent tables in Phase 4. Revenue figures that cannot be verified are shown as "FY2025 to be verified", not estimated.</p>
-        <p>Profiles and product data for all 16 prototype companies have been added. Non-USD figures are converted at IRS 2025 average exchange rates (EUR 0.886, GBP 0.759, DKK 6.617 per US dollar), consistent with the Top 100 ranking basis, and the cards keep the original-currency amounts. Novo Nordisk's insulins and Gilead's liver disease and cell therapy are listed as product groups; Regeneron lists its own revenue basis, with Dupixent counted as collaboration revenue. Daiichi Sankyo's fiscal year ends March 2026, and its per-product figures have not yet been verified.</p>
+        <p>LOE (loss of exclusivity) is listed line by line by region and basis, for example US 2028 core patent expiry, EU patent plus SPC, and the generic launch date set by a patent settlement. A specific year is written only when the company discloses it explicitly or it is widely reported; otherwise it is marked "to be verified" (待核实). The later verification passes are described under LOE verification below. Revenue figures that cannot be verified are shown as "FY2025 to be verified", not estimated.</p>
+        <p>Profiles and product data for all 16 prototype companies have been added. Non-USD figures are converted at IRS 2025 average exchange rates (EUR 0.886, GBP 0.759, DKK 6.617 per US dollar), consistent with the Top 100 ranking basis, and the cards keep the original-currency amounts. Novo Nordisk's insulins and Gilead's liver disease and cell therapy are listed as product groups; Regeneron lists its own revenue basis, with Dupixent counted as collaboration revenue. Daiichi Sankyo's fiscal year ends March 2026; its per-product figures were verified in the November 2026 pass.</p>
 
         <h2>Historical Top 100 (Phase 9)</h2>
         <p>With <b>Historical Top 100</b> on, the time slider also decides which ranking snapshot is shown: 2000, 2005, 2010, 2015, 2020, 2025, taking the nearest one not later than the selected year. Only companies verifiable in that snapshot's source appear; companies that dropped off the list or are not covered by the source disappear from the graph. Acquired historical companies (Aventis, Pharmacia, Wyeth, Schering-Plough) appear as normal solid nodes in the years when they were still independent and listed, with node size based on that year's revenue. Collaboration lines show only collaborations where both ends are on the list that year and the signing year is not later than the selected year. Roll-up is switched off automatically in this mode.</p>
@@ -457,7 +459,7 @@ dialog#howto .x{float:right}
         <h2>LOE verification (Phase 10)</h2>
         <p>After the November 2026 passes, 13 of 379 product rows still show "to be verified" (待核实) for at least one region, mostly segment-level rows at private companies or companies that publish no product-level dates. Verified data come from companies' own filings: the 10-K / 20-F of Lilly, Amgen, Gilead, Regeneron, Biogen, Vertex, BMS, Teva, Incyte, Alnylam, Neurocrine, Jazz, United Therapeutics, Alkermes, BeOne, BioMarin, argenx, Bausch, Sarepta and Organon (plus Entyvio in Takeda's 20-F), and J&amp;J's published US patent table. Note: for Orencia, Xywav, Epidiolex, Vyvgart and others only regulatory exclusivity periods or "expected" years are given, which is not the same as patent expiry; the us field (which drives the timeline) is filled only when there is a clear US year (including the earliest post-settlement generic entry date).</p>
         <p><b>November 2026 verification pass</b>: 55 previously unverified FY2025 product revenues and 8 LOE dates were checked against company filings and results releases (each now links to its source with ↗), and top products were added for 14 companies that had none (mostly Indian generics makers, which usually report revenue only by region, so their product revenue is left blank). A second pass (patent settlements, launched generics, FDA Orange/Purple Book, partner filings and Japanese re-examination periods) then dated 75 of the 91 rows still open; each note says which kind of date it is (patent expiry, exclusivity end or actual generic launch), and these are not the same thing. 16 rows remain unverified, mostly at private companies that publish no product-level data. On 18 November 2026 every pipeline item's phase and next milestone was rechecked against the company's latest pipeline page, blank fields were filled where a source states them, and approved or discontinued items were removed. These updates live in <code>prodfix.js</code>, generated from <code>research/prod/</code>.</p>
-        <p>Still unverified: AstraZeneca, Roche, Novartis (except Entresto), GSK, Sanofi, Takeda, Bayer, Daiichi, BI, Astellas, UCB, Otsuka and most Japanese and European companies. The reason is that these companies' annual reports disclose patent years only in the truncated parts of the page text, or do not disclose by product at all; until a verifiable source is found they stay "to be verified", and are not replaced by third-party estimates. The EU / Japan years for J&amp;J products have not been verified either.</p>
+        <p>Still unverified (as of December 2026, counted with <code>node research/page_audit.js</code>): J&amp;J Tremfya and Erleada (EU), Daiichi Sankyo Lixiana / Savaysa, Ono Qinlock and Romvimza, Jazz Rylaze / Enrylaze, Sun Ilumya and Eurofarma semaglutide, plus segment-level rows at CSL (Kcentra), Shionogi (overseas subsidiaries), Servier (oncology), Chiesi (rare diseases), LEO (strategic dermatology brands) and Menarini (oncology). These companies either publish no product-level dates or report only by segment; they stay "to be verified" until a primary source is found, and are not replaced by third-party estimates.</p>
 
         <h2>Re-screen (Phase 10)</h2>
         <p>The Top 100 was re-checked, and two omitted companies with revenue clearly above the last place on the list were added: Eurofarma (US$2.24B in 2025, grade B) and Intas Pharmaceuticals (FY2025 ₹20,855.5 crore, about $2.45B, grade B). Both are private companies, and have been added with profile, revenue, a few product rows (without per-product revenue) and recent events, but no collaboration records yet. The ranking table therefore now contains 102 companies; No. 101 and 102 (Hanmi and Nippon Shinyaku, about $1.0–1.1B) are close to the edge of the list and are kept. The re-check is not exhaustive: Zentiva, EMS, Qilu, Taisho, Hetero and others that may reach this size had no verifiable recent revenue found, so they were not added. Distribution groups such as Sinopharm and Jointown, and over-the-counter or device companies such as Siemens Healthineers, Kenvue and Haleon are not counted under the basis used.</p>
@@ -488,7 +490,7 @@ dialog#howto .x{float:right}
         <p><b>LEO Pharma, Menarini, Octapharma</b>: added 2 collaborations (Boehringer Ingelheim → LEO Spevigo, LEO → Gilead STAT6 program). Octapharma's latest available annual revenue is €3.47B for 2024; its ranking revenue was lowered accordingly and kept at grade B.</p>
         <p><b>Krka, Aspen, Ferring</b>: added 2 collaborations (Sandoz–Aspen product swap, Lilly–Aspen Mounjaro in South Africa). Krka's ranking revenue was changed to the prescription drug basis (€1.69B).</p>
         <p><b>Grünenthal, Shanghai Pharmaceuticals</b>: added 2 asset acquisitions (AstraZeneca → Grünenthal European rights to Nexium, Bayer → Grünenthal Nebido). Shanghai Pharmaceuticals' ranking revenue was changed to the pharmaceutical industry basis (RMB 24.52B).</p>
-        <p><b>Lupin, Glenmark</b>: ranking revenue changed to FY26 company announcement figures; added 2 collaborations (Hengrui and Hansoh licensed Glenmark the Indian and emerging-market rights to a HER2 ADC and aumolertinib respectively). Full-year FY26 figures for Alkem, Mankind and Torrent are still to be verified.</p>
+        <p><b>Lupin, Glenmark</b>: ranking revenue changed to FY26 company announcement figures; added 2 collaborations (Hengrui and Hansoh licensed Glenmark the Indian and emerging-market rights to a HER2 ADC and aumolertinib respectively). Full-year FY26 figures for Alkem, Mankind and Torrent were added later from company announcements.</p>
         <p>Basis note: the Top 100 ranking uses Astellas's FY2024 revenue ($12.8B); its FY2025 (to 2026-03) revenue is ¥2,139.2B (about $14.3B), and product shares are calculated on the latter. Most products of Takeda and Vertex lack full-year per-product figures and show "FY2025 to be verified", with published quarterly figures attached.</p>
 
         <h2>Compare and competition</h2>
@@ -504,6 +506,8 @@ dialog#howto .x{float:right}
         <p>Each card shows the signing year. For a few collaborations the signing year has not been verified; the card says "approval year" and sorts by approval year. Status falls into four categories: Active (ongoing), Product marketed, deal historical, Ended, and Failed or terminated.</p>
         <p>Sources are given as "publisher + date". Cards for which the original text was found carry an <b>Open ↗</b> link; the others provide <b>Find the original announcement ↗</b>, which searches directly by drug name and both company names so you can check for yourself. Source links for product data are listed at the end of each company's product list.</p>
 
+        <p><b>Time axis</b>: the dropdown next to the time slider switches what the slider filters. <b>Signed by</b> (default) shows collaborations signed up to the selected year. <b>Founded by</b> shows every ranked company founded up to that year (with or without collaborations), using the founding year of the current company in its profile (for example AstraZeneca 1999); <b>Oldest roots by</b> uses the oldest predecessor named in the profile instead (AstraZeneca 1913, via Astra). In both founding modes all collaborations between the visible companies are drawn, whatever their signing year; supporting nodes (acquired or smaller companies) have no founding year recorded and appear when they are linked to a visible company. Historical Top 100 works only with Signed by and switches the axis back.</p>
+
         <h2>Verification log</h2>
         <p>Phase 4 checked high-impact fields item by item against company 10-K / 20-F filings and original announcements. The changes are as follows:</p>
         <ul>
@@ -517,7 +521,7 @@ dialog#howto .x{float:right}
           <li><b>Withdrawn</b>: "about 2027" for Trulicity and "about 2031" for Dupixent could not be confirmed from primary sources and were changed back to "to be verified".</li>
           <li><b>Signing years</b>: the Enbrel North America co-promotion agreement dates from September 1997; the Aricept strategic alliance from October 1994. The signing years of Effient and Vaxelis are still unconfirmed and continue to be sorted by approval year.</li>
         </ul>
-        <p>Main fields still to be verified: LOE for most products of AstraZeneca, Roche, Novartis, J&amp;J and GSK; FY2025 per-product revenue for Gilead's Descovy and Daiichi Sankyo; the signing years of two collaborations.</p>
+        <p>Main fields still to be verified (December 2026): the 13 LOE rows listed under LOE verification above, and the signing years of two collaborations. Gilead Descovy and Daiichi Sankyo per-product revenue were verified in November 2026.</p>
 
         <h2>Build plan</h2>
         <ol class="phases">
@@ -527,8 +531,8 @@ dialog#howto .x{float:right}
           <li class="done"><div><b>Test pass</b><br><span>Checked LOE and signing years, added source links, and checked the behavior of lines, product pages, search, roll-up and the time slider on desktop and phone.</span></div></li>
           <li class="done"><div><b>Recent events and stock snapshots</b><br><span>Selected recent events for the 16 prototype companies, and 5-year trends and returns built from quarterly closing prices.</span></div></li>
           <li class="done"><div><b>Compare view and competitor layer</b><br><span>A two-company comparison page; 29 product-based competition groups as a switchable layer.</span></div></li>
-          <li><div><b>Expand to 100</b><br><span>In progress: profiles for the whole Top 100 are done; product data cover 89 companies (Sun, Amneal and Hikma added, filling in only products or segment figures the companies disclose; Biocon's segment figures disagree between sources, so they are left out for now; no verifiable per-product revenue has been found for Dr. Reddy's, Cipla, Lupin, Zydus, Aurobindo, Glenmark, Alkem, Mankind, Torrent and Octapharma, which are left blank) (of which Grünenthal, Ferring, BioNTech and others still have partial data), and Kedrion, Tanabe and Hypera are missing because they do not disclose per-product revenue; share prices cover 87 companies: of all publicly listed companies only Kelun has no verifiable historical series. The rest will be completed in batches, along with verifying grade-C figures.</span></div>
-          <li><div><b>Pipeline and modality layer</b><br><span>Records only assets, targets and modalities that explain a company's strategy or collaborations.</span></div></li>
+          <li class="done"><div><b>Expand to 100</b><br><span>Profiles and product data now cover all 102 companies. For 16 companies (mostly Indian generics makers, plasma companies, Tanabe and Hypera) no product-level FY2025 revenue is disclosed, so their product revenue is left blank. Share prices cover 87 companies: of all publicly listed companies only Kelun has no verifiable historical series. Grade-C ranking figures (3 companies) are still to be re-verified.</span></div></li>
+          <li><div><b>Pipeline and modality layer</b><br><span>Pipelines done (November 2026, 101 companies, 641 assets, each linked to a source; see the company panel). Still to do: a modality view (e.g. which companies hold or buy bispecifics and ADCs) built from the same data, which needs the modality and origin fields cleaned first.</span></div></li>
           <li class="done"><div><b>Historical Top 100 on the timeline</b><br><span>Rebuilds the Top 100 of each year as a snapshot every 5 years (2000, 2005, 2010, 2015, 2020, 2025). When the time slider is dragged, only companies on that year's list are shown; companies that fell off the list disappear from the graph, and acquired historical companies (such as Wyeth, Schering-Plough and Genentech) appear as normal nodes while they were on the list.</span></div></li>
         </ol>
       </article>
@@ -2682,6 +2686,11 @@ tabs.forEach(t=>t.addEventListener("click",()=>show(t.dataset.view)));
 /* ---------- state ---------- */
 let histMem=new Map(),histSnap=null;
 let showAll=false,rollup=false,showOwn=true,showComp=false,histMode=false,yearMax=2026,taFilter=null,query="";
+let yearMode="deal"; // what the time slider filters: "deal" = signing year, "founded" = company founding year, "root" = oldest predecessor
+const FOUND={},ROOTY={};
+D.forEach(d=>{const ys=String((PROF[d.id]&&PROF[d.id].f)||"").match(/\d{4}/g);if(ys){FOUND[d.id]=+ys[0];ROOTY[d.id]=Math.min(...ys.map(Number));}});
+const dealMax=()=>yearMode==="deal"?yearMax:Infinity;
+function inYear(id){if(yearMode==="deal")return true;const x=byId[id];if(!x||x.sup)return true;const y=(yearMode==="root"?ROOTY:FOUND)[id];return y==null||y<=yearMax;}
 const hiddenRegions=new Set();
 let hover=null,selected=null; // {t:"n",id} or {t:"e",k}
 const matches=x=>!query||x.key.includes(query);
@@ -2725,7 +2734,7 @@ function openSnap(){const s=histSnap;if(!s)return;selected=null;
    '</tbody></table></div><p class="src">Source: '+esc(s.src)+(s.url?' <a href="'+s.url+'" target="_blank" rel="noopener">Open ↗</a>':'')+'</p>',openSnap);}
 function build(){
   const m=new Map();
-  for(const d of DEALS){if(d.y>yearMax)continue;const a=ep(d.a),b=ep(d.b);if(a===b)continue;const k=pairKey(a,b);
+  for(const d of DEALS){if(d.y>dealMax())continue;const a=ep(d.a),b=ep(d.b);if(a===b||!inYear(a)||!inYear(b))continue;const k=pairKey(a,b);
     if(!m.has(k)){const [p,q]=a<b?[a,b]:[b,a];m.set(k,{k,a:p,b:q,deals:[]});}m.get(k).deals.push(d);}
   edges=[...m.values()];edges.forEach(e=>{e.deals.sort((x,y)=>x.y-y.y);e.active=e.deals.some(d=>d.st==="active");});
   if(histMode){histSnap=snapFor(yearMax);histMem=new Map(histSnap.list);edges=edges.filter(e=>histMem.has(e.a)&&histMem.has(e.b));}else{histSnap=null;histMem=new Map();}
@@ -2734,9 +2743,10 @@ function build(){
   const ids=new Set();
   if(histMode){histMem.forEach((v,id)=>{if(byId[id])ids.add(id);});}
   else{
-  D.forEach(d=>{if(showAll||deg[d.id]||d.p)ids.add(d.id);});
+  D.forEach(d=>{if(showAll||yearMode!=="deal"||deg[d.id]||d.p)ids.add(d.id);});
   SUP.forEach(s=>{if(deg[s.id]&&(!rollup||!parentOf[s.id]))ids.add(s.id);});
-  if(showOwn&&!rollup)SUP.forEach(s=>{if(ids.has(s.id)&&parentOf[s.id])ids.add(parentOf[s.id].p);});}
+  if(showOwn&&!rollup)SUP.forEach(s=>{if(ids.has(s.id)&&parentOf[s.id])ids.add(parentOf[s.id].p);});
+  if(yearMode!=="deal")[...ids].forEach(id=>{if(!inYear(id))ids.delete(id);});}
   updateSnapNote();
   owns=showOwn?OWN.filter(o=>ids.has(o.c)&&ids.has(o.p)):[];
   nodes=[...ids].map(nodeObj);nodes.forEach(n=>n.deg=deg[n.id]||0);
@@ -2843,12 +2853,18 @@ canvas.addEventListener("click",ev=>{const h=pick(ev);if(!h)return closePanel();
 function bindToggle(id,get,set){const b=document.getElementById(id);b.addEventListener("click",()=>{set(!get());b.setAttribute("aria-pressed",String(get()));build();});return b;}
 document.getElementById("t-fit").addEventListener("click",()=>{userZoomed=false;fit(true);});
 bindToggle("t-comp",()=>showComp,v=>showComp=v);
-bindToggle("t-hist",()=>histMode,v=>{histMode=v;if(v&&rollup){rollup=false;const tr=document.getElementById("t-roll");if(tr)tr.setAttribute("aria-pressed","false");}});
+bindToggle("t-hist",()=>histMode,v=>{histMode=v;if(v&&yearMode!=="deal"){setYearMode("deal");yr.value=yr.max;yearMax=+yr.max;showYear();}if(v&&rollup){rollup=false;const tr=document.getElementById("t-roll");if(tr)tr.setAttribute("aria-pressed","false");}});
 const tAll=bindToggle("t-all",()=>showAll,v=>showAll=v);
 bindToggle("t-roll",()=>rollup,v=>{rollup=v;if(selected&&selected.t==="n"&&v&&byId[selected.id].sup)selected={t:"n",id:root(selected.id)};});
 bindToggle("t-own",()=>showOwn,v=>showOwn=v);
 const yr=document.getElementById("year"),yrOut=document.getElementById("year-out");
-yr.addEventListener("input",()=>{yearMax=+yr.value;yrOut.textContent=yr.value;build();if(panel.classList.contains("open")&&lastPanel)lastPanel();});
+const yMode=document.getElementById("year-mode");
+const AXIS={deal:{min:+yr.min,aria:"Show collaborations signed up to year"},founded:{min:Math.min(...Object.values(FOUND)),aria:"Show companies founded up to year"},root:{min:Math.min(...Object.values(ROOTY)),aria:"Show companies whose oldest predecessor was founded up to year"}};
+function showYear(){yrOut.textContent=yr.value+(yearMode==="deal"?"":" · "+nodes.filter(n=>!n.d.sup).length+" companies");}
+function setYear(v){yearMax=v;yr.value=v;build();showYear();if(panel.classList.contains("open")&&lastPanel)lastPanel();}
+function setYearMode(m){yearMode=m;yMode.value=m;yr.min=AXIS[m].min;yr.setAttribute("aria-label",AXIS[m].aria);}
+yr.addEventListener("input",()=>setYear(+yr.value));
+yMode.addEventListener("change",()=>{if(yMode.value!=="deal"&&histMode){histMode=false;const th=document.getElementById("t-hist");if(th)th.setAttribute("aria-pressed","false");}setYearMode(yMode.value);setYear(+yr.max);});
 const taPill=document.getElementById("ta-pill");
 function setTA(t){taFilter=t;taPill.hidden=!t;document.getElementById("ta-name").textContent=t?"Therapeutic area: "+t:"";draw();}
 document.getElementById("ta-clear").addEventListener("click",()=>setTA(null));
@@ -2871,7 +2887,7 @@ function openPanel(html,render){pb.innerHTML=html;panel.classList.add("open");pa
 function partyLabel(id){const x=byId[id];if(!x)return esc(id);const po=parentOf[x.id];
   return esc(x.n)+(x.sup&&po?' <span style="color:var(--muted);font-weight:400">('+(po.k==="stake"?"controlled by ":"now ")+esc(nameOf(po.p))+(po.k==="stake"?"":", "+po.y)+')</span>':"");}
 function dealCard(d,focus){
-  const later=d.y>yearMax;
+  const later=d.y>dealMax();
   return '<article class="deal'+(focus?" focus":"")+(later?" later":"")+'" id="deal-'+d.id+'">'+
    '<header><h4>'+esc(d.p)+'<span class="gen">'+esc(d.g)+'</span></h4><div class="yr">'+d.y+'<small>'+(d.yk==="a"?"approval year":"signed")+'</small></div></header>'+
    '<div class="types">'+d.ty.map(t=>'<span>'+TYPE[t]+'</span>').join("")+'<span>'+esc(d.ta)+'</span></div>'+
@@ -3042,10 +3058,10 @@ function openNode(id){
   const list=DEALS.filter(d=>d.a===id||d.b===id||root(d.a)===id||root(d.b)===id).sort((a,b)=>a.y-b.y);
   h+='<h3 class="sec">Collaboration history</h3>';
   if(!list.length)h+="<p class=\"sub\">No drug collaborations between this company and Top 100 companies or their historical entities are recorded yet.</p>";
-  else{h+="<p class=\"sub\">Ordered by year; click to see the collaboration card."+(list.some(d=>d.y>yearMax)?"Grey entries are later than the year selected on the time slider.":'')+'</p><ul class="timeline">';
+  else{h+="<p class=\"sub\">Ordered by year; click to see the collaboration card."+(list.some(d=>d.y>dealMax())?"Grey entries are later than the year selected on the time slider.":'')+'</p><ul class="timeline">';
     list.forEach(d=>{const self=d.a===id?"a":d.b===id?"b":(root(d.a)===id?"a":"b");const me=self==="a"?d.a:d.b,other=self==="a"?d.b:d.a;
       const via=me!==id?' <small>via '+esc(nameOf(me))+'</small>':'';
-      const po2=byId[other]&&byId[other].sup&&parentOf[other];h+='<li'+(d.y>yearMax?' style="opacity:.5"':'')+'><button data-deal="'+d.id+'"><span class="yr">'+d.y+'</span><span><b>'+esc(d.p)+'</b> with '+esc(nameOf(other))+(po2?' (now '+esc(nameOf(po2.p))+')':'')+'<small>'+esc(d.ind)+'; '+STATUS_ZH[d.st]+'</small>'+via+'</span></button></li>';});
+      const po2=byId[other]&&byId[other].sup&&parentOf[other];h+='<li'+(d.y>dealMax()?' style="opacity:.5"':'')+'><button data-deal="'+d.id+'"><span class="yr">'+d.y+'</span><span><b>'+esc(d.p)+'</b> with '+esc(nameOf(other))+(po2?' (now '+esc(nameOf(po2.p))+')':'')+'<small>'+esc(d.ind)+'; '+STATUS_ZH[d.st]+'</small>'+via+'</span></button></li>';});
     h+='</ul>';}
   if(!x.sup&&!x.p)h+="<p class=\"next\">No products or collaboration records are recorded for this company yet.</p>";
   openPanel(h,()=>openNode(id));
@@ -3082,7 +3098,7 @@ function renderResults(){
   res.innerHTML=h;res.hidden=false;resIdx=-1;}
 function chooseResult(i){const it=resItems[i];if(!it)return;res.hidden=true;q.value="";query="";renderRows();q.blur();show("graph");
   if(it.k==="c"){ensureVisible(it.id);openNode(it.id);}
-  else if(it.k==="d"){const d=DEALS.find(x=>x.id===it.id);if(d.y>yearMax){yearMax=2026;yr.value=2026;yrOut.textContent="2026";build();}openDeal(it.id);}
+  else if(it.k==="d"){const d=DEALS.find(x=>x.id===it.id);if(d.y>dealMax()||!inYear(ep(d.a))||!inYear(ep(d.b)))setYear(+yr.max);openDeal(it.id);}
   else if(it.k==="p"){ensureVisible(it.id);openNode(it.id);const el=document.getElementById("prod-"+it.id+"-"+it.i);if(el){panel.scrollTop=el.offsetTop-12;el.classList.add("flash");}}
   else setTA(it.id);}
 q.addEventListener("input",()=>{query=q.value.trim().toLowerCase();renderResults();renderRows();draw();});
