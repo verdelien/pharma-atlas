@@ -12,7 +12,7 @@ PH = {"1", "2", "3", "reg"}
 TA = {"Oncology","Immunology","Neuroscience","Metabolic","Cardiovascular","Infectious disease","Vaccines",
       "Rare disease","Hematology","Respiratory","Ophthalmology","Women's health","Bone","Other"}
 OR = {"internal","licensed","acquired","co-developed"}
-MOD = {"small molecule","antibody","ADC","bispecific","peptide","siRNA","cell therapy","gene therapy","vaccine","radioligand","other"}
+MOD = {"small molecule","antibody","ADC","bispecific","trispecific","peptide","siRNA","cell therapy","gene therapy","vaccine","radioligand","other"}
 WK = {"catalyst","loe","concentration","deal","policy","balance","other"}
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"
 

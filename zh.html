@@ -2635,6 +2635,42 @@ const TYPE={L:"Licensing",CD:"Co-development",CC:"Co-commercialisation",CP:"Co-p
 const STATUS={active:"Active",legacy:"Product marketed, deal historical",ended:"Ended",failed:"Failed or terminated"};
 const STATUS_ZH={active:"进行中",legacy:"产品在售,合作已成历史",ended:"已结束",failed:"失败或终止"};
 
+// ===== J&J bispecific platform deals and acquisitions (verified Dec 2026) =====
+SUP.push(
+{id:"zymeworks",n:"Zymeworks",c:"US",t:"双抗工程公司(Azymetric 平台),Nasdaq 上市;起源于加拿大,独立运营。"},
+{id:"xencor",n:"Xencor",c:"US",t:"抗体工程公司(XmAb 双抗平台),Nasdaq 上市,独立运营。"},
+{id:"lava",n:"LAVA Therapeutics",c:"NL",t:"荷兰 γδ T 细胞衔接器开发公司(Gammabody 平台)。"},
+{id:"proteologix",n:"Proteologix",c:"US",t:"美国私营免疫双抗公司;2024 年被 J&J 收购。"},
+{id:"numab",n:"Numab Therapeutics",c:"CH",t:"瑞士私营多特异性抗体公司;2024 年通过子公司 Yellow Jersey Therapeutics 把 NM26 项目卖给 J&J。"},
+{id:"ollin",n:"Ollin Biosciences",c:"US",t:"美国眼科 biotech;J&J 于 2026 年 11 月同意收购。"}
+);
+OWN.push({c:"proteologix",p:"jnj",y:2024,k:"acq"});
+DEALS.push(
+{id:"duobody",a:"genmab",b:"jnj",y:2012,p:"DuoBody platform collaboration",g:"bispecific antibody platform (amivantamab, teclistamab, talquetamab)",ind:"Lung cancer, multiple myeloma",ta:"Oncology",ty:["L", "R"],ap:"FDA 2021 (Rybrevant), 2022 (Tecvayli), 2023 (Talvey)",now:"J&J (Genmab milestones and royalties)",
+ s:"Janssen 授权使用 Genmab 的 DuoBody 双抗技术开发自己的项目;2012 年首付 350 万美元,2013 年扩大合作时再付 200 万美元,之后按产品支付里程碑与 royalties(Rybrevant 8–10%,Tecvayli 与 Talvey 为中个位数)。",
+ ca:"DuoBody 双抗平台;参与发现 amivantamab",cb:"自主研发、开发与商业化双抗",st:"active",sx:"很小的平台费,换来 J&J 全部三个已上市双抗。",src:"Genmab ad-hoc release (EQS) and 2025 annual report",url:"https://www.eqs-news.com/news/ad-hoc/genmab-to-receive-milestone-payment-in-duobody-platform-collaboration-with-janssen/d1bf96cc-06f1-4cab-af56-4bcdbe776048_en"},
+{id:"azymetric",a:"zymeworks",b:"jnj",y:2017,p:"Azymetric / EFECT platform licence",g:"bispecific antibody platform (pasritamig)",ind:"Prostate cancer",ta:"Oncology",ty:["L"],ap:"—",now:"J&J (Zymeworks milestones and royalties)",
+ s:"Janssen 以 5000 万美元首付(里程碑最高 14.5 亿美元)授权使用 Zymeworks 的 Azymetric 与 EFECT 平台,开发最多 6 个双抗;KLK2×CD3 双抗 pasritamig 即由此而来。",
+ ca:"双抗工程平台",cb:"自主发现与开发双抗",st:"active",sx:"研究期 2023 年结束;pasritamig 进入 III 期,另一个临床双抗已降低优先级。",src:"Zymeworks 10-K and 10-Q, 2026",url:"https://www.sec.gov/Archives/edgar/data/1937653/000193765326000047/zyme-20260630.htm"},
+{id:"lava_gd",a:"lava",b:"jnj",y:2020,p:"Gammabody collaboration",g:"gamma-delta T-cell engager bispecific (JNJ-89853413, CD33)",ind:"Haematological cancers",ta:"Oncology",ty:["R", "L"],ap:"—",now:"J&J",
+ s:"γδ T 细胞衔接器双抗的研究合作与授权;首付 800 万美元,里程碑最高约 1.95 亿美元。",
+ ca:"Gammabody 平台与先导分子发现",cb:"开发与商业化",st:"active",sx:"先导分子 JNJ-89853413 已递交 IND;目前状态未核实。",src:"LAVA release, May 2020; LAVA 10-K 2024",url:"https://www.lavatherapeutics.com/press-release/lava-therapeutics-announces-collaboration-with-janssen-to-develop-bi-specific-gamma-delta-t-cell-engager-therapeutics/"},
+{id:"xmab_cd28",a:"xencor",b:"jnj",y:2020,p:"XmAb CD28 bispecific discovery",g:"CD28 costimulatory bispecifics (JNJ-9401, PSMA×CD28)",ind:"Prostate cancer",ta:"Oncology",ty:["R", "L"],ap:"—",now:"J&J (Xencor milestones and royalties)",
+ s:"针对前列腺癌靶点的 XmAb CD28 双抗发现合作与授权;首付 5000 万美元,里程碑最高 6.4 亿美元。",
+ ca:"XmAb 双抗平台",cb:"开发与商业化",st:"active",sx:"JNJ-9401 正与 pasritamig 联用进行 III 期。",src:"Xencor 10-K 2025",url:"https://www.sec.gov/Archives/edgar/data/1326732/000132673226000015/R9.htm"},
+{id:"plamotamab",a:"xencor",b:"jnj",y:2021,p:"plamotamab licence + CD28 discovery",g:"plamotamab (CD20×CD3 bispecific); CD28 × B-cell bispecifics (JNJ-1493)",ind:"B-cell lymphoma",ta:"Oncology",ty:["L", "CD", "R"],ap:"—",now:"Xencor (plamotamab); J&J (CD28 bispecifics)",
+ s:"Janssen 授权引进 Xencor 的 CD20×CD3 双抗 plamotamab,并启动 CD28 双抗发现项目;首付 1 亿美元,另有 2500 万美元股权投资。",
+ ca:"plamotamab;XmAb 平台",cb:"开发与商业化",st:"active",sx:"J&J 于 2024 年 6 月退回 plamotamab;CD28 双抗合作继续。这是 J&J 唯一引进的现成肿瘤双抗。",src:"Xencor 8-K, Oct 2021; Xencor 10-K 2025",url:"https://www.sec.gov/Archives/edgar/data/1326732/000155837021012970/xncr-20211001x8k.htm"},
+{id:"proteologix_acq",a:"proteologix",b:"jnj",y:2024,p:"Acquisition of Proteologix",g:"IL-13×TSLP (PX128, now JNJ-7528) and IL-13×IL-22 bispecifics",ind:"Atopic dermatitis, asthma",ta:"Immunology",ty:["A"],ap:"—",now:"J&J",
+ s:"J&J 以 8.5 亿美元现金加潜在里程碑收购 Proteologix,获得其用于特应性皮炎与哮喘的双抗。",
+ ca:"双抗管线",cb:"收购方;开发",st:"active",sx:"JNJ-7528(IL-13×TSLP)2026 年 11 月 IIb 期达到主要终点;它即 PX128 一说来自行业媒体。",src:"J&J releases, May and Jun 2024",url:"https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-proteologix-inc-to-lead-in-atopic-dermatitis-treatment"},
+{id:"nm26",a:"numab",b:"jnj",y:2024,p:"NM26 (via Yellow Jersey Therapeutics)",g:"IL-4Rα×IL-31 bispecific antibody",ind:"Atopic dermatitis",ta:"Immunology",ty:["A"],ap:"—",now:"J&J",
+ s:"J&J 以约 12.5 亿美元现金收购 Numab 旗下持有双抗 NM26 的子公司 Yellow Jersey Therapeutics。",
+ ca:"NM26",cb:"收购方;开发",st:"failed",sx:"II 期因无效而终止。",src:"J&J releases, May and Jul 2024; ClinicalTrials.gov NCT06881251",url:"https://www.jnj.com/media-center/press-releases/johnson-johnson-to-obtain-rights-to-a-clinical-stage-bispecific-antibody-to-address-distinct-patient-needs-in-atopic-dermatitis"},
+{id:"ollin_acq",a:"ollin",b:"jnj",y:2026,p:"Acquisition of Ollin Biosciences",g:"OLN324 (VEGF×Ang2 bispecific, originated at Innovent as IBI324)",ind:"Retinal vascular disease",ta:"Ophthalmology",ty:["A"],ap:"—",now:"J&J (pending close)",
+ s:"J&J 同意以 22 亿美元首付加最高约 11 亿美元里程碑收购 Ollin;Ollin 的核心资产是授权自信达的 VEGF×Ang2 双抗。",
+ ca:"OLN324",cb:"收购方;III 期开发",st:"active",sx:"已宣布;预计 2026 年底前完成交割,尚未确认。",src:"J&J release, 16 Nov 2026; Innovent release",url:"https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecific-antibody-with-best-in-class-potential-in-ophthalmology"}
+);
 D.forEach(d=>{d.reg=REG_OF[d.o||d.c];d.key=(d.n+" "+(d.al||"")+" "+d.id).toLowerCase();});
 D.forEach(d=>{if(["daiichi","bi","takeda","bayer","astellas","vertex","biogen","teva","chugai","ucb","otsuka","merckkgaa","csl","sandoz","viatris","grifols","bausch","servier","sun","abbott","menarini","beone","eisai","incyte","stada","sinobio","hengrui","ipsen","jazz","octapharma","argenx","fosun","chiesi","drreddys","pierrefabre","lundbeck","genmab","alnylam","cspc","aurobindo","shanghaipharma","hikma","kyowakirin","biontech","organon","biomarin","unither","cipla","ono","sobi","recordati","tanabe","ferring","amneal","celltrion","neurocrine","shionogi","kelun","zydus","richter","lupin","sumitomo","aspen","exelixis","orion","krka","sarepta","hansoh","grunenthal","moderna","kedrion","santen","leo","biocon","innovent","glenmark","alkem","alkermes","yuhan","mankind","hypera","torrent","almirall","nipponshinyaku","hanmi","eurofarma","intas"].includes(d.id))d.p=1;});
 D.sort((a,b)=>b.v-a.v).forEach((d,i)=>{d.r=i+1;});

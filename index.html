@@ -2635,6 +2635,42 @@ const TYPE={L:"Licensing",CD:"Co-development",CC:"Co-commercialisation",CP:"Co-p
 const STATUS={active:"Active",legacy:"Product marketed, deal historical",ended:"Ended",failed:"Failed or terminated"};
 const STATUS_ZH={active:"Ongoing",legacy:"Product on the market; collaboration is now history",ended:"Ended",failed:"Failed or terminated"};
 
+// ===== J&J bispecific platform deals and acquisitions (verified Dec 2026) =====
+SUP.push(
+{id:"zymeworks",n:"Zymeworks",c:"US",t:"Bispecific antibody engineering company (Azymetric platform), Nasdaq-listed; originally Canadian, operating independently."},
+{id:"xencor",n:"Xencor",c:"US",t:"Antibody engineering company (XmAb bispecific platform), Nasdaq-listed, operating independently."},
+{id:"lava",n:"LAVA Therapeutics",c:"NL",t:"Dutch developer of gamma-delta T-cell engagers (Gammabody platform)."},
+{id:"proteologix",n:"Proteologix",c:"US",t:"Private US developer of bispecific antibodies for immunology; acquired by J&J in 2024."},
+{id:"numab",n:"Numab Therapeutics",c:"CH",t:"Swiss private developer of multispecific antibodies; sold its NM26 programme to J&J via its subsidiary Yellow Jersey Therapeutics in 2024."},
+{id:"ollin",n:"Ollin Biosciences",c:"US",t:"US ophthalmology biotech; J&J agreed to acquire it in November 2026."}
+);
+OWN.push({c:"proteologix",p:"jnj",y:2024,k:"acq"});
+DEALS.push(
+{id:"duobody",a:"genmab",b:"jnj",y:2012,p:"DuoBody platform collaboration",g:"bispecific antibody platform (amivantamab, teclistamab, talquetamab)",ind:"Lung cancer, multiple myeloma",ta:"Oncology",ty:["L", "R"],ap:"FDA 2021 (Rybrevant), 2022 (Tecvayli), 2023 (Talvey)",now:"J&J (Genmab milestones and royalties)",
+ s:"Janssen licensed Genmab's DuoBody bispecific technology for its own programmes; upfront $3.5M in 2012 plus $2M when expanded in 2013, then milestones and royalties per product (8–10% on Rybrevant, mid-single digits on Tecvayli and Talvey).",
+ ca:"DuoBody bispecific platform; co-discovery of amivantamab",cb:"Discovery, development and commercialization of its own bispecifics",st:"active",sx:"Small platform fees produced J&J's three approved bispecifics.",src:"Genmab ad-hoc release (EQS) and 2025 annual report",url:"https://www.eqs-news.com/news/ad-hoc/genmab-to-receive-milestone-payment-in-duobody-platform-collaboration-with-janssen/d1bf96cc-06f1-4cab-af56-4bcdbe776048_en"},
+{id:"azymetric",a:"zymeworks",b:"jnj",y:2017,p:"Azymetric / EFECT platform licence",g:"bispecific antibody platform (pasritamig)",ind:"Prostate cancer",ta:"Oncology",ty:["L"],ap:"—",now:"J&J (Zymeworks milestones and royalties)",
+ s:"Janssen licensed Zymeworks' Azymetric and EFECT platforms to develop up to six bispecifics for $50M upfront (up to $1.45B in milestones); the KLK2×CD3 bispecific pasritamig came out of it.",
+ ca:"Bispecific engineering platforms",cb:"Discovery and development of its own bispecifics",st:"active",sx:"Research term ended in 2023; pasritamig reached Phase 3, one other clinical bispecific was deprioritised.",src:"Zymeworks 10-K and 10-Q, 2026",url:"https://www.sec.gov/Archives/edgar/data/1937653/000193765326000047/zyme-20260630.htm"},
+{id:"lava_gd",a:"lava",b:"jnj",y:2020,p:"Gammabody collaboration",g:"gamma-delta T-cell engager bispecific (JNJ-89853413, CD33)",ind:"Haematological cancers",ta:"Oncology",ty:["R", "L"],ap:"—",now:"J&J",
+ s:"Research collaboration and licence for a bispecific gamma-delta T-cell engager; $8M upfront, up to about $195M in milestones.",
+ ca:"Gammabody platform and lead discovery",cb:"Development and commercialization",st:"active",sx:"Lead JNJ-89853413 reached IND; current status not verified.",src:"LAVA release, May 2020; LAVA 10-K 2024",url:"https://www.lavatherapeutics.com/press-release/lava-therapeutics-announces-collaboration-with-janssen-to-develop-bi-specific-gamma-delta-t-cell-engager-therapeutics/"},
+{id:"xmab_cd28",a:"xencor",b:"jnj",y:2020,p:"XmAb CD28 bispecific discovery",g:"CD28 costimulatory bispecifics (JNJ-9401, PSMA×CD28)",ind:"Prostate cancer",ta:"Oncology",ty:["R", "L"],ap:"—",now:"J&J (Xencor milestones and royalties)",
+ s:"Discovery collaboration and licence for XmAb CD28 bispecifics against prostate-cancer targets; $50M upfront, up to $640M in milestones.",
+ ca:"XmAb bispecific platform",cb:"Development and commercialization",st:"active",sx:"JNJ-9401 is in Phase 3 in combination with pasritamig.",src:"Xencor 10-K 2025",url:"https://www.sec.gov/Archives/edgar/data/1326732/000132673226000015/R9.htm"},
+{id:"plamotamab",a:"xencor",b:"jnj",y:2021,p:"plamotamab licence + CD28 discovery",g:"plamotamab (CD20×CD3 bispecific); CD28 × B-cell bispecifics (JNJ-1493)",ind:"B-cell lymphoma",ta:"Oncology",ty:["L", "CD", "R"],ap:"—",now:"Xencor (plamotamab); J&J (CD28 bispecifics)",
+ s:"Janssen in-licensed Xencor's CD20×CD3 bispecific plamotamab and started a CD28 bispecific discovery programme; $100M upfront plus a $25M equity investment.",
+ ca:"plamotamab; XmAb platform",cb:"Development and commercialization",st:"active",sx:"J&J returned plamotamab in June 2024; the CD28 bispecific work continues. J&J's only in-licensed finished oncology bispecific.",src:"Xencor 8-K, Oct 2021; Xencor 10-K 2025",url:"https://www.sec.gov/Archives/edgar/data/1326732/000155837021012970/xncr-20211001x8k.htm"},
+{id:"proteologix_acq",a:"proteologix",b:"jnj",y:2024,p:"Acquisition of Proteologix",g:"IL-13×TSLP (PX128, now JNJ-7528) and IL-13×IL-22 bispecifics",ind:"Atopic dermatitis, asthma",ta:"Immunology",ty:["A"],ap:"—",now:"J&J",
+ s:"J&J bought Proteologix for $850M in cash plus a potential milestone, gaining its bispecific antibodies for atopic dermatitis and asthma.",
+ ca:"Bispecific antibody portfolio",cb:"Acquirer; development",st:"active",sx:"JNJ-7528 (IL-13×TSLP) met its Phase 2b primary endpoint in November 2026; that it is PX128 rests on trade press.",src:"J&J releases, May and Jun 2024",url:"https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-proteologix-inc-to-lead-in-atopic-dermatitis-treatment"},
+{id:"nm26",a:"numab",b:"jnj",y:2024,p:"NM26 (via Yellow Jersey Therapeutics)",g:"IL-4Rα×IL-31 bispecific antibody",ind:"Atopic dermatitis",ta:"Immunology",ty:["A"],ap:"—",now:"J&J",
+ s:"J&J paid about $1.25B in cash for Numab's subsidiary Yellow Jersey Therapeutics, which held the bispecific NM26.",
+ ca:"NM26",cb:"Acquirer; development",st:"failed",sx:"The Phase 2 trial was stopped for futility.",src:"J&J releases, May and Jul 2024; ClinicalTrials.gov NCT06881251",url:"https://www.jnj.com/media-center/press-releases/johnson-johnson-to-obtain-rights-to-a-clinical-stage-bispecific-antibody-to-address-distinct-patient-needs-in-atopic-dermatitis"},
+{id:"ollin_acq",a:"ollin",b:"jnj",y:2026,p:"Acquisition of Ollin Biosciences",g:"OLN324 (VEGF×Ang2 bispecific, originated at Innovent as IBI324)",ind:"Retinal vascular disease",ta:"Ophthalmology",ty:["A"],ap:"—",now:"J&J (pending close)",
+ s:"J&J agreed to buy Ollin for $2.2B upfront and up to about $1.1B in milestones; Ollin's lead is a VEGF×Ang2 bispecific licensed from Innovent.",
+ ca:"OLN324",cb:"Acquirer; Phase 3 development",st:"active",sx:"Announced; closing expected before end-2026 and not yet confirmed.",src:"J&J release, 16 Nov 2026; Innovent release",url:"https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecific-antibody-with-best-in-class-potential-in-ophthalmology"}
+);
 D.forEach(d=>{d.reg=REG_OF[d.o||d.c];d.key=(d.n+" "+(d.al||"")+" "+d.id).toLowerCase();});
 D.forEach(d=>{if(["daiichi","bi","takeda","bayer","astellas","vertex","biogen","teva","chugai","ucb","otsuka","merckkgaa","csl","sandoz","viatris","grifols","bausch","servier","sun","abbott","menarini","beone","eisai","incyte","stada","sinobio","hengrui","ipsen","jazz","octapharma","argenx","fosun","chiesi","drreddys","pierrefabre","lundbeck","genmab","alnylam","cspc","aurobindo","shanghaipharma","hikma","kyowakirin","biontech","organon","biomarin","unither","cipla","ono","sobi","recordati","tanabe","ferring","amneal","celltrion","neurocrine","shionogi","kelun","zydus","richter","lupin","sumitomo","aspen","exelixis","orion","krka","sarepta","hansoh","grunenthal","moderna","kedrion","santen","leo","biocon","innovent","glenmark","alkem","alkermes","yuhan","mankind","hypera","torrent","almirall","nipponshinyaku","hanmi","eurofarma","intas"].includes(d.id))d.p=1;});
 D.sort((a,b)=>b.v-a.v).forEach((d,i)=>{d.r=i+1;});
