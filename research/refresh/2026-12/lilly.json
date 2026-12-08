@@ -1,0 +1,22 @@
+{
+  "id": "lilly",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "retatrutide",
+      "field": "next",
+      "from": "TRANSCEND-T2D-3 Phase 3 disclosure 2026",
+      "to": "US BLA submission for obesity by Q1 2027 (2027Q1)",
+      "src": "https://lilly.mediaroom.com/2026-12-07-Lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-Zepbound-tirzepatide-in-head-to-head-Phase-3-trial"
+    },
+    {
+      "item": "watch:catalyst",
+      "field": "en",
+      "from": "orforglipron diabetes decision and TRANSCEND-T2D-3 disclosure in 2026",
+      "to": "TRIUMPH-5 result and US retatrutide filing by Q1 2027",
+      "src": "https://lilly.mediaroom.com/2026-12-07-Lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-Zepbound-tirzepatide-in-head-to-head-Phase-3-trial"
+    }
+  ],
+  "no_change_note": null
+}

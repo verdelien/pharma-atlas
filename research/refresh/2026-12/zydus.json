@@ -1,0 +1,15 @@
+{
+  "id": "zydus",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "saroglitazar (PBC)",
+      "field": "next",
+      "from": "FDA target action date November 27 (2026Q4)",
+      "to": "CRL received November 26, 2026; next null",
+      "src": "https://nsearchives.nseindia.in/corporate/Cadilahc_26112026154721_SEIntimation26112026.pdf"
+    }
+  ],
+  "no_change_note": null
+}

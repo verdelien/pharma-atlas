@@ -1,0 +1,50 @@
+{
+  "id": "alkem",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "dupilumab biosimilar",
+      "field": "item",
+      "from": "listed",
+      "to": "no longer on Enzene pipeline page (removed)",
+      "src": "https://www.enzene.com/licensing/product-pipeline/"
+    },
+    {
+      "item": "ocrelizumab biosimilar",
+      "field": "item",
+      "from": "listed",
+      "to": "no longer on Enzene pipeline page (removed)",
+      "src": "https://www.enzene.com/licensing/product-pipeline/"
+    },
+    {
+      "item": "risankizumab biosimilar",
+      "field": "item",
+      "from": "listed",
+      "to": "no longer on Enzene pipeline page (removed)",
+      "src": "https://www.enzene.com/licensing/product-pipeline/"
+    },
+    {
+      "item": "emicizumab biosimilar",
+      "field": "item",
+      "from": "listed",
+      "to": "no longer on Enzene pipeline page (removed)",
+      "src": "https://www.enzene.com/licensing/product-pipeline/"
+    },
+    {
+      "item": "benralizumab biosimilar",
+      "field": "new item",
+      "from": null,
+      "to": "Priority I (phase undisclosed)",
+      "src": "https://www.enzene.com/licensing/product-pipeline/"
+    },
+    {
+      "item": "romosozumab biosimilar",
+      "field": "new item",
+      "from": null,
+      "to": "Priority I (phase undisclosed)",
+      "src": "https://www.enzene.com/licensing/product-pipeline/"
+    }
+  ],
+  "no_change_note": null
+}

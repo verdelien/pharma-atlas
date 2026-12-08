@@ -1,0 +1,22 @@
+{
+  "id": "amgen",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "ABP 206",
+      "field": "src",
+      "from": "https://investors.amgen.com/news-releases/news-release-details/amgen-reports-third-quarter-2026-financial-results",
+      "to": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-secures-pathway-for-u-s--launch-of-biosimilar-to-opdivo-following-settlement-agreement",
+      "src": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-secures-pathway-for-u-s--launch-of-biosimilar-to-opdivo-following-settlement-agreement"
+    },
+    {
+      "item": "watch: ABP 206 settlement",
+      "field": "watch",
+      "from": null,
+      "to": "A November 2026 patent settlement with BMS/Ono lets Amgen launch ABP 206 (Opdivo biosimilar) in the US on October 1, 2028, subject to FDA approval; FDA action is expected by end-2026.",
+      "src": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-secures-pathway-for-u-s--launch-of-biosimilar-to-opdivo-following-settlement-agreement"
+    }
+  ],
+  "no_change_note": null
+}

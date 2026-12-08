@@ -1,0 +1,15 @@
+{
+  "id": "lupin",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "nivolumab biosimilar",
+      "field": "phase",
+      "from": null,
+      "to": "approved (removed)",
+      "src": "https://pharma.economictimes.indiatimes.com/news/drug-approvals-and-launches/lupin-gets-cdsco-nod-for-nivolumab-biosimilar/135025868"
+    }
+  ],
+  "no_change_note": null
+}

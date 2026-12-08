@@ -1,0 +1,29 @@
+{
+  "id": "biogen",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "litifilimab",
+      "field": "ind",
+      "from": "Systemic lupus erythematosus; also cutaneous lupus",
+      "to": "Cutaneous lupus erythematosus (Phase 3 AMETHYST positive); Phase 3 TOPAZ-1/2 in SLE missed primary endpoints",
+      "src": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
+    },
+    {
+      "item": "litifilimab",
+      "field": "next",
+      "from": "TOPAZ-1/2 results in first half of December 2026; CLE results H1 2027 (2026Q4)",
+      "to": "Engage with regulators on a CLE filing (null)",
+      "src": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
+    },
+    {
+      "item": "watch:catalyst",
+      "field": "en",
+      "from": "TOPAZ-1/2 lupus results are expected in early December; AMR and CLE results in H1 2027.",
+      "to": "On December 3, 2026 litifilimab's TOPAZ-1/2 SLE trials missed their primary endpoints while the AMETHYST CLE trial met its primary endpoint; felzartamab's AMR Phase 3 readout is expected H1 2027.",
+      "src": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
+    }
+  ],
+  "no_change_note": null
+}

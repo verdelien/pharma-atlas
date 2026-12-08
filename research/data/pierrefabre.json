@@ -1,6 +1,6 @@
 {
   "id": "pierrefabre",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Pierre Fabre’s investigational pipeline is concentrated in early precision oncology, complemented by fetal protein replacement. Acquisitions and purchased development rights supply several of its clinical assets.",
     "zh": "Pierre Fabre的在研管线集中于早期精准肿瘤，并辅以胎儿蛋白替代。收购和购入的开发权利提供了其若干临床资产。"
@@ -68,22 +68,22 @@
       "src": "https://www.pierrefabrepharmaceuticals.com/partnerships-and-pipeline"
     },
     {
-      "name": "PFL-721",
-      "code": "STX-721",
+      "name": "elticertinib",
+      "code": "PFL-721 / STX-721",
       "modality": "small molecule",
       "target": {
-        "en": "EGFR exon 20 insertion",
-        "zh": "EGFR外显子20插入"
+        "en": "EGFR and HER2 (ERBB2) exon 20 insertion mutations (irreversible TKI)",
+        "zh": "EGFR和HER2(ERBB2)20号外显子插入突变(不可逆TKI)"
       },
       "ind": {
-        "en": "EGFR exon 20 insertion-mutant NSCLC",
-        "zh": "EGFR外显子20插入突变NSCLC"
+        "en": "EGFR exon 20 insertion-mutant NSCLC after platinum chemotherapy and amivantamab (FDA Fast Track, November 2026)",
+        "zh": "铂类化疗和amivantamab治疗后的EGFR 20号外显子插入突变NSCLC(2026年11月获FDA快速通道认定)"
       },
       "phase": "1",
       "ta": "Oncology",
       "origin": "acquired",
       "next": null,
-      "src": "https://www.pierrefabrepharmaceuticals.com/partnerships-and-pipeline"
+      "src": "https://www.prnewswire.com/news-releases/laboratoires-pierre-fabre--fda-fast-track-designation-for-elticertinib-in-nsclc-302941043.html"
     },
     {
       "name": "PFL-241",
@@ -158,6 +158,10 @@
     [
       "ER004 co-development agreement with EspeRare, 2024 annual report",
       "https://esperare.org/sites/default/files/content/Documents/annual_report_2024_final_f_compressed.pdf"
+    ],
+    [
+      "Elticertinib FDA Fast Track, November 17, 2026",
+      "https://www.prnewswire.com/news-releases/laboratoires-pierre-fabre--fda-fast-track-designation-for-elticertinib-in-nsclc-302941043.html"
     ]
   ],
   "gaps": [
@@ -167,6 +171,7 @@
     "The US pipeline is undated. The latest group results located were published March 19, 2026, before 2026-06. The April R&D snapshot, June 2025 asset-rights release and September 2023 acquisition release also predate 2026-06; old transaction sources establish origin only.",
     "Additional development codes and dated upcoming milestones for the five selected assets remain unverified.",
     "PFL-002 is described in a Phase I/II study announcement but as Phase I on the pipeline; phase 1 follows the pipeline. Purchased worldwide rights for PFL-721/PFL-241 are classified as acquired, rather than inferred internal discovery.",
-    "The EspeRare 2024 annual report predates June 2026 and establishes ER004 co-development; its historical trial dates are not new milestone guidance."
+    "The EspeRare 2024 annual report predates June 2026 and establishes ER004 co-development; its historical trial dates are not new milestone guidance.",
+    "PFL-721 now carries the INN elticertinib (FDA Fast Track November 17, 2026, based on the ongoing Phase 1/2 NCT06043817); phase kept at 1 per the US pipeline page."
   ]
 }

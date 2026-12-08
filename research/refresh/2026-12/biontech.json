@@ -1,0 +1,15 @@
+{
+  "id": "biontech",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "gotistobart",
+      "field": "next",
+      "from": "First stage-2 interim analysis, event-dependent (2026)",
+      "to": "Second pre-specified interim OS analysis (2027)",
+      "src": "https://www.biontech.com/int/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html"
+    }
+  ],
+  "no_change_note": null
+}

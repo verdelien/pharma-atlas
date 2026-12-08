@@ -1,6 +1,6 @@
 {
   "id": "biogen",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Immunology and rare-disease registrational programs broaden Biogen’s neurology pipeline. Licensed and acquired assets contribute prominently to its late-stage portfolio.",
     "zh": "免疫和罕见病注册性项目拓宽了 Biogen 的神经科学管线。授权引进和收购的资产在其后期组合中占据突出位置。"
@@ -16,18 +16,18 @@
         "zh": "BDCA2"
       },
       "ind": {
-        "en": "Systemic lupus erythematosus; also cutaneous lupus",
-        "zh": "系统性红斑狼疮;另有皮肤型狼疮"
+        "en": "Cutaneous lupus erythematosus (Phase 3 AMETHYST positive); Phase 3 TOPAZ-1/2 in SLE missed primary endpoints",
+        "zh": "皮肤型红斑狼疮(III 期AMETHYST研究结果积极);SLE的 III 期TOPAZ-1/2研究未达到主要终点"
       },
       "phase": "3",
       "ta": "Immunology",
       "origin": "internal",
       "next": {
-        "en": "TOPAZ-1/2 results in first half of December 2026; CLE results H1 2027",
-        "zh": "TOPAZ-1/2 结果将在 2026 年 12 月上半月公布;CLE 结果在 H1 2027",
-        "when": "2026Q4"
+        "en": "Engage with regulators on a CLE filing (no timeline given)",
+        "zh": "就CLE上市申请与监管机构沟通(未给出时间表)",
+        "when": null
       },
-      "src": "https://www.biogen.com/science-and-innovation/pipeline.html"
+      "src": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
     },
     {
       "name": "felzartamab",
@@ -175,9 +175,9 @@
   "watch": [
     {
       "k": "catalyst",
-      "en": "TOPAZ-1/2 lupus results are expected in early December; AMR and CLE results in H1 2027.",
-      "zh": "TOPAZ-1/2 狼疮结果预计在 12 月初公布;AMR 和 CLE 结果在 H1 2027。",
-      "src": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000094/exhibit991-q32026pressrele.htm"
+      "en": "On December 3, 2026 litifilimab's TOPAZ-1/2 SLE trials missed their primary endpoints while the AMETHYST CLE trial met its primary endpoint; felzartamab's AMR Phase 3 readout is expected H1 2027.",
+      "zh": "2026年12月3日,litifilimab的TOPAZ-1/2 SLE研究未达到主要终点,而AMETHYST CLE研究达到主要终点;felzartamab的AMR III 期数据预计于2027年上半年读出。",
+      "src": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
     },
     {
       "k": "concentration",
@@ -214,6 +214,10 @@
     [
       "Biogen lupus update, September 2025: in-house litifilimab discovery",
       "https://investors.biogen.com/news-releases/news-release-details/biogen-highlights-multiple-assets-and-indications-lupus"
+    ],
+    [
+      "Litifilimab Phase 3 topline results, December 3, 2026",
+      "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
     ]
   ],
   "gaps": [
@@ -223,6 +227,7 @@
     "Diranersen remains Phase 2 with planned Phase 3 advancement; a planned confirmatory trial is not classified as already initiated.",
     "Approved therapies, including lecanemab, tofersen and omaveloxolone, are excluded absent a verified filed major new indication. Multiple felzartamab/litifilimab indications are consolidated into one asset each.",
     "BIIB091 origin remains unverified. Q3 2026 Form 10-Q says next steps are being explored after Phase 2 proof of concept; no date or Phase 3 commitment is assigned. No forward milestone verified for dapirolizumab, salanersen or BIIB145. The September 2025 litifilimab discovery release predates 2026-06 and supports origin only.",
-    "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved."
+    "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
+    "December 3, 2026: litifilimab TOPAZ-1/2 (SLE) failed primary endpoints; item refocused on CLE, where AMETHYST met its primary endpoint. The Biogen release page returns 403 to scripted access; its text was read via search extraction. No CLE filing date stated."
   ]
 }

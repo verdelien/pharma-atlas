@@ -1,0 +1,36 @@
+{
+  "id": "incyte",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "INCB123667",
+      "field": "next",
+      "from": "MAESTRA-3 first-line maintenance Phase 3 initiation (2026Q4)",
+      "to": null,
+      "src": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000068/incy-20261113.htm"
+    },
+    {
+      "item": "INCB123667",
+      "field": "ind",
+      "from": "Platinum-resistant ovarian cancer; first-line maintenance planned",
+      "to": "PROC (Phase 2); maintenance Phase 3 cancelled",
+      "src": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000068/incy-20261113.htm"
+    },
+    {
+      "item": "povorcitinib",
+      "field": "ind",
+      "from": "HS (US filed; EU approved)",
+      "to": "adds prurigo nodularis positive Phase 3",
+      "src": "https://dermatologytimes.com/view/phase-3-povorcitinib-trials-meet-primary-endpoints-in-prurigo-nodularis"
+    },
+    {
+      "item": "watch:catalyst",
+      "field": "en",
+      "from": "PN Phase 3 data expected Q4 2026",
+      "to": "PN Phase 3 positive (2026-12-03)",
+      "src": "https://dermatologytimes.com/view/phase-3-povorcitinib-trials-meet-primary-endpoints-in-prurigo-nodularis"
+    }
+  ],
+  "no_change_note": null
+}

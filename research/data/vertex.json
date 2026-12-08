@@ -1,6 +1,6 @@
 {
   "id": "vertex",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Kidney disease, rare endocrine disorders and cell therapy broaden a business still dominated by cystic fibrosis. Povetacicept is under regulatory review, while multiple other programs remain in pivotal or proof-of-concept development.",
     "zh": "肾病、罕见内分泌疾病和细胞疗法拓宽了仍以囊性纤维化为主导的业务。Povetacicept正在接受监管审评,其他多个项目仍处于关键性或概念验证开发阶段。"
@@ -23,9 +23,9 @@
       "ta": "Immunology",
       "origin": "acquired",
       "next": {
-        "en": "FDA target action date November 30, 2026",
-        "zh": "FDA目标行动日期2026年11月30日",
-        "when": "2026Q4"
+        "en": "FDA decision; PDUFA date extended (major amendment) to no later than February 28, 2027",
+        "zh": "FDA决定;PDUFA日期因重大修订延长至不晚于2027年2月28日",
+        "when": "2027Q1"
       },
       "src": "https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results"
     },
@@ -186,9 +186,9 @@
     },
     {
       "k": "catalyst",
-      "en": "Povetacicept has a November 30 FDA date; inaxaplin interim data are expected early 2027.",
-      "zh": "Povetacicept的FDA日期为11月30日;inaxaplin中期数据预计于2027年初公布。",
-      "src": "https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results"
+      "en": "FDA extended povetacicept's review by up to three months, to February 28, 2027; inaxaplin interim data are expected early 2027.",
+      "zh": "FDA将povetacicept的审评延长最多三个月,至2027年2月28日;inaxaplin期中数据预计于2027年初公布。",
+      "src": "https://www.hcplive.com/view/fda-extends-povetacicept-review-in-iga-nephropathy-to-february-2027"
     },
     {
       "k": "deal",
@@ -235,6 +235,10 @@
     [
       "Crinetics acquisition completed: atumelnant provenance, September 1, 2026",
       "https://news.vrtx.com/news-releases/news-release-details/vertex-completes-acquisition-crinetics-pharmaceuticals-and"
+    ],
+    [
+      "Povetacicept PDUFA extension, November 30, 2026 (trade press)",
+      "https://www.hcplive.com/view/fda-extends-povetacicept-review-in-iga-nephropathy-to-february-2027"
     ]
   ],
   "gaps": [
@@ -244,6 +248,7 @@
     "No next milestone was verified for zimislecel; next is null. VX-407 2027 results timing is from the Q3 presentation. Early-2027 inaxaplin guidance maps to 2027H1.",
     "Suzetrigine’s unfiled Phase 3 neuropathic-pain expansion and same-indication geographic/pediatric expansions of approved products are excluded under the brief’s approved-asset rule.",
     "Origins remain unverified for zimislecel, VX-993, VX-407 and VX-017. Historical 2024 acquisition/license sources and the 2025 VX-993 mechanism source predate June 2026; current stages and guidance use the November 2026 pipeline/results.",
-    "Povetacicept is an engineered fusion protein mapped to other. VX-670 is an oligonucleotide-peptide conjugate mapped to other; the previous target text described modality rather than a molecular target, so target is null."
+    "Povetacicept is an engineered fusion protein mapped to other. VX-670 is an oligonucleotide-peptide conjugate mapped to other; the previous target text described modality rather than a molecular target, so target is null.",
+    "Vertex's November 25, 2026 PDUFA-extension release was bot-blocked (403) in curl and browser; the new February 28, 2027 date is cited from trade press."
   ]
 }

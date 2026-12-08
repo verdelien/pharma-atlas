@@ -1,6 +1,6 @@
 {
   "id": "lilly",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Cardiometabolic medicines dominate this selection, with late-stage obesity, amylin and Lp(a) programs alongside oncology and Alzheimer’s candidates. Both internal discovery and external licensing contribute.",
     "zh": "心血管代谢药物在此次入选项目中占主导，包括后期肥胖、胰淀素和Lp(a)项目，以及肿瘤和阿尔茨海默病候选药物。内部发现与外部授权引进均有贡献。"
@@ -45,11 +45,11 @@
       "ta": "Metabolic",
       "origin": "internal",
       "next": {
-        "en": "TRANSCEND-T2D-3 Phase 3 disclosure",
-        "zh": "TRANSCEND-T2D-3 III期数据披露",
-        "when": "2026"
+        "en": "TRIUMPH-5 head-to-head win vs Zepbound reported Dec 7, 2026; US BLA submission for obesity planned by Q1 2027",
+        "zh": "2026年12月7日公布TRIUMPH-5头对头研究击败Zepbound;计划于2027年第一季度前递交肥胖症美国BLA",
+        "when": "2027Q1"
       },
-      "src": "https://www.lilly.com/science/research-development/pipeline"
+      "src": "https://lilly.mediaroom.com/2026-12-07-Lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-Zepbound-tirzepatide-in-head-to-head-Phase-3-trial"
     },
     {
       "name": "eloralintide",
@@ -169,9 +169,9 @@
     },
     {
       "k": "catalyst",
-      "en": "The Q3 outlook still lists a diabetes decision for orforglipron and TRANSCEND-T2D-3 disclosure in 2026.",
-      "zh": "第三季度展望仍列有orforglipron的糖尿病审批决定及2026年TRANSCEND-T2D-3数据披露。",
-      "src": "https://investor.lilly.com/static-files/4580c401-611c-406b-8964-88cb8d887bd4"
+      "en": "Orforglipron's US type 2 diabetes decision is still pending; retatrutide beat Zepbound in the TRIUMPH-5 Phase 3 trial and Lilly plans a US obesity filing by Q1 2027.",
+      "zh": "Orforglipron在美国的2型糖尿病审批决定仍待公布;retatrutide在TRIUMPH-5 III 期研究中优于Zepbound,Lilly计划于2027年第一季度前在美国递交肥胖症申请。",
+      "src": "https://lilly.mediaroom.com/2026-12-07-Lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-Zepbound-tirzepatide-in-head-to-head-Phase-3-trial"
     },
     {
       "k": "deal",
@@ -210,6 +210,10 @@
     [
       "Eloralintide mechanism and Phase 3 status, September 2026",
       "https://www.lilly.com/news/stories/what-to-know-about-eloralintide"
+    ],
+    [
+      "Lilly TRIUMPH-5 retatrutide release, Dec 7, 2026",
+      "https://lilly.mediaroom.com/2026-12-07-Lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-Zepbound-tirzepatide-in-head-to-head-Phase-3-trial"
     ]
   ],
   "gaps": [

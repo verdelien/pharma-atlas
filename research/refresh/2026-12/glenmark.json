@@ -1,0 +1,22 @@
+{
+ "id": "glenmark",
+ "checked": "2026-12-08",
+ "changed": true,
+ "changes": [
+  {
+   "item": "ISB-2001",
+   "field": "modality",
+   "from": "other",
+   "to": "trispecific",
+   "src": "https://nsearchives.nseindia.com/corporate/GLENMARK_04112026193501_SEPressRelease04112026.pdf"
+  },
+  {
+   "item": "ISB-2001",
+   "field": "next",
+   "from": "Updated Phase 1 data at ASH (2026Q4)",
+   "to": "ASH oral presentation December 12, 2026 (2026Q4)",
+   "src": "https://nsearchives.nseindia.com/corporate/GLENMARK_04112026193501_SEPressRelease04112026.pdf"
+  }
+ ],
+ "no_change_note": null
+}

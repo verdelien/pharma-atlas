@@ -1,6 +1,6 @@
 {
   "id": "genmab",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "An oncology antibody pipeline combines epcoritamab expansion with pivotal Rina-S and acquired petosemtamab programs. Royalties remain a major funding source.",
     "zh": "肿瘤抗体管线结合epcoritamab适应症拓展、关键性Rina-S项目和收购的petosemtamab项目。特许权使用费仍是主要资金来源。"
@@ -22,8 +22,12 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
-      "src": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000146/genmabinterimreportq32026.htm"
+      "next": {
+        "en": "US submission delayed: independent re-assessment of EPCORE DLBCL-2 data to be commissioned after FDA pre-submission feedback",
+        "zh": "美国申报推迟:根据FDA申报前反馈,将委托对EPCORE DLBCL-2数据进行独立重新评估",
+        "when": null
+      },
+      "src": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000177/gmab_20261204xex99d1.htm"
     },
     {
       "name": "rinatabart sesutecan",
@@ -151,9 +155,9 @@
   "watch": [
     {
       "k": "catalyst",
-      "en": "October pivotal results for epcoritamab, Rina-S and petosemtamab support regulatory discussions and potential 2027 launches.",
-      "zh": "10月epcoritamab、Rina-S和petosemtamab的关键结果支持监管沟通和2027年的潜在上市。",
-      "src": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000146/genmabinterimreportq32026.htm"
+      "en": "October pivotal results for epcoritamab, Rina-S and petosemtamab support potential 2027 launches, but on Dec 4, 2026 Genmab and AbbVie said the US filing for first-line epcoritamab + R-CHOP will be delayed for an independent re-assessment of the data.",
+      "zh": "10月公布的epcoritamab、Rina-S和petosemtamab关键数据支持其可能于2027年上市,但Genmab和AbbVie于2026年12月4日表示,epcoritamab联合R-CHOP一线治疗的美国申报将推迟,以便对数据进行独立重新评估。",
+      "src": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000177/gmab_20261204xex99d1.htm"
     },
     {
       "k": "concentration",
@@ -184,12 +188,17 @@
     [
       "ProfoundBio acquisition including Rina-S completed, May 2024",
       "https://www.sec.gov/Archives/edgar/data/1434265/000155837024008522/tmb-20240521xex99d1.htm"
+    ],
+    [
+      "Genmab/AbbVie epcoritamab regulatory timeline update (SEC 6-K exhibit), Dec 4, 2026",
+      "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000177/gmab_20261204xex99d1.htm"
     ]
   ],
   "gaps": [
     "Pipeline webpage did not expose its full chart in readable text; the full Q3 pipeline table was reviewed instead.",
     "Company phase totals were not verified.",
     "November company presentation establishes Phase 1 for GEN1059, GEN3018, GEN1079, GEN1106 and GEN1119. GEN1059 also has a combined Phase 1/2 trial; the portfolio chart still calls its most advanced stage Phase 1. Undisclosed early targets and origins remain null. Trial completion-year estimates were not treated as company catalyst guidance.",
-    "Rina-S acquisition provenance uses the May 2024 ProfoundBio closing release, older than June 2026. Its first-launch expectation is conditional on regulatory approval; petosemtamab LiGeR-HN2 data are guided for Q1 2027. Other selected next milestones remain unverified."
+    "Rina-S acquisition provenance uses the May 2024 ProfoundBio closing release, older than June 2026. Its first-launch expectation is conditional on regulatory approval; petosemtamab LiGeR-HN2 data are guided for Q1 2027. Other selected next milestones remain unverified.",
+    "December 2026 refresh: ir.genmab.com returned 403; Genmab announcements were read via SEC 6-K exhibits. No new timing was given for the delayed first-line epcoritamab US submission."
   ]
 }

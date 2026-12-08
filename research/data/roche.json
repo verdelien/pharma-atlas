@@ -1,9 +1,9 @@
 {
   "id": "roche",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
-    "en": "Selected programmes include two new medicines in registration and the pending adjuvant giredestrant indication, alongside late-stage oncology, Alzheimer’s disease, inflammatory bowel disease and obesity candidates. Acquisitions and partnerships support immunology and cardiometabolic expansion.",
-    "zh": "入选项目包括两款注册中的新药和待批的giredestrant辅助治疗适应症，以及后期肿瘤、阿尔茨海默病、炎症性肠病和肥胖候选药物。收购和合作支持免疫及心血管代谢领域的拓展。"
+    "en": "Selected programmes include two new medicines in registration (fenebrutinib, vamikibart) and further giredestrant Phase III breast cancer studies, alongside late-stage oncology, Alzheimer’s disease, inflammatory bowel disease and obesity candidates. Acquisitions and partnerships support immunology and cardiometabolic expansion.",
+    "zh": "精选项目包括两款处于注册阶段的新药(fenebrutinib、vamikibart)及更多giredestrant乳腺癌 III 期研究,此外还有肿瘤、阿尔茨海默病、炎症性肠病和肥胖症领域的后期候选药物。收购与合作助力其拓展免疫和心血管代谢领域。"
   },
   "counts": {
     "p1": 39,
@@ -14,7 +14,7 @@
   },
   "items": [
     {
-      "name": "giredestrant (adjuvant breast cancer)",
+      "name": "giredestrant (further breast cancer Phase III programmes)",
       "code": "RG6171",
       "modality": "small molecule",
       "target": {
@@ -22,18 +22,14 @@
         "zh": "雌激素受体降解剂"
       },
       "ind": {
-        "en": "Adjuvant ER-positive, HER2-negative stage I–III breast cancer",
-        "zh": "辅助治疗ER阳性、HER2阴性I-III期乳腺癌"
+        "en": "Endocrine-therapy-resistant ER+/HER2- breast cancer with a CDK4/6 inhibitor (pionERA); also 1L ER+/HER2+ breast cancer maintenance with Phesgo (heredERA)",
+        "zh": "内分泌治疗耐药的ER+/HER2-乳腺癌,联合CDK4/6抑制剂(pionERA);另有一线ER+/HER2+乳腺癌联合Phesgo维持治疗(heredERA)"
       },
-      "phase": "reg",
+      "phase": "3",
       "ta": "Oncology",
       "origin": null,
-      "next": {
-        "en": "FDA decision for adjuvant breast cancer, November 30, 2026",
-        "zh": "FDA辅助治疗乳腺癌决定，2026年11月30日",
-        "when": "2026Q4"
-      },
-      "src": "https://www.roche.com/investors/updates/inv-update-2026-06-02"
+      "next": null,
+      "src": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
     },
     {
       "name": "fenebrutinib",
@@ -181,9 +177,9 @@
   "watch": [
     {
       "k": "catalyst",
-      "en": "Giredestrant plus everolimus was FDA-approved for ESR1-mutated advanced breast cancer on November 16, 2026; the separate adjuvant application has a November 30 target date.",
-      "zh": "Giredestrant联合everolimus于2026年11月16日获FDA批准用于ESR1突变晚期乳腺癌；单独的辅助治疗申请目标日期为11月30日。",
-      "src": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-giredestrant-combination-everolimus-er-positive-her2-negative-esr1-mutated-locally"
+      "en": "Giredestrant (Wilserdly) is now FDA-approved in ESR1-mutated advanced breast cancer (November 16, 2026) and as adjuvant therapy for early breast cancer (November 23, 2026); remaining Phase III studies pionERA and heredERA test further breast cancer settings.",
+      "zh": "Giredestrant(Wilserdly)现已获FDA批准用于ESR1突变晚期乳腺癌(2026年11月16日)及早期乳腺癌辅助治疗(2026年11月23日);其余 III 期研究pionERA和heredERA正在探索更多乳腺癌治疗场景。",
+      "src": "https://www.roche.com/investors/updates/inv-update-2026-11-23"
     },
     {
       "k": "catalyst",
@@ -244,6 +240,10 @@
     [
       "FDA advanced breast cancer approval, November 16, 2026",
       "https://www.fda.gov/drugs/cancer-approvals/fda-approves-giredestrant-combination-everolimus-er-positive-her2-negative-esr1-mutated-locally"
+    ],
+    [
+      "FDA approval of Wilserdly for adjuvant early breast cancer, November 23, 2026",
+      "https://www.roche.com/investors/updates/inv-update-2026-11-23"
     ]
   ],
   "gaps": [
@@ -252,6 +252,7 @@
     "The March 2026 petrelintide release and 2025 annual report published before 2026-06 are used only for mechanism and transaction history. Current stages and indications use October 2026 sources.",
     "Counts combine company-published NME and additional-indication components. Individual assets can occupy several stages; these counts are not directly comparable with companies reporting unique molecules.",
     "Divarasib remained Phase 3 at the pipeline cutoff despite positive results and a company-listed potential approval in 2027; no submitted application was verified.",
-    "The advanced-breast-cancer giredestrant programme is excluded following FDA approval on November 16, 2026; the pending adjuvant indication is retained. Vamikibart guidance is by July 2027, without a verified exact decision date."
+    "approved 2026-11-23: giredestrant/Wilserdly (adjuvant ER+/HER2- early breast cancer), removed; the item is kept as the remaining giredestrant Phase III programmes (pionERA, heredERA). The advanced-breast-cancer (ESR1m, with everolimus) indication was approved on 2026-11-16 and is also excluded.",
+    "Vamikibart guidance is by July 2027, without a verified exact decision date. No readout dates were verified for pionERA or heredERA."
   ]
 }

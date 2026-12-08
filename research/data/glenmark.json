@@ -1,6 +1,6 @@
 {
   "id": "glenmark",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Glenmark combines regional licenses for oncology medicines with IGI's earlier-stage antibody research. Partnered programs drive much of the clinical portfolio.",
     "zh": "Glenmark将肿瘤药物的区域授权与IGI的早期抗体研究相结合。合作项目构成临床组合的主体。"
@@ -94,7 +94,7 @@
     {
       "name": "ISB-2001",
       "code": "ABBV-2001",
-      "modality": "other",
+      "modality": "trispecific",
       "target": {
         "en": "CD38 / BCMA / CD3",
         "zh": "CD38 / BCMA / CD3"
@@ -107,11 +107,11 @@
       "ta": "Oncology",
       "origin": "co-developed",
       "next": {
-        "en": "Updated Phase 1 data at ASH",
-        "zh": "ASH大会公布更新的I期数据",
+        "en": "Updated Phase 1 TRIgnite-1 data (oral presentation) at ASH on December 12, 2026",
+        "zh": "2026年12月12日在ASH上公布 I 期TRIgnite-1更新数据(口头报告)",
         "when": "2026Q4"
       },
-      "src": "https://glenmark.b-cdn.net/gpl_pdfs/Financials/Quarterly/MDA_Q2FY27.pdf"
+      "src": "https://nsearchives.nseindia.com/corporate/GLENMARK_04112026193501_SEPressRelease04112026.pdf"
     },
     {
       "name": "STAR-0310",
@@ -164,6 +164,10 @@
     [
       "Envafolimab license and PD-L1 target, January 2024",
       "https://prnewswire.com/apac/news-releases/alphamab-oncology-and-3dmedicines-entered-into-a-licensing-agreement-with-glenmark-for-kn035-302044003.html"
+    ],
+    [
+      "IGI ISB 2001 ASH 2026 release via NSE, November 4, 2026",
+      "https://nsearchives.nseindia.com/corporate/GLENMARK_04112026193501_SEPressRelease04112026.pdf"
     ]
   ],
   "gaps": [

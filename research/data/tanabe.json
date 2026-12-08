@@ -1,6 +1,6 @@
 {
   "id": "tanabe",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "The pipeline spans neurology, immune disease and oncology, mixing in-house research with licensed antibodies. Late-stage regional filings sit alongside earlier discovery programs.",
     "zh": "该管线涵盖神经病学、免疫疾病和肿瘤,融合自主研究与许可抗体。后期区域性申报与早期发现项目并存。"
@@ -134,9 +134,9 @@
   "watch": [
     {
       "k": "catalyst",
-      "en": "ND0612 remains filed in the US.",
-      "zh": "ND0612仍在美国处于已申报状态。",
-      "src": "https://www.tanabe-pharma.com/en/develop/pipeline.html"
+      "en": "ND0612 is still listed as filed in the US, but on November 19, 2026 Tanabe decided to wind down NeuroDerm, the subsidiary that developed it; the company has not stated what this means for ND0612.",
+      "zh": "ND0612在美国仍显示为已递交申请,但Tanabe于2026年11月19日决定逐步关闭开发该药的子公司NeuroDerm;公司尚未说明这对ND0612意味着什么。",
+      "src": "https://www.tanabe-pharma.com/en/news/rel_261119/main/0/link/e_rel_261119.pdf"
     },
     {
       "k": "deal",
@@ -167,11 +167,20 @@
     [
       "Six-disease vaccine Phase 3 initiation, October 22, 2026",
       "https://www.tanabe-pharma.com/en/news/rel_261022/main/0/link/e_rel_261022.pdf"
+    ],
+    [
+      "NeuroDerm wind-down, November 19, 2026",
+      "https://www.tanabe-pharma.com/en/news/rel_261119/main/0/link/e_rel_261119.pdf"
+    ],
+    [
+      "ADC Therapeutics: Japan acceptance of loncastuximab filing, December 7, 2026",
+      "https://ir.adctherapeutics.com/2026-12-07-ADC-Therapeutics-Licensing-Partner,-Tanabe-Pharma,-Receives-Acceptance-of-ZYNLONTA-Application-for-Relapsed-or-Refractory-DLBCL-in-Japan"
     ]
   ],
   "gaps": [
     "No current quarterly results release located in company news; October pipeline and subsequent filing used.",
     "Pipeline table lags loncastuximab filing; filing announcement takes precedence. Mixed Phase 1/2 is represented as Phase 2.",
-    "No company phase totals or dated next milestones were verified. MT-3534 has no disclosed molecular target. ND0612 is described by its formulation and delivery mechanism."
+    "No company phase totals or dated next milestones were verified. MT-3534 has no disclosed molecular target. ND0612 is described by its formulation and delivery mechanism.",
+    "The NeuroDerm wind-down release (November 19, 2026) does not state ND0612's status; ND0612 is kept as filed because the pipeline page still lists it as US filed. The loncastuximab Japanese filing was accepted per ADC Therapeutics (December 7, 2026); no decision date is stated."
   ]
 }

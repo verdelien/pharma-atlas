@@ -1,6 +1,6 @@
 {
   "id": "ono",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Ono combines oncology filings and label expansions with internally developed gastric-cancer and neuroscience candidates. Licensed late-stage immunology and hematology programs broaden the portfolio.",
     "zh": "Ono将肿瘤申报和标签扩展与自主研发的胃癌和神经科学候选药物相结合。授权引进的后期免疫和血液学项目拓宽了产品组合。"
@@ -8,7 +8,7 @@
   "counts": null,
   "items": [
     {
-      "name": "tirabrutinib (CNS lymphoma)",
+      "name": "tirabrutinib (CNS lymphoma, Japan filing)",
       "code": "ONO-4059",
       "modality": "small molecule",
       "target": {
@@ -16,8 +16,8 @@
         "zh": "BTK"
       },
       "ind": {
-        "en": "CNS lymphoma in the US and Japan; also Phase 3 pemphigus",
-        "zh": "美国和日本中枢神经系统淋巴瘤；另有III期天疱疮"
+        "en": "CNS involvement of malignant lymphoma in Japan (filed June 2026); also Phase 3 steroid-resistant pemphigus in Japan",
+        "zh": "日本恶性淋巴瘤中枢神经系统受累(2026年6月递交申请);另有日本激素抵抗型天疱疮 III 期研究"
       },
       "phase": "reg",
       "ta": "Oncology",
@@ -191,9 +191,9 @@
   "watch": [
     {
       "k": "catalyst",
-      "en": "Tirabrutinib CNS lymphoma and nivolumab thyroid-cancer applications are filed; ONO-4578 and ONO-2808 entered Phase 3.",
-      "zh": "Tirabrutinib中枢神经系统淋巴瘤和nivolumab甲状腺癌申请已提交；ONO-4578和ONO-2808已进入III期。",
-      "src": "https://www.ono-pharma.com/sites/default/files/en/ir/library/financial_results/2026_2r_en%23.pdf"
+      "en": "Tirabrutinib (Velexbru) won US accelerated approval for previously treated PCNSL in December 2026; the Japanese CNS-lymphoma and nivolumab thyroid-cancer applications are still filed, and ONO-4578 and ONO-2808 are in Phase 3.",
+      "zh": "Tirabrutinib(Velexbru)于2026年12月获美国加速批准,用于经治PCNSL;日本的中枢神经系统淋巴瘤及nivolumab甲状腺癌申请仍在审评中,ONO-4578和ONO-2808处于 III 期阶段。",
+      "src": "https://www.ono-pharma.com/en/news/20261204.html"
     },
     {
       "k": "other",
@@ -228,6 +228,10 @@
     [
       "2025 audited financial statements: Qinlock acquired with Deciphera",
       "https://www.ono-pharma.com/sites/default/files/en/ir/independent_auditors_report_2025.pdf"
+    ],
+    [
+      "US FDA approval of Velexbru, December 4, 2026",
+      "https://www.ono-pharma.com/en/news/20261204.html"
     ]
   ],
   "gaps": [
@@ -235,6 +239,7 @@
     "Povetacicept and BHV-1300 remain modality other because a more specific permitted classification was not established.",
     "No dated company readout or regulatory-decision guidance was verified for the selected programmes. The development deck labels its fiscal-year study-completion dates as registry estimates.",
     "ONO-1110 psychiatric programmes were discontinued; the retained item covers pain and bladder indications.",
-    "The 2025 audited statements predate June 2026 and establish ripretinib acquisition with Deciphera; current Japanese filing status comes from October 2026 materials."
+    "The 2025 audited statements predate June 2026 and establish ripretinib acquisition with Deciphera; current Japanese filing status comes from October 2026 materials.",
+    "approved 2026-12-03: tirabrutinib (Velexbru) (US, primary CNS lymphoma after ≥1 prior line), removed; the item now covers the June 2026 Japanese filing for CNS involvement of malignant lymphoma."
   ]
 }

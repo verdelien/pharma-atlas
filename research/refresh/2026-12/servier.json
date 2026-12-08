@@ -1,0 +1,22 @@
+{
+  "id": "servier",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "darovasertib",
+      "field": "next",
+      "from": null,
+      "to": "US FDA decision (PDUFA May 30, 2027) on partner IDEAYA's NDA for darovasertib + crizotinib in metastatic uveal melanoma; Servier holds rights outside the US",
+      "src": "https://ir.ideayabio.com/2026-11-30-IDEAYA-Biosciences-Announces-FDA-Acceptance-of-New-Drug-Application-for-Darovasertib-in-Combination-with-Crizotinib-for-Patients-with-Metastatic-Uveal-Melanoma"
+    },
+    {
+      "item": "watch: darovasertib",
+      "field": "watch",
+      "from": null,
+      "to": "FDA accepted IDEAYA's darovasertib + crizotinib NDA in metastatic uveal melanoma with priority review (PDUFA May 30, 2027); Servier's ex-US filings have not been dated.",
+      "src": "https://ir.ideayabio.com/2026-11-30-IDEAYA-Biosciences-Announces-FDA-Acceptance-of-New-Drug-Application-for-Darovasertib-in-Combination-with-Crizotinib-for-Patients-with-Metastatic-Uveal-Melanoma"
+    }
+  ],
+  "no_change_note": null
+}

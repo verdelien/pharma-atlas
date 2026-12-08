@@ -1,0 +1,15 @@
+{
+  "id": "daiichi",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "gocatamig",
+      "field": "modality",
+      "from": "other",
+      "to": "trispecific",
+      "src": "https://www.msd.com/research/product-pipeline/"
+    }
+  ],
+  "no_change_note": null
+}

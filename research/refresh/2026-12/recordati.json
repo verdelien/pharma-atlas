@@ -1,0 +1,15 @@
+{
+  "id": "recordati",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "watch",
+      "field": "watch",
+      "from": null,
+      "to": "added: shares delisted on 24 November 2026 after Respighi BidCo/CVC takeover",
+      "src": "https://dg0hkcpvy5xbq.cloudfront.net/wp-content/uploads/2026/11/24173725/Comunicato-avvenuto-delisting-ENG.pdf"
+    }
+  ],
+  "no_change_note": null
+}

@@ -1,6 +1,6 @@
 {
   "id": "recordati",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Rare-disease development combines lifecycle extensions with externally sourced assets. Near-term milestones include metabolic-disease data and neurological regulatory submissions.",
     "zh": "罕见病开发将生命周期延长与外部引进资产相结合。近期里程碑包括代谢疾病数据和神经系统监管申报。"
@@ -114,6 +114,12 @@
       "en": "September 2026 net debt was €1.70 billion, around 1.6 times EBITDA.",
       "zh": "2026年9月净债务为17.0亿欧元，约为EBITDA的1.6倍。",
       "src": "https://dg0hkcpvy5xbq.cloudfront.net/wp-content/uploads/2026/11/10160940/Press-Release_9M-2026-Results.pdf"
+    },
+    {
+      "k": "deal",
+      "en": "Respighi BidCo (the CVC-led offeror) completed the squeeze-out of minority shareholders, and Recordati shares were delisted from Euronext Milan on 24 November 2026. Recordati is now privately held.",
+      "zh": "Respighi BidCo(由CVC牵头的收购方)已完成对少数股东的强制收购,Recordati股票于2026年11月24日从Euronext Milan退市。Recordati现为私有公司。",
+      "src": "https://dg0hkcpvy5xbq.cloudfront.net/wp-content/uploads/2026/11/24173725/Comunicato-avvenuto-delisting-ENG.pdf"
     }
   ],
   "sources": [
@@ -140,6 +146,10 @@
     [
       "Ionis Q3 2026: zilganersen US approval",
       "https://ir.ionis.com/news-releases/news-release-details/ionis-reports-third-quarter-2026-financial-results-and"
+    ],
+    [
+      "Delisting notice issued by Recordati on behalf of Respighi BidCo, 24 November 2026",
+      "https://dg0hkcpvy5xbq.cloudfront.net/wp-content/uploads/2026/11/24173725/Comunicato-avvenuto-delisting-ENG.pdf"
     ]
   ],
   "gaps": [
@@ -148,6 +158,7 @@
     "mRNA-3927 Phase 2 is stated by Moderna's May 28, 2026 pipeline, before June 2026. The November Recordati presentation confirms registrational-study results expected by year-end without assigning a numbered phase.",
     "Zilganersen was removed because Ionis confirms US approval in its November 9, 2026 results; Recordati's remaining plans are regional submissions for the same indication.",
     "The April 2026 annual report predates June 2026 and supports mechanisms and acquired rights only; current milestones come from November 2026.",
-    "Antisense and mRNA therapies use modality other because the required vocabulary has no dedicated category."
+    "Antisense and mRNA therapies use modality other because the required vocabulary has no dedicated category.",
+    "Refresh 2026-12-08: no pipeline changes found in Recordati releases to 2026-12-08. mRNA-3927 registrational results and the pasireotide Phase 3 plan (both guided for year-end 2026) were not yet reported. The September 2026 net-debt figure predates the take-private and was not restated by the company."
   ]
 }

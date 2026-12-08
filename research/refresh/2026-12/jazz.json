@@ -1,0 +1,29 @@
+{
+  "id": "jazz",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "JZP6979",
+      "field": "next",
+      "from": "Initial patient data expected at a medical meeting in Q4 2026 (2026Q4)",
+      "to": null,
+      "src": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy-302957932.html"
+    },
+    {
+      "item": "JZP6979",
+      "field": "src",
+      "from": "https://www.jazzpharma.com/sites/jazzpharmaceuticals/files/2026-10/Jazz%20Pharmaceuticals%20Pipeline%20Overview_November%202026.pdf",
+      "to": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy-302957932.html",
+      "src": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy-302957932.html"
+    },
+    {
+      "item": "watch: JZP6979 catalyst",
+      "field": "watch",
+      "from": "Initial JZP6979 patient data expected in Q4 2026",
+      "to": "data presented Dec 4, 2026; supports ongoing registrational trial",
+      "src": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy-302957932.html"
+    }
+  ],
+  "no_change_note": null
+}

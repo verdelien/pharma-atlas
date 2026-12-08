@@ -1,0 +1,36 @@
+{
+  "id": "roche",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "giredestrant (adjuvant breast cancer)",
+      "field": "phase",
+      "from": "reg",
+      "to": "approved (removed); item kept as giredestrant further Phase III programmes (pionERA, heredERA), phase 3",
+      "src": "https://www.roche.com/investors/updates/inv-update-2026-11-23"
+    },
+    {
+      "item": "giredestrant",
+      "field": "next",
+      "from": "FDA decision for adjuvant breast cancer, November 30, 2026",
+      "to": null,
+      "src": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
+    },
+    {
+      "item": "summary",
+      "field": "summary",
+      "from": "mentions pending adjuvant giredestrant",
+      "to": "mentions further giredestrant Phase III studies",
+      "src": "https://www.roche.com/investors/updates/inv-update-2026-11-23"
+    },
+    {
+      "item": "watch",
+      "field": "catalyst",
+      "from": "adjuvant application pending, Nov 30 target",
+      "to": "adjuvant approved Nov 23, 2026",
+      "src": "https://www.roche.com/investors/updates/inv-update-2026-11-23"
+    }
+  ],
+  "no_change_note": null
+}

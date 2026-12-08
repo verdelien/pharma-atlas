@@ -1,6 +1,6 @@
 {
   "id": "novartis",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "A broad late-stage portfolio spans immune diseases, neuromuscular disorders, oncology and cardiovascular disease. Acquisitions and licensing contribute several important assets.",
     "zh": "广泛的后期产品组合涵盖免疫疾病、神经肌肉疾病、肿瘤和心血管疾病。收购和授权引进贡献了若干重要资产。"
@@ -23,11 +23,11 @@
       "ta": "Immunology",
       "origin": null,
       "next": {
-        "en": "Regulatory review of Sjögren's applications",
-        "zh": "干燥综合征申请的监管审评",
-        "when": null
+        "en": "US approval decision in Sjögren's disease expected (pending US approval)",
+        "zh": "预计美国就干燥综合征(Sjögren's disease)作出审批决定(尚待美国批准)",
+        "when": "2026Q4"
       },
-      "src": "https://www.novartis.com/research-development/novartis-pipeline?page=4"
+      "src": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
     },
     {
       "name": "pelabresib",
@@ -45,11 +45,11 @@
       "ta": "Hematology",
       "origin": "acquired",
       "next": {
-        "en": "EU regulatory review",
-        "zh": "欧盟监管审评",
-        "when": null
+        "en": "EU approval expected",
+        "zh": "预计获得欧盟批准",
+        "when": "2027"
       },
-      "src": "https://www.novartis.com/sites/novartis_com/files/q3-2026-interim-financial-report-en.pdf"
+      "src": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
     },
     {
       "name": "del-zota",
@@ -67,11 +67,11 @@
       "ta": "Rare disease",
       "origin": "acquired",
       "next": {
-        "en": "FDA priority review",
-        "zh": "FDA优先审评",
-        "when": null
+        "en": "US approval expected (under FDA priority review for accelerated approval)",
+        "zh": "预计获得美国批准(正在接受FDA加速批准的优先审评)",
+        "when": "2027"
       },
-      "src": "https://www.novartis.com/us-en/news/media-releases/novartis-provides-update-delpacibart-etedesiran-del-desiran-phase-iii-harbor-study-treatment-myotonic-dystrophy-type-1-dm1?trk=article-ssr-frontend-pulse_little-text-block"
+      "src": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
     },
     {
       "name": "ganaplacide + lumefantrine",
@@ -111,11 +111,11 @@
       "ta": "Rare disease",
       "origin": "acquired",
       "next": {
-        "en": "FDA meeting on biomarker data",
-        "zh": "与FDA就生物标志物数据举行会议",
-        "when": "2026Q4"
+        "en": "Phase III readout; base case remains filing on Phase III",
+        "zh": "III 期数据读出;基本预期仍为基于 III 期数据递交申请",
+        "when": "2029"
       },
-      "src": "https://www.novartis.com/sites/novartis_com/files/q3-2026-interim-financial-report-en.pdf"
+      "src": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
     },
     {
       "name": "zigakibart",
@@ -133,11 +133,11 @@
       "ta": "Immunology",
       "origin": "acquired",
       "next": {
-        "en": "First planned submission",
-        "zh": "首次计划申报",
-        "when": "2027"
+        "en": "Phase III IgAN readout",
+        "zh": "IgAN III 期数据读出",
+        "when": "2027H1"
       },
-      "src": "https://www.novartis.com/research-development/novartis-pipeline?page=1"
+      "src": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
     },
     {
       "name": "abelacimab",
@@ -155,11 +155,11 @@
       "ta": "Cardiovascular",
       "origin": "internal",
       "next": {
-        "en": "First planned submission",
-        "zh": "首次计划申报",
-        "when": "2028"
+        "en": "Phase III SPAF readout mid-2027 (event-driven); first submission now expected 2027",
+        "zh": "SPAF III 期数据于2027年年中读出(事件驱动);首次申报现预计在2027年",
+        "when": "2027"
       },
-      "src": "https://www.novartis.com/research-development/novartis-pipeline?page=3"
+      "src": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
     },
     {
       "name": "votoplam",
@@ -187,9 +187,9 @@
   "watch": [
     {
       "k": "catalyst",
-      "en": "Four selected assets are already in regulatory review.",
-      "zh": "四项入选资产已处于监管审评阶段。",
-      "src": "https://www.novartis.com/sites/novartis_com/files/q3-2026-interim-financial-report-en.pdf"
+      "en": "Four selected assets are in regulatory review; Novartis lists a US ianalumab decision for Q4 2026 and del-zota (US) and pelabresib (EU) approvals for 2027.",
+      "zh": "四项精选资产正在接受监管审评;Novartis预计ianalumab将于2026年第四季度获得美国决定,del-zota(美国)和pelabresib(欧盟)预计于2027年获批。",
+      "src": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
     },
     {
       "k": "other",
@@ -276,16 +276,21 @@
     [
       "Ganaplacide joint research and development with MMV, November 2022",
       "https://www.novartis.com/news/media-releases/novartis-and-medicines-malaria-venture-announce-decision-move-phase-3-study-novel-ganaplacidelumefantrine-sdf-combination-adults-and-children-malaria"
+    ],
+    [
+      "Meet Novartis Management presentation, November 19, 2026",
+      "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
     ]
   ],
   "gaps": [
     "No complete company-reported phase-count breakdown was verified; counts is null, not a count of selected items.",
     "Ianalumab discovery origin was not established precisely; origin remains null.",
-    "Review decision dates were not verified for the four registration assets; next.when is null.",
+    "Ganaplacide/lumefantrine review decision date not verified (next.when null); ianalumab, del-zota and pelabresib timing follows the November 19, 2026 Meet Novartis Management presentation, which gives quarters/years, not exact action dates.",
     "del-zota is an antibody–oligonucleotide conjugate, represented by the allowed modality 'other'; del-brax uses antibody-conjugated siRNA.",
     "Historical sources older than 2026-06 are used only for provenance: MorphoSys (2024) and Chinook (2023), not current stage or catalyst timing. Anthos (2025) supports abelacimab provenance/mechanism; the April 2026 PTC release supports votoplam mechanism.",
     "Approved remibrutinib and other marketed assets with only unfiled extensions are excluded under the brief. HARBOR and HORIZON setbacks remain in watch rather than being presented as upcoming successful catalysts.",
     "Abelacimab originated at Novartis, was licensed to Anthos, and returned through the Anthos acquisition. origin is 'internal' for discovery provenance; this does not imply uninterrupted internal ownership.",
-    "The November 2022 ganaplacide/MMV release establishes joint research and development only; current registration status comes from Q3 2026."
+    "The November 2022 ganaplacide/MMV release establishes joint research and development only; current registration status comes from Q3 2026.",
+    "December 2026 refresh: no approvals, discontinuations or phase changes found for the selected items between 2026-11-18 and 2026-12-08; farabursen Phase III start (planned by end-2026) not yet confirmed, so not added."
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "sinobio",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "The group has late-stage oncology and respiratory assets alongside liver/metabolic research, combining internal development and partnerships. ([R&D overview](https://www.en.sbpgroup.com/rd-innovation/))",
     "zh": "集团拥有后期肿瘤和呼吸资产以及肝病/代谢研究，将内部开发与合作相结合。（[研发概览](https://www.en.sbpgroup.com/rd-innovation/)）"
@@ -104,28 +104,6 @@
       "src": "https://www.en.sbpgroup.com/userfiles/files/E26085692-Sino%20Bio-IR26.pdf"
     },
     {
-      "name": "bepirovirsen",
-      "code": null,
-      "modality": "other",
-      "target": {
-        "en": "HBV messenger RNA and pregenomic RNA",
-        "zh": "HBV信使RNA和前基因组RNA"
-      },
-      "ind": {
-        "en": "Chronic hepatitis B in mainland China",
-        "zh": "中国大陆慢性乙型肝炎"
-      },
-      "phase": "reg",
-      "ta": "Infectious disease",
-      "origin": "licensed",
-      "next": {
-        "en": "NMPA regulatory decision",
-        "zh": "NMPA监管决定",
-        "when": "2027H1"
-      },
-      "src": "https://www.en.sbpgroup.com/userfiles/files/E26085692-Sino%20Bio-IR26.pdf"
-    },
-    {
       "name": "TQC2731",
       "code": "TQC2731",
       "modality": "antibody",
@@ -200,10 +178,10 @@
   ],
   "watch": [
     {
-      "k": "catalyst",
-      "en": "Bepirovirsen's China regulatory decision is expected in H1 2027.",
-      "zh": "Bepirovirsen的中国监管决定预计于2027年上半年作出。",
-      "src": "https://www.en.sbpgroup.com/userfiles/files/E26085692-Sino%20Bio-IR26.pdf"
+      "k": "other",
+      "en": "Bepirovirsen (Hibsago, licensed from GSK) was approved in China on Nov 26, 2026, ahead of the H1 2027 guidance; it now moves from pipeline to launch.",
+      "zh": "Bepirovirsen(Hibsago,引进自GSK)于2026年11月26日在中国获批,早于2027年上半年的指引;该产品现已从研发管线转入上市阶段。",
+      "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700099.pdf"
     },
     {
       "k": "deal",
@@ -272,6 +250,10 @@
     [
       "Bepirovirsen RNA target and regional approval context, November 2026",
       "https://www.gsk.com/en-gb/media/press-releases/gsk-showcases-progress-in-liver-portfolio-at-aasld-2026"
+    ],
+    [
+      "HKEX announcement: bepirovirsen approved in China, Nov 27, 2026",
+      "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700099.pdf"
     ]
   ],
   "gaps": [
@@ -280,6 +262,7 @@
     "Bepirovirsen is an antisense oligonucleotide, represented as modality other because the allowed modality list lacks ASO. Its exact development code was not verified.",
     "Origins remain unverified for M701 and tecotabart vedotin. Lanifibranor’s licence is established by a September 2022 source, older than June 2026. Bepirovirsen is a mainland-China commercial partnership with GSK, represented as licensed.",
     "TQB2102 Phase 3 breast-cancer data were presented at ESMO on October 23, 2026; this completed event is not a next milestone. No future milestone was verified for the nine selected assets besides bepirovirsen.",
-    "Bepirovirsen is approved in Japan and the US; the retained registration entry refers specifically to the pending mainland-China application and CTTQ commercial rights."
+    "Bepirovirsen is approved in Japan and the US; the retained registration entry refers specifically to the pending mainland-China application and CTTQ commercial rights.",
+    "approved 2026-11-26: bepirovirsen (chronic hepatitis B, China NMPA), removed."
   ]
 }

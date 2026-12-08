@@ -1,0 +1,29 @@
+{
+  "id": "argenx",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "Empasiprubart",
+      "field": "next",
+      "from": "EMPASSION MMN topline results; December 2026 (2026Q4)",
+      "to": "EMPASSION positive (Dec 2, 2026); CIDP Phase 3 topline 2027H2",
+      "src": "https://argenx.com/news/2026/press-release-3413643"
+    },
+    {
+      "item": "Empasiprubart",
+      "field": "src",
+      "from": "https://argenx.com/news/2026/press-release-3386023",
+      "to": "https://argenx.com/news/2026/press-release-3413643",
+      "src": "https://argenx.com/news/2026/press-release-3413643"
+    },
+    {
+      "item": "watch",
+      "field": "catalyst",
+      "from": "MMN data expected December 2026",
+      "to": "MMN Phase 3 positive; CIDP data 2027H2",
+      "src": "https://argenx.com/news/2026/press-release-3413643"
+    }
+  ],
+  "no_change_note": null
+}

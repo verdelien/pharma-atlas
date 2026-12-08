@@ -1,0 +1,29 @@
+{
+  "id": "gsk",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "neladalkib",
+      "field": "phase",
+      "from": "reg",
+      "to": "approved (removed); kept as 1L ALKAZAR Phase 3 programme",
+      "src": "https://www.gsk.com/en-gb/media/press-releases/nelkarmi-neladalkib-approved-in-the-us-for-previously-treated-advanced-alk-positive-non-small-cell-lung-cancer/"
+    },
+    {
+      "item": "zidesamtinib (1L ROS1-positive NSCLC)",
+      "field": "new item",
+      "from": null,
+      "to": "reg (FDA PDUFA 2027-07-23)",
+      "src": "https://www.gsk.com/en-gb/media/press-releases/jideytro-zidesamtinib-accepted-for-review-by-the-us-fda-to-expand-use-to-all-adult-patients-with-advanced-or-metastatic-ros1-positive-non-small-cell-lung-cancer/"
+    },
+    {
+      "item": "watch:catalyst",
+      "field": "en",
+      "from": "Neladalkib FDA action date Nov 27, 2026",
+      "to": "Zidesamtinib PDUFA July 23, 2027; depemokimab EGPA filings H1 2027",
+      "src": "https://www.gsk.com/en-gb/media/press-releases/jideytro-zidesamtinib-accepted-for-review-by-the-us-fda-to-expand-use-to-all-adult-patients-with-advanced-or-metastatic-ros1-positive-non-small-cell-lung-cancer/"
+    }
+  ],
+  "no_change_note": null
+}

@@ -1,0 +1,50 @@
+{
+  "id": "nipponshinyaku",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "deramiocel",
+      "field": "phase",
+      "from": "reg",
+      "to": "3 (FDA complete response letter 2026-11-20; BLA not approved)",
+      "src": "https://www.nippon-shinyaku.co.jp/english/ir/ir_news.php?id=3858"
+    },
+    {
+      "item": "deramiocel",
+      "field": "next",
+      "from": "FDA target action date November 22, 2026 (2026Q4)",
+      "to": "Capricor plans an FDA Type A meeting; formal dispute resolution under evaluation (no date)",
+      "src": "https://www.capricor.com/investors/news-events/press-releases/detail/363/capricor-releases-additional-analyses-supporting-hope-3"
+    },
+    {
+      "item": "MCO-010 (Mogenry)",
+      "field": "added",
+      "from": null,
+      "to": "reg (Japan filing Sep 2026; Nippon Shinyaku exclusive Japanese commercialization rights, Nov 24 2026)",
+      "src": "https://www.nippon-shinyaku.co.jp/english/ir/ir_news.php?id=3855"
+    },
+    {
+      "item": "NS-035",
+      "field": "removed",
+      "from": "2",
+      "to": "dropped to keep 10 items (least important early item)",
+      "src": "https://www.nippon-shinyaku.co.jp/english/ir/financial/develop.php"
+    },
+    {
+      "item": "watch:catalyst",
+      "field": "en",
+      "from": "Deramiocel FDA target action date was extended to November 22, 2026.",
+      "to": "FDA CRL for deramiocel on Nov 20, 2026 (data-integrity deficiencies); Capricor plans Type A meeting",
+      "src": "https://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/statement-deramiocel-bla-duchenne-muscular-dystrophy"
+    },
+    {
+      "item": "watch:deal",
+      "field": "added",
+      "from": null,
+      "to": "Exclusive Japanese commercialization rights to MCO-010",
+      "src": "https://www.nippon-shinyaku.co.jp/english/ir/ir_news.php?id=3855"
+    }
+  ],
+  "no_change_note": null
+}

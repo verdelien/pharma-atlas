@@ -1,0 +1,15 @@
+{
+  "id": "chugai",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "satralizumab",
+      "field": "next",
+      "from": null,
+      "to": "US FDA MOGAD decision expected January 2027 (2027Q1)",
+      "src": "https://www.gene.com/media/press-releases/15137/2026-10-15/fda-approves-genentechs-enspryng-a-first"
+    }
+  ],
+  "no_change_note": null
+}

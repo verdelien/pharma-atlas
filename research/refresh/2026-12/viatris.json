@@ -1,0 +1,22 @@
+{
+ "id": "viatris",
+ "checked": "2026-12-08",
+ "changed": true,
+ "changes": [
+  {
+   "item": "PCRX-201 (enekinragene inzadenovec)",
+   "field": "item",
+   "from": null,
+   "to": "added (phase 2, acquired with Pacira)",
+   "src": "https://newsroom.viatris.com/2026-10-08-Viatris-Agrees-to-Acquire-Pacira-BioSciences,-Advancing-Its-Innovative-Medicines-Strategy-and-Becoming-a-Leader-in-Non-Opioid-Pain-Therapies"
+  },
+  {
+   "item": "watch: Pacira acquisition",
+   "field": "watch",
+   "from": "closing expected by end-November; completion not established",
+   "to": "completed November 17, 2026",
+   "src": "https://newsroom.viatris.com/2026-11-17-Viatris-Completes-Acquisition-of-Pacira-BioSciences"
+  }
+ ],
+ "no_change_note": null
+}

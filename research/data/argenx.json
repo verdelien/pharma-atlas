@@ -1,6 +1,6 @@
 {
   "id": "argenx",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "argenx combines filed VYVGART expansions with major Phase 3 programmes in myositis, ITP and Graves’ disease, plus registrational Sjogren’s development. Empasiprubart and acquired FB102 broaden the immunology pipeline beyond FcRn.",
     "zh": "argenx 将已申报的 VYVGART 适应症拓展与肌炎、ITP 和 Graves 病的重大 III 期项目相结合,并开展干燥综合征的注册性研究。Empasiprubart 和收购获得的 FB102 使免疫学管线拓展到 FcRn 之外。"
@@ -45,11 +45,11 @@
       "ta": "Immunology",
       "origin": null,
       "next": {
-        "en": "EMPASSION MMN topline results; December 2026",
-        "zh": "EMPASSION MMN topline结果;2026年12月",
-        "when": "2026Q4"
+        "en": "MMN Phase 3 EMPASSION met its primary endpoint (December 2, 2026); topline CIDP Phase 3 EMVIGORATE and EMNERGIZE results expected 2027H2",
+        "zh": "MMN III 期EMPASSION研究达到主要终点(2026年12月2日);CIDP III 期EMVIGORATE和EMNERGIZE顶线结果预计于2027年下半年公布",
+        "when": "2027H2"
       },
-      "src": "https://argenx.com/news/2026/press-release-3386023"
+      "src": "https://argenx.com/news/2026/press-release-3413643"
     },
     {
       "name": "FB102",
@@ -181,9 +181,9 @@
     },
     {
       "k": "catalyst",
-      "en": "Empasiprubart MMN data are expected December 2026; CIDP data in 2027H2.",
-      "zh": "Empasiprubart 的 MMN 数据预计 2026 年 12 月公布;CIDP 数据预计 2027 年下半年公布。",
-      "src": "https://argenx.com/news/2026/press-release-3386023"
+      "en": "Empasiprubart met the EMPASSION MMN Phase 3 primary endpoint versus IVIg on December 2, 2026; argenx plans to engage regulators, and CIDP Phase 3 topline results are expected in 2027H2.",
+      "zh": "2026年12月2日,empasiprubart在EMPASSION MMN III 期研究中对比IVIg达到主要终点;argenx计划与监管机构沟通,CIDP III 期顶线结果预计于2027年下半年公布。",
+      "src": "https://argenx.com/news/2026/press-release-3413643"
     },
     {
       "k": "concentration",
@@ -238,6 +238,10 @@
     [
       "January 2026 corporate presentation: ARGX-121 IgA antibody",
       "https://argenx.com/content/dam/argenx-corp/investors/events-presentations/2026_JPM_Slides_argenx_2026_Corp_Presentation.pdf"
+    ],
+    [
+      "EMPASSION topline results, December 2, 2026",
+      "https://argenx.com/news/2026/press-release-3413643"
     ]
   ],
   "gaps": [
@@ -250,6 +254,7 @@
     "Primary ITP is already approved in Japan, but the selected ADVANCE-NEXT development concerns further registration. No new item is created for an already approved adult gMG/CIDP use or delivery-device change. The February 2027 FDA date concerns paediatric gMG, not ocular MG.",
     "The January 2026 corporate presentation predates 2026-06 and is used only for ARGX-121 antibody modality; Phase 2 status follows the October update.",
     "Efgartigimod is an engineered Fc fragment, represented as other rather than a full antibody; company descriptions of its FcRn mechanism and current filings remain unchanged.",
-    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation."
+    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
+    "No MMN filing date for empasiprubart was stated in the December 2, 2026 release; the CIDP timing comes from the Q3 2026 results release."
   ]
 }

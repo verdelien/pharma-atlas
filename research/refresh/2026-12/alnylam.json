@@ -1,0 +1,15 @@
+{
+  "id": "alnylam",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "cemdisiran",
+      "field": "phase",
+      "from": "reg",
+      "to": "approved (removed)",
+      "src": "https://investors.alnylam.com/press-release?id=10d98b15-1f66-4478-a56b-acc5dfc93feb"
+    }
+  ],
+  "no_change_note": null
+}

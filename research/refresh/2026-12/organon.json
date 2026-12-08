@@ -1,0 +1,15 @@
+{
+  "id": "organon",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "watch: Sun Pharma deal",
+      "field": "watch",
+      "from": "September filing describes transaction as pending",
+      "to": "December 1, 2026 8-K: closing still pending",
+      "src": "https://www.sec.gov/Archives/edgar/data/1821825/000110465926133083/tm2630939d1_8k.htm"
+    }
+  ],
+  "no_change_note": null
+}

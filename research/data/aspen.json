@@ -1,6 +1,6 @@
 {
   "id": "aspen",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Aspen emphasizes established brands, complex manufacturing and regional registrations rather than a broad novel-drug research pipeline. Licensed HIV prevention and generic GLP-1 expansion are notable development opportunities.",
     "zh": "Aspen 侧重成熟品牌、复杂生产工艺和区域注册,而非广泛的创新药研发管线。授权引进的 HIV 预防药物和 GLP-1 仿制药扩张是值得关注的开发机会。"
@@ -13,14 +13,14 @@
       "modality": null,
       "target": null,
       "ind": {
-        "en": "Diabetes; regional registration expansion beyond Canada",
-        "zh": "糖尿病;在加拿大以外地区扩大注册"
+        "en": "Type 2 diabetes; approved in Canada (July 2026), Brazil and South Africa (November 2026); further emerging-market registrations pending",
+        "zh": "2型糖尿病;已在加拿大(2026年7月)、巴西和南非(2026年11月)获批;其他新兴市场注册仍待审批"
       },
       "phase": "reg",
       "ta": "Metabolic",
       "origin": null,
       "next": null,
-      "src": "https://www.aspenpharma.com/media/"
+      "src": "https://novuspressbulletin.co.za/blog/regulatory-approvals-for-aspen-s-generic-injectable-semaglutide-in-brazil-and-south-africa"
     },
     {
       "name": "alimatravir",
@@ -54,9 +54,9 @@
     },
     {
       "k": "other",
-      "en": "Canadian semaglutide commercialization depends on API supply from Dr. Reddy's.",
-      "zh": "semaglutide 在加拿大的商业化依赖 Dr. Reddy's 的原料药供应。",
-      "src": "https://www.aspenpharma.com/strong-execution-positions-aspen-for-sustainable-growth/"
+      "en": "Aspen expects generic semaglutide commercialisation to begin in Canada, Brazil and South Africa over the next few months; Canadian supply had depended on API from Dr. Reddy's.",
+      "zh": "Aspen预计未来几个月将在加拿大、巴西和南非开始商业化仿制司美格鲁肽;加拿大的供应此前依赖Dr. Reddy's提供的原料药。",
+      "src": "https://novuspressbulletin.co.za/blog/regulatory-approvals-for-aspen-s-generic-injectable-semaglutide-in-brazil-and-south-africa"
     },
     {
       "k": "balance",
@@ -95,11 +95,15 @@
     [
       "Merck August 2026 remarks: Phase 3 readouts anticipated in 2027",
       "https://web.archive.org/web/20260907123044/https://www.merck.com/wp-content/uploads/sites/124/2026/08/2Q26-Merck-Prepared-Remarks.pdf"
+    ],
+    [
+      "Aspen release: generic semaglutide approvals in Brazil and South Africa (November 2026, reposted December 2)",
+      "https://novuspressbulletin.co.za/blog/regulatory-approvals-for-aspen-s-generic-injectable-semaglutide-in-brazil-and-south-africa"
     ]
   ],
   "gaps": [
     "No comprehensive asset-by-phase pipeline page found. FY2026 report/presentation landing pages returned 403; reachable company financial-results release used. Only two distinct development assets retained.",
-    "Semaglutide registration evidence is September 2026; exact November status in each market was not verified, so no country-specific pending claim is made. Canadian approval is excluded from phase assessment.",
+    "Semaglutide: Brazil and South Africa approvals (Aspen release, November 2026) and Canada (July 2026) verified; the remaining pending markets are not named by Aspen, so the item stays 'reg' for further regional registrations. The JSE SENS PDF returned 403; the Aspen release text was read from the Novus press-bulletin repost.",
     "No published phase totals located. Semaglutide modality, target, origin and next milestone remain unverified and null. Alimatravir target and modality follow MSD/ Merck descriptions; 2027 readouts follow its August 2026 guidance.",
     "Viramal license announcement predates June 2026 and does not name assets/stages; excluded from items.",
     "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation."

@@ -1,6 +1,6 @@
 {
   "id": "sanofi",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Immunology, rare diseases and vaccines anchor the pipeline, with selected neurology programmes. Recent portfolio pruning and an expanded Regeneron alliance make pipeline renewal central.",
     "zh": "免疫、罕见病和疫苗是管线的支柱，并有部分神经科项目。近期产品组合精简和扩大的Regeneron联盟使管线更新成为核心。"
@@ -13,28 +13,6 @@
     "note": "Company-reported clinical-stage projects on the pipeline page, as of September 30, 2026; linked to October 30 Q3 results. These are projects/indications, not unique assets."
   },
   "items": [
-    {
-      "name": "venglustat",
-      "code": null,
-      "modality": "small molecule",
-      "target": {
-        "en": "Glucosylceramide synthase inhibitor",
-        "zh": "葡萄糖神经酰胺合成酶抑制剂"
-      },
-      "ind": {
-        "en": "Gaucher disease type 3",
-        "zh": "3型Gaucher病"
-      },
-      "phase": "reg",
-      "ta": "Rare disease",
-      "origin": null,
-      "next": {
-        "en": "EU/Japan regulatory decisions",
-        "zh": "欧盟/日本监管决定",
-        "when": "2027"
-      },
-      "src": "https://www.sanofi.com/assets/dotcom/content-app/events/quaterly-results/2026/2026-q3-2026-results/2026_10_30_Sanofi_Q3_2026_Results.pdf"
-    },
     {
       "name": "frexalimab",
       "code": "SAR441344",
@@ -232,6 +210,12 @@
       "en": "Amlitelimab filings are not being pursued and itepekimab development was discontinued.",
       "zh": "不再推进amlitelimab的申报，itepekimab的开发已终止。",
       "src": "https://www.sanofi.com/assets/dotcom/content-app/events/quaterly-results/2026/2026-q3-2026-results/SAN-EP-Transcript_2026-10-30.pdf"
+    },
+    {
+      "k": "deal",
+      "en": "Sanofi agreed on November 24, 2026 to buy Insmed for $41.0bn in cash, adding Brinsupri, Arikayce and the Phase 3 inhaled prostanoid TPIP; closing is expected in H1 2027, subject to shareholder and regulatory approvals.",
+      "zh": "Sanofi于2026年11月24日同意以410亿美元现金收购Insmed,将获得Brinsupri、Arikayce以及 III 期吸入型前列腺素类药物TPIP;交易预计于2027年上半年完成,尚需股东和监管机构批准。",
+      "src": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-24-06-30-00-3409002"
     }
   ],
   "sources": [
@@ -266,12 +250,22 @@
     [
       "Inhibrx acquisition completion, May 30, 2024",
       "https://www.sanofi.com/en/media-room/press-releases/2024/2024-05-30-13-01-38-2890833"
+    ],
+    [
+      "Infilbray (venglustat) US approval, November 18, 2026",
+      "https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-18-22-19-06-3406209"
+    ],
+    [
+      "Insmed acquisition agreement, November 24, 2026",
+      "https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-24-06-30-00-3409002"
     ]
   ],
   "gaps": [
     "Unverified development codes are null. Elenestinib has no verified next milestone or date in the reviewed sources, so next is null.",
     "Frexalimab and duvakitug 2028 timing and programme discontinuations are stated in the company-hosted call transcript; the results website cautions that its transcript may contain errors.",
     "Lunsekimig's selected stage is Phase 3 COPD; its dated next milestone refers to a separate Phase 2 high-risk asthma programme. COPD readouts were indicated for 2029 in the transcript.",
-    "Origins remain unverified for venglustat, riliprubart, lunsekimig and brivekimig. Historical licensing/acquisition sources predate June 2026; current phases and milestones use Q3 2026 materials. Efdoralprin alfa is a fusion protein, mapped to other."
+    "Origins remain unverified for riliprubart, lunsekimig and brivekimig. Historical licensing/acquisition sources predate June 2026; current phases and milestones use Q3 2026 materials. Efdoralprin alfa is a fusion protein, mapped to other.",
+    "approved 2026-11-18: venglustat (Infilbray, neurological manifestations of Type 3 Gaucher disease, US), removed; EU/Japan decisions still pending.",
+    "Insmed assets (TPIP, brensocatib) are not added as items because the acquisition had not closed by 2026-12-08."
   ]
 }

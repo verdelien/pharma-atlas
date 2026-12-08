@@ -1,12 +1,31 @@
 {
   "id": "ipsen",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Ipsen's pipeline spans oncology, rare disease and neuroscience; recent acquisitions added navtemadlin and potravitug. ([Q3 update](https://www.ipsen.com/press-release/ipsen-delivers-outstanding-sales-growth-in-the-first-nine-months-of-2026-and-further-upgrades-its-full-year-guidance-3386012))",
     "zh": "Ipsen的管线涵盖肿瘤、罕见病和神经科学;近期收购增加了navtemadlin和potravitug。([第三季度更新](https://www.ipsen.com/press-release/ipsen-delivers-outstanding-sales-growth-in-the-first-nine-months-of-2026-and-further-upgrades-its-full-year-guidance-3386012))"
   },
   "counts": null,
   "items": [
+    {
+      "name": "Dysport (migraine prevention)",
+      "code": null,
+      "modality": "other",
+      "target": null,
+      "ind": {
+        "en": "Prevention of episodic and chronic migraine in adults (new indication)",
+        "zh": "成人发作性和慢性偏头痛的预防(新适应症)"
+      },
+      "phase": "reg",
+      "ta": "Neuroscience",
+      "origin": null,
+      "next": {
+        "en": "Regulatory decisions",
+        "zh": "监管决定",
+        "when": "2027H2"
+      },
+      "src": "https://ipsen.com/press-release/late-breaking-phase-iii-beond-data-at-ehc-demonstrate-dysport-potential-to-become-the-first-and-only-botulinum-toxin-to-prevent-both-episodic-and-chronic-migraine-in-adults-3416919"
+    },
     {
       "name": "navtemadlin",
       "code": null,
@@ -170,6 +189,10 @@
     [
       "IPN01203 and IPN60300 mechanisms, AACR 2026",
       "https://www.ipsen.com/press-release/ipsen-showcases-transformative-potential-of-early-immuno-oncology-pipeline-at-aacr-3257884/"
+    ],
+    [
+      "Dysport Phase III BEOND migraine data and filing status, December 8, 2026",
+      "https://ipsen.com/press-release/late-breaking-phase-iii-beond-data-at-ehc-demonstrate-dysport-potential-to-become-the-first-and-only-botulinum-toxin-to-prevent-both-episodic-and-chronic-migraine-in-adults-3416919"
     ]
   ],
   "gaps": [
@@ -178,6 +201,6 @@
     "Potravitug is represented as Phase 2; Q3 results describe Phase II/III development without establishing a completed transition to the Phase III component.",
     "IPN01203 and IPN60300 are represented as Phase 1 within their Phase I/II studies. Corabotase’s Phase 3 entry refers to glabellar lines; other indications are in Phase 2.",
     "The April 2026 annual filing and AACR release used for provenance and mechanism predate June 2026; current-stage evidence uses the July/October pipeline materials.",
-    "Exact filing acceptance dates and jurisdictions for Dysport migraine submissions were not verified. The selected assets are not an exhaustive list of major new-indication programmes."
+    "Dysport (abobotulinumtoxinA) migraine: the company says regulatory submissions are underway with decisions expected H2 2027; filing jurisdictions and acceptance dates were not stated. Origin and molecular target text are left null."
   ]
 }

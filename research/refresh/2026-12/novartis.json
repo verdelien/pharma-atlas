@@ -1,0 +1,50 @@
+{
+  "id": "novartis",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "ianalumab",
+      "field": "next",
+      "from": "Regulatory review of Sjögren's applications (None)",
+      "to": "US approval decision in Sjögren's disease expected (pending US approval) (2026Q4)",
+      "src": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
+    },
+    {
+      "item": "pelabresib",
+      "field": "next",
+      "from": "EU regulatory review (None)",
+      "to": "EU approval expected (2027)",
+      "src": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
+    },
+    {
+      "item": "del-zota",
+      "field": "next",
+      "from": "FDA priority review (None)",
+      "to": "US approval expected (under FDA priority review for accelerated approval) (2027)",
+      "src": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
+    },
+    {
+      "item": "del-brax",
+      "field": "next",
+      "from": "FDA meeting on biomarker data (2026Q4)",
+      "to": "Phase III readout; base case remains filing on Phase III (2029)",
+      "src": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
+    },
+    {
+      "item": "zigakibart",
+      "field": "next",
+      "from": "First planned submission (2027)",
+      "to": "Phase III IgAN readout (2027H1)",
+      "src": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
+    },
+    {
+      "item": "abelacimab",
+      "field": "next",
+      "from": "First planned submission (2028)",
+      "to": "Phase III SPAF readout mid-2027 (event-driven); first submission now expected 2027 (2027)",
+      "src": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
+    }
+  ],
+  "no_change_note": null
+}

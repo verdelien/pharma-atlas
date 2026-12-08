@@ -1,0 +1,15 @@
+{
+  "id": "ono",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "tirabrutinib (CNS lymphoma)",
+      "field": "ind",
+      "from": "CNS lymphoma in the US and Japan; also Phase 3 pemphigus",
+      "to": "US PCNSL approved (removed); Japan CNS-lymphoma filing and pemphigus Phase 3 retained",
+      "src": "https://www.ono-pharma.com/en/news/20261204.html"
+    }
+  ],
+  "no_change_note": null
+}

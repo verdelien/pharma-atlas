@@ -1,6 +1,6 @@
 {
   "id": "jazz",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Jazz combines neuroscience and oncology discovery with major new uses of existing medicines. Its late-stage portfolio includes zanidatamab, dordaviprone, cannabidiol and Vyxeos indication expansions alongside earlier acquired and collaborative candidates.",
     "zh": "Jazz将神经科学和肿瘤研发与现有药物的重要新用途相结合。其后期组合包括zanidatamab、dordaviprone、cannabidiol和Vyxeos适应症拓展,以及早期收购和合作的候选药物。"
@@ -113,12 +113,8 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": "acquired",
-      "next": {
-        "en": "Initial patient data expected at a medical meeting in Q4 2026",
-        "zh": "首批患者数据预计于2026年第四季度的医学会议上公布",
-        "when": "2026Q4"
-      },
-      "src": "https://www.jazzpharma.com/sites/jazzpharmaceuticals/files/2026-10/Jazz%20Pharmaceuticals%20Pipeline%20Overview_November%202026.pdf"
+      "next": null,
+      "src": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy-302957932.html"
     },
     {
       "name": "JZP815",
@@ -199,9 +195,9 @@
     },
     {
       "k": "catalyst",
-      "en": "Initial JZP6979 patient data are expected in Q4 2026 following the Actio acquisition.",
-      "zh": "收购Actio后,JZP6979首批患者数据预计于2026年第四季度公布。",
-      "src": "https://investor.jazzpharma.com/news-releases/news-release-details/jazz-pharmaceuticals-announces-third-quarter-2026-financial"
+      "en": "Initial Phase 1b/2 KYRON data for JZP6979 (presented December 4, 2026) showed large seizure reductions in 11 patients; Jazz says they support the ongoing registrational trial and it will work with FDA on next steps.",
+      "zh": "JZP6979的 Ib/II 期KYRON初步数据(2026年12月4日公布)显示,11名患者癫痫发作大幅减少;Jazz表示数据支持正在进行的注册性研究,并将与FDA商讨下一步计划。",
+      "src": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy-302957932.html"
     },
     {
       "k": "concentration",
@@ -236,6 +232,10 @@
     [
       "Q3 2026 Form 10-Q, November 2, 2026",
       "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/jazz-20260930.htm"
+    ],
+    [
+      "JZP6979 preliminary KYRON data, December 4, 2026",
+      "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy-302957932.html"
     ]
   ],
   "gaps": [
@@ -246,6 +246,7 @@
     "Origins remain unverified for Vyxeos and JZP047. JZP047 target is undisclosed; cannabidiol’s specific molecular target was not established.",
     "Modalities remain unverified for JZP3507, JZP815, JZP269 and JZP047. Vyxeos is represented as other for its liposomal two-drug formulation.",
     "JZP6979 is Phase 2 in the pipeline chart; the Q3 release describes KYRON as Phase 1b/2a.",
-    "The May 2026 JZP898 asset-purchase agreement predates June 2026 and supports provenance; current phases use November 2026 materials."
+    "The May 2026 JZP898 asset-purchase agreement predates June 2026 and supports provenance; current phases use November 2026 materials.",
+    "JZP6979 initial KYRON data were presented on 2026-12-04; Jazz gave no new dated milestone, so next is null."
   ]
 }

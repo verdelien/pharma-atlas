@@ -1,6 +1,6 @@
 {
   "id": "gsk",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "The pipeline spans respiratory inflammation, oncology, HIV and vaccines. Selected new assets are mostly late-stage, with acquisitions and partnerships prominent in oncology and immunology.",
     "zh": "管线涵盖呼吸炎症、肿瘤、HIV和疫苗。入选的新资产多为后期,肿瘤和免疫领域的收购与合作尤为突出。"
@@ -8,7 +8,29 @@
   "counts": null,
   "items": [
     {
-      "name": "neladalkib",
+      "name": "zidesamtinib (1L ROS1-positive NSCLC)",
+      "code": null,
+      "modality": "small molecule",
+      "target": {
+        "en": "ROS1 tyrosine kinase inhibitor",
+        "zh": "ROS1酪氨酸激酶抑制剂"
+      },
+      "ind": {
+        "en": "Expansion to all adults with advanced/metastatic ROS1-positive NSCLC, including TKI-naive patients",
+        "zh": "扩展至所有晚期/转移性ROS1阳性NSCLC成人患者,包括未经TKI治疗的患者"
+      },
+      "phase": "reg",
+      "ta": "Oncology",
+      "origin": "acquired",
+      "next": {
+        "en": "FDA PDUFA goal date: July 23, 2027",
+        "zh": "FDA PDUFA目标日期:2027年7月23日",
+        "when": "2027Q3"
+      },
+      "src": "https://www.gsk.com/en-gb/media/press-releases/jideytro-zidesamtinib-accepted-for-review-by-the-us-fda-to-expand-use-to-all-adult-patients-with-advanced-or-metastatic-ros1-positive-non-small-cell-lung-cancer/"
+    },
+    {
+      "name": "neladalkib (1L ALK-positive NSCLC)",
       "code": "GSK6739060/NVL-655",
       "modality": "small molecule",
       "target": {
@@ -16,18 +38,14 @@
         "zh": "ALK选择性酪氨酸激酶抑制"
       },
       "ind": {
-        "en": "Previously TKI-treated ALK-positive NSCLC; also first-line development",
-        "zh": "既往接受过TKI治疗的ALK阳性NSCLC;另有一线开发"
+        "en": "TKI-naive ALK-positive NSCLC (ALKAZAR Phase 3); also other solid tumours",
+        "zh": "未经TKI治疗的ALK阳性NSCLC(ALKAZAR III 期);另有其他实体瘤"
       },
-      "phase": "reg",
+      "phase": "3",
       "ta": "Oncology",
       "origin": "acquired",
-      "next": {
-        "en": "FDA target decision: November 27, 2026",
-        "zh": "FDA目标决定日期:2026年11月27日",
-        "when": "2026Q4"
-      },
-      "src": "https://www.gsk.com/en-gb/media/press-releases/jideytro-zidesamtinib-approved-in-the-us-for-previously-treated-ros1-positive-non-small-cell-lung-cancer/"
+      "next": null,
+      "src": "https://www.gsk.com/en-gb/media/press-releases/nelkarmi-neladalkib-approved-in-the-us-for-previously-treated-advanced-alk-positive-non-small-cell-lung-cancer/"
     },
     {
       "name": "efimosfermin alfa",
@@ -167,9 +185,9 @@
   "watch": [
     {
       "k": "catalyst",
-      "en": "Neladalkib's FDA action date is November 27, 2026.",
-      "zh": "Neladalkib的FDA行动日期为2026年11月27日。",
-      "src": "https://www.gsk.com/en-gb/media/press-releases/jideytro-zidesamtinib-approved-in-the-us-for-previously-treated-ros1-positive-non-small-cell-lung-cancer/"
+      "en": "Neladalkib (Nelkarmi) won US accelerated approval on Nov 17, 2026; the next Nuvalent-derived decision is the zidesamtinib first-line ROS1 sNDA (PDUFA July 23, 2027). Depemokimab met its Phase 3 EGPA endpoint, with filings planned in H1 2027.",
+      "zh": "Neladalkib(Nelkarmi)于2026年11月17日获美国加速批准;下一个源自Nuvalent的决定是zidesamtinib一线ROS1 sNDA(PDUFA 2027年7月23日)。Depemokimab在EGPA III 期研究中达到终点,计划于2027年上半年递交申请。",
+      "src": "https://www.gsk.com/en-gb/media/press-releases/jideytro-zidesamtinib-accepted-for-review-by-the-us-fda-to-expand-use-to-all-adult-patients-with-advanced-or-metastatic-ros1-positive-non-small-cell-lung-cancer/"
     },
     {
       "k": "deal",
@@ -246,12 +264,26 @@
     [
       "CureVac licensing agreement, July 3, 2024",
       "https://www.gsk.com/en-gb/media/press-releases/gsk-and-curevac-to-restructure-collaboration-into-new-licensing-agreement/"
+    ],
+    [
+      "GSK Nelkarmi US approval release, Nov 17, 2026",
+      "https://www.gsk.com/en-gb/media/press-releases/nelkarmi-neladalkib-approved-in-the-us-for-previously-treated-advanced-alk-positive-non-small-cell-lung-cancer/"
+    ],
+    [
+      "GSK zidesamtinib sNDA acceptance release, Nov 30, 2026",
+      "https://www.gsk.com/en-gb/media/press-releases/jideytro-zidesamtinib-accepted-for-review-by-the-us-fda-to-expand-use-to-all-adult-patients-with-advanced-or-metastatic-ros1-positive-non-small-cell-lung-cancer/"
+    ],
+    [
+      "GSK depemokimab EGPA Phase 3 release, Nov 25, 2026",
+      "https://www.gsk.com/en-gb/media/press-releases/gsk-announces-positive-phase-iii-results-for-exdensur/"
     ]
   ],
   "gaps": [
     "The October 28, 2026 appendix reports 28 Phase I, 13 Phase II and 21 combined Phase III/registration assets; a separate Phase III/registration total split is not disclosed, so counts is null.",
     "No specific next milestone was verified for efimosfermin, mocertatug rezetecan, felcorekibart, the mRNA flu vaccine or ozureprubart.",
     "The IDRx, Aiolos, Hansoh and CureVac provenance releases predate June 2026; current stages use the October 2026 appendix and November liver update.",
-    "Recently approved bepirovirsen, zidesamtinib and the US dostarlimab rectal-cancer extension remain excluded. Efimosfermin is represented as other because it is an FGF21 protein analogue."
+    "Recently approved bepirovirsen, zidesamtinib (previously treated ROS1; its first-line filing is now a separate item) and the US dostarlimab rectal-cancer extension remain excluded. Efimosfermin is represented as other because it is an FGF21 protein analogue.",
+    "approved 2026-11-17: neladalkib (Nelkarmi; previously TKI-treated ALK-positive NSCLC, US accelerated approval), removed; kept as the ALKAZAR first-line Phase 3 programme (no readout date stated).",
+    "Depemokimab (Exdensur) EGPA Phase 3 OCEAN was positive on 2026-11-25 (filings planned H1 2027); not added as an item because it is a label expansion of an approved drug, but noted in watch."
   ]
 }

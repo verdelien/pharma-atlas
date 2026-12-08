@@ -1,0 +1,22 @@
+{
+  "id": "abbvie",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "upadacitinib (Rinvoq)",
+      "field": "ind/next",
+      "from": "Nonsegmental vitiligo US filing; potential US vitiligo approval 2026",
+      "to": "vitiligo approved 2026-11-23 (removed); item now the alopecia areata US filing, next null",
+      "src": "https://news.abbvie.com/2026-11-23-AbbVies-RINVOQ-R-upadacitinib-Approved-as-the-First-Systemic-Therapy-in-the-U-S-to-Treat-Adult-and-Pediatric-Patients-With-Nonsegmental-Vitiligo"
+    },
+    {
+      "item": "upadacitinib (Rinvoq)",
+      "field": "src",
+      "from": "https://investors.abbvie.com/static-files/11ea5ca5-2893-407f-903d-7c0ecf66cb0a",
+      "to": "https://news.abbvie.com/2026-04-28-AbbVie-Submits-Application-to-FDA-for-Upadacitinib-RINVOQ-R-for-Adults-and-Adolescents-with-Severe-Alopecia-Areata",
+      "src": "https://news.abbvie.com/2026-04-28-AbbVie-Submits-Application-to-FDA-for-Upadacitinib-RINVOQ-R-for-Adults-and-Adolescents-with-Severe-Alopecia-Areata"
+    }
+  ],
+  "no_change_note": null
+}

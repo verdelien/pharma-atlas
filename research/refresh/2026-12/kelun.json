@@ -1,0 +1,15 @@
+{
+  "id": "kelun",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "watch: sac-TMT partner programme",
+      "field": "watch",
+      "from": "MSD is running 17 global Phase 3 sac-TMT studies.",
+      "to": "MSD (Merck) says it is running 18 global Phase 3 sac-TMT trials; the late-line gastric trial TroFuse-015 has read out positive.",
+      "src": "https://s21.q4cdn.com/488056881/files/doc_events/2026/Dec/02/MRK-USQ_Transcript_2026-12-02.pdf"
+    }
+  ],
+  "no_change_note": null
+}

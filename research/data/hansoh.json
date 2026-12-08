@@ -1,6 +1,6 @@
 {
   "id": "hansoh",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Hansoh combines a substantial oncology pipeline with metabolic and immune-disease programs. Several home-grown candidates have reached Chinese regulatory review, and ADC partnerships extend its international reach.",
     "zh": "翰森将规模可观的肿瘤管线与代谢和免疫疾病项目相结合。多个自研候选药物已进入中国监管审评,ADC合作拓展了其国际布局。"
@@ -152,7 +152,7 @@
       "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300685.pdf"
     },
     {
-      "name": "HS-10374",
+      "name": "socrodeucitinib",
       "code": "HS-10374",
       "modality": "small molecule",
       "target": {
@@ -160,14 +160,14 @@
         "zh": "选择性变构TYK2抑制剂"
       },
       "ind": {
-        "en": "Plaque psoriasis",
-        "zh": "斑块状银屑病"
+        "en": "Adult moderate-to-severe plaque psoriasis (China NDA accepted Nov 20, 2026)",
+        "zh": "成人中重度斑块状银屑病(中国NDA于2026年11月20日获受理)"
       },
-      "phase": "3",
+      "phase": "reg",
       "ta": "Immunology",
       "origin": "internal",
       "next": null,
-      "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300685.pdf"
+      "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1120/2026112001115.pdf"
     },
     {
       "name": "HS-10542",
@@ -206,6 +206,12 @@
       "en": "First-half 2026 R&D costs were RMB1.74 billion.",
       "zh": "2026年上半年研发费用为17.4亿元人民币。",
       "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300685.pdf"
+    },
+    {
+      "k": "deal",
+      "en": "In November 2026 Hansoh out-licensed ex-China rights to HS-20122, an EGFR/c-Met bispecific ADC, to Bayer for US$150 million upfront and up to US$3.1 billion in milestones plus royalties.",
+      "zh": "2026年11月,Hansoh将EGFR/c-Met双特异性ADC HS-20122的中国以外权益授权给Bayer,获得1.5亿美元首付款、最高31亿美元里程碑款及特许权使用费。",
+      "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112501597.pdf"
     }
   ],
   "sources": [
@@ -216,11 +222,20 @@
     [
       "R&D capability",
       "https://www.hansoh.cn/en/technology/R&D-strength.htm"
+    ],
+    [
+      "Hansoh HKEX announcement: socrodeucitinib NDA accepted, Nov 20, 2026",
+      "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1120/2026112001115.pdf"
+    ],
+    [
+      "Hansoh HKEX announcement: license agreement with Bayer, Nov 25, 2026",
+      "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112501597.pdf"
     ]
   ],
   "gaps": [
     "Company-wide phase counts and dated future regulatory decisions or readouts were not verified.",
     "Stages reflect the September 2026 interim report; no subsequent stage change was verified.",
-    "Modalities for HS-10506 and HS-10568 are not explicitly stated in the reviewed company material and remain null."
+    "Modalities for HS-10506 and HS-10568 are not explicitly stated in the reviewed company material and remain null.",
+    "December 2026 refresh: HKEX filings from 2026-11-18 to 2026-12-08 were reviewed; no approvals were announced for the filed items. HS-20122 (development stage not stated in the filing) is noted under watch rather than as an item."
   ]
 }

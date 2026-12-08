@@ -1,0 +1,15 @@
+{
+  "id": "vertex",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "povetacicept",
+      "field": "next",
+      "from": "FDA target action date November 30, 2026 (2026Q4)",
+      "to": "PDUFA extended to no later than February 28, 2027 (2027Q1)",
+      "src": "https://www.hcplive.com/view/fda-extends-povetacicept-review-in-iga-nephropathy-to-february-2027"
+    }
+  ],
+  "no_change_note": null
+}

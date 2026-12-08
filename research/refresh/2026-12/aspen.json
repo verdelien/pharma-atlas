@@ -1,0 +1,22 @@
+{
+  "id": "aspen",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "generic semaglutide (regional registrations)",
+      "field": "ind",
+      "from": "Diabetes; regional registration expansion beyond Canada",
+      "to": "Type 2 diabetes; approved in Canada (July 2026), Brazil and South Africa (November 2026); further emerging-market registrations pending",
+      "src": "https://novuspressbulletin.co.za/blog/regulatory-approvals-for-aspen-s-generic-injectable-semaglutide-in-brazil-and-south-africa"
+    },
+    {
+      "item": "watch:other",
+      "field": "en",
+      "from": "Canadian semaglutide commercialization depends on API supply from Dr. Reddy's.",
+      "to": "Aspen expects generic semaglutide commercialisation to begin in Canada, Brazil and South Africa over the next few months; Canadian supply had depended on API from Dr. Reddy's.",
+      "src": "https://novuspressbulletin.co.za/blog/regulatory-approvals-for-aspen-s-generic-injectable-semaglutide-in-brazil-and-south-africa"
+    }
+  ],
+  "no_change_note": null
+}

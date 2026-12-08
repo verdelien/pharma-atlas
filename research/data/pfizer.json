@@ -1,6 +1,6 @@
 {
   "id": "pfizer",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Oncology and vaccines anchor the late-stage pipeline, with an acquired obesity program adding another growth avenue. Seagen and Metsera acquisitions and the 3SBio license complement internal small-molecule research.",
     "zh": "肿瘤和疫苗是后期管线的支柱，收购的肥胖项目带来另一增长路径。对Seagen和Metsera的收购以及3SBio授权补充了内部小分子研究。"
@@ -46,7 +46,11 @@
       "phase": "reg",
       "ta": "Immunology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "FDA decision on vitiligo sNDA (accepted December 2026; PDUFA date in 2H 2027); EMA application also validated",
+        "zh": "FDA对白癜风sNDA的决定(2026年12月获受理;PDUFA日期在2027年下半年);EMA申请也已获确认",
+        "when": "2027H2"
+      },
       "src": "https://cdn.pfizer.com/pfizercom/product-pipeline/Q3%202026%20Pipeline%20Update_vfinal.pdf?VersionId=Ltaaulsg1IHmJvxHRLx.OXa.0v9KLY.4"
     },
     {
@@ -76,17 +80,13 @@
         "zh": "PD-1 × VEGF"
       },
       "ind": {
-        "en": "First-line NSCLC; also metastatic colorectal cancer",
-        "zh": "一线NSCLC；另有转移性结直肠癌"
+        "en": "First-line NSCLC; also first-line colorectal cancer, first-line pMMR endometrial cancer (Phase 3 started) and urothelial cancer with enfortumab vedotin (Phase 3 registered)",
+        "zh": "一线NSCLC;另有一线结直肠癌、一线pMMR子宫内膜癌(III 期已启动)以及联合enfortumab vedotin治疗尿路上皮癌(III 期已登记)"
       },
       "phase": "3",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": {
-        "en": "Initiate two additional Phase 3 trials",
-        "zh": "启动另外两项III期试验",
-        "when": "2026Q4"
-      },
+      "next": null,
       "src": "https://cdn.pfizer.com/pfizercom/product-pipeline/Q3%202026%20Pipeline%20Update_vfinal.pdf?VersionId=Ltaaulsg1IHmJvxHRLx.OXa.0v9KLY.4"
     },
     {
@@ -236,14 +236,27 @@
     [
       "2025 Form 10-K: acquired sigvotatug IPR&D",
       "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm"
+    ],
+    [
+      "Ritlecitinib vitiligo sNDA accepted, December 2, 2026 (trade press)",
+      "https://dermatologytimes.com/view/fda-accepts-ritlecitinib-application-adults-nonsegmental-vitiligo"
+    ],
+    [
+      "Tivunatamig Phase 3 Symbiotic-GYN-18 (endometrial)",
+      "https://clinicaltrials.gov/study/NCT07578649"
+    ],
+    [
+      "Tivunatamig Phase 3 Symbiotic-GU-07 (urothelial)",
+      "https://clinicaltrials.gov/study/NCT07954882"
     ]
   ],
   "gaps": [
     "Discovery origin remains unverified for the 25-valent pneumococcal vaccine; origin is null.",
-    "The ritlecitinib development code was not verified and is null. The November pipeline categorizes vitiligo as registration, while the same-day results describe an intention to submit; the explicit pipeline stage is retained and the discrepancy remains unresolved.",
     "No next company milestone/date was verified for Lyme vaccine, ritlecitinib, berobenatide, sigvotatug vedotin, atirmociclib or the 25-valent pneumococcal vaccine.",
     "The Metsera and 3SBio transaction releases predate 2026-06 and are used for historical origin/rights only; stages come from November 2026.",
     "The July/November reporting of sigvotatug is reconciled by retaining the ongoing first-line Phase 3 program and flagging the failed second-line trial. The pipeline snapshot includes additional indications and is not a count of distinct drugs.",
-    "The 2025 Form 10-K predates June 2026 and supports sigvotatug acquisition provenance only."
+    "The 2025 Form 10-K predates June 2026 and supports sigvotatug acquisition provenance only.",
+    "The ritlecitinib development code was not verified and is null. FDA acceptance of the vitiligo sNDA (December 2, 2026) resolves the earlier registration-vs-intent-to-submit discrepancy; the 2H 2027 PDUFA timing comes from trade press because Pfizer's release was bot-blocked.",
+    "Tivunatamig's Q4 2026 guidance to start two more Phase 3 trials: the pMMR endometrial study (NCT07578649) is recruiting and the urothelial study (NCT07954882, registered November 24, 2026) is not yet recruiting; no new company-stated milestone was verified, so next is null."
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "id": "ferring",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "watch:deal",
+      "field": "en",
+      "from": "September 2025 strategy shifted from internal discovery to external innovation.",
+      "to": "Ferring signed an agreement (October 27, 2026) to acquire Gameto for up to $1.3825 billion including milestones; closing is pending and Gameto's in vitro maturation programme is investigational in the US.",
+      "src": "https://ferring.com/ferring-pharmaceuticals-and-gameto-sign-agreement-for-proposed-acquisition"
+    }
+  ],
+  "no_change_note": null
+}

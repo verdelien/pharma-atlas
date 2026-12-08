@@ -1,27 +1,12 @@
 {
   "id": "kyowakirin",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
-    "en": "Kyowa Kirin combines rare-disease gene therapy and antibodies with licensed oncology and skeletal-disease programs. The most advanced work includes Japan registration and pivotal global or Japanese trials.",
-    "zh": "Kyowa Kirin将罕见病基因疗法和抗体与授权引进的肿瘤和骨骼疾病项目相结合。最先进的工作包括日本注册以及全球或日本的关键试验。"
+    "en": "Kyowa Kirin combines rare-disease gene therapy and antibodies with licensed oncology and skeletal-disease programs. The most advanced work is in pivotal global or Japanese trials, after the Japanese approval of Libmeldy in November 2026.",
+    "zh": "Kyowa Kirin将罕见病基因疗法和抗体与引进的肿瘤及骨骼疾病项目相结合。继Libmeldy于2026年11月在日本获批后,进展最快的项目处于全球或日本关键研究阶段。"
   },
   "counts": null,
   "items": [
-    {
-      "name": "atidarsagene autotemcel (Japan)",
-      "code": "OTL-200",
-      "modality": "gene therapy",
-      "target": null,
-      "ind": {
-        "en": "Metachromatic leukodystrophy",
-        "zh": "异染性脑白质营养不良"
-      },
-      "phase": "reg",
-      "ta": "Rare disease",
-      "origin": "internal",
-      "next": null,
-      "src": "https://ir.kyowakirin.com/en/library/earnings/earnings0/main/0118/teaserItems1/00/linkList/0/link/summary_2026_q3_en.pdf"
-    },
     {
       "name": "ziftomenib (newly diagnosed AML)",
       "code": null,
@@ -152,9 +137,9 @@
   "watch": [
     {
       "k": "catalyst",
-      "en": "OTL-200 is filed in Japan; OTL-203's pivotal Hurler study and Japanese infigratinib Phase 3 are ongoing.",
-      "zh": "OTL-200已在日本申报；OTL-203的关键性Hurler研究和日本infigratinib III期试验正在进行。",
-      "src": "https://ir.kyowakirin.com/en/library/earnings/earnings0/main/0118/teaserItems1/00/linkList/0/link/summary_2026_q3_en.pdf"
+      "en": "Libmeldy (OTL-200) was approved in Japan on November 30, 2026; OTL-203's pivotal Hurler study and the Japanese infigratinib Phase 3 are ongoing.",
+      "zh": "Libmeldy(OTL-200)于2026年11月30日在日本获批;OTL-203的Hurler关键研究和infigratinib日本 III 期研究正在进行中。",
+      "src": "https://www.kyowakirin.com/media_center/news_releases/2026/pdf/e20261130_01.pdf"
     },
     {
       "k": "deal",
@@ -185,13 +170,17 @@
     [
       "Orchard: gene-therapy mechanisms",
       "https://www.orchard-tx.com/approach/pipeline/"
+    ],
+    [
+      "Libmeldy Japan approval, November 30, 2026",
+      "https://www.kyowakirin.com/media_center/news_releases/2026/pdf/e20261130_01.pdf"
     ]
   ],
   "gaps": [
     "No published complete phase totals verified.",
-    "OTL-200's molecular target and dated upcoming asset-level milestones were not established in the reviewed current pipeline; null.",
     "Origin follows the company's In-House or Licensed classification, rather than original discovery before subsidiaries joined the group.",
     "OTL-201 is shown as Phase 2 on the company pipeline and described as Phase I/II-equivalent in results.",
-    "Orchard's mechanism descriptions are undated and retain older proof-of-concept language; September/November 2026 Kyowa Kirin sources determine phases."
+    "Orchard's mechanism descriptions are undated and retain older proof-of-concept language; September/November 2026 Kyowa Kirin sources determine phases.",
+    "approved 2026-11-30: atidarsagene autotemcel (Libmeldy, OTL-200; metachromatic leukodystrophy, Japan), removed."
   ]
 }

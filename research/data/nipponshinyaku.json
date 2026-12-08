@@ -1,31 +1,12 @@
 {
   "id": "nipponshinyaku",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
-    "en": "Nippon Shinyaku combines internally developed and collaborative rare-disease programmes with externally sourced US and Japanese commercial rights. Filing-stage opportunities include deramiocel and Japanese oncology and immunology applications.",
-    "zh": "Nippon Shinyaku将自主研发和合作开发的罕见病项目，与外部引进的美国和日本商业权益相结合。处于申报阶段的机会包括deramiocel以及日本肿瘤和免疫领域的申报。"
+    "en": "Nippon Shinyaku combines internally developed and collaborative rare-disease programmes with externally sourced US and Japanese commercial rights. Filing-stage opportunities are now Japanese applications (obinutuzumab, loncastuximab, MCO-010) after deramiocel's US complete response letter.",
+    "zh": "Nippon Shinyaku将自主研发和合作开发的罕见病项目,与从外部获得的美国和日本商业化权益相结合。在deramiocel收到美国完全回复函后,处于申报阶段的机会目前为日本的申请(obinutuzumab、loncastuximab、MCO-010)。"
   },
   "counts": null,
   "items": [
-    {
-      "name": "deramiocel",
-      "code": "CAP-1002",
-      "modality": "cell therapy",
-      "target": null,
-      "ind": {
-        "en": "Duchenne muscular dystrophy; US BLA",
-        "zh": "杜氏肌营养不良；美国BLA"
-      },
-      "phase": "reg",
-      "ta": "Rare disease",
-      "origin": "licensed",
-      "next": {
-        "en": "FDA target action date November 22, 2026",
-        "zh": "FDA目标行动日期为2026年11月22日",
-        "when": "2026Q4"
-      },
-      "src": "https://www.nippon-shinyaku.co.jp/english/ir/ir_news.php?id=3813"
-    },
     {
       "name": "obinutuzumab (new indications)",
       "code": "GA101",
@@ -61,6 +42,43 @@
       "origin": "licensed",
       "next": null,
       "src": "https://www.nippon-shinyaku.co.jp/english/ir/ir_news.php?id=3832"
+    },
+    {
+      "name": "MCO-010 (Mogenry)",
+      "code": "MCO-010",
+      "modality": "gene therapy",
+      "target": {
+        "en": "Optogenetic Multi-Characteristic Opsin expressed in retinal bipolar cells",
+        "zh": "在视网膜双极细胞中表达的光遗传学多特性视蛋白(Multi-Characteristic Opsin)"
+      },
+      "ind": {
+        "en": "Inherited retinal dystrophies with severe vision loss (Japan filing, September 2026); includes retinitis pigmentosa",
+        "zh": "伴严重视力丧失的遗传性视网膜营养不良(2026年9月在日本递交申请);包括视网膜色素变性"
+      },
+      "phase": "reg",
+      "ta": "Ophthalmology",
+      "origin": "licensed",
+      "next": null,
+      "src": "https://www.nippon-shinyaku.co.jp/english/ir/ir_news.php?id=3855"
+    },
+    {
+      "name": "deramiocel",
+      "code": "CAP-1002",
+      "modality": "cell therapy",
+      "target": null,
+      "ind": {
+        "en": "Duchenne muscular dystrophy; US BLA received an FDA complete response letter on November 20, 2026",
+        "zh": "杜氏肌营养不良;美国BLA于2026年11月20日收到FDA完全回复函"
+      },
+      "phase": "3",
+      "ta": "Rare disease",
+      "origin": "licensed",
+      "next": {
+        "en": "Capricor plans to request an FDA Type A meeting and is evaluating formal dispute resolution",
+        "zh": "Capricor计划申请与FDA召开Type A会议,并正在评估正式争议解决程序",
+        "when": null
+      },
+      "src": "https://www.nippon-shinyaku.co.jp/english/ir/ir_news.php?id=3858"
     },
     {
       "name": "fenfluramine (new indications)",
@@ -177,32 +195,14 @@
       "origin": "internal",
       "next": null,
       "src": "https://www.nippon-shinyaku.co.jp/english/ir/financial/develop.php"
-    },
-    {
-      "name": "NS-035",
-      "code": "NS-035",
-      "modality": "other",
-      "target": {
-        "en": "Restoration of functional fukutin protein production",
-        "zh": "恢复功能性fukutin蛋白生成"
-      },
-      "ind": {
-        "en": "Fukuyama congenital muscular dystrophy",
-        "zh": "福山型先天性肌营养不良"
-      },
-      "phase": "2",
-      "ta": "Rare disease",
-      "origin": "co-developed",
-      "next": null,
-      "src": "https://www.nippon-shinyaku.co.jp/english/ir/financial/develop.php"
     }
   ],
   "watch": [
     {
-      "k": "catalyst",
-      "en": "Deramiocel FDA target action date was extended to November 22, 2026.",
-      "zh": "Deramiocel的FDA目标行动日期已延长至2026年11月22日。",
-      "src": "https://www.nippon-shinyaku.co.jp/english/ir/ir_news.php?id=3813"
+      "k": "other",
+      "en": "The FDA issued a complete response letter for deramiocel on November 20, 2026, citing data-integrity deficiencies in HOPE-3; Capricor disputes it and plans a Type A meeting.",
+      "zh": "FDA于2026年11月20日就deramiocel发出完全回复函,指出HOPE-3存在数据完整性缺陷;Capricor对此提出异议,并计划召开Type A会议。",
+      "src": "https://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/statement-deramiocel-bla-duchenne-muscular-dystrophy"
     },
     {
       "k": "other",
@@ -221,6 +221,12 @@
       "en": "Exercising the AB2 Bio option adds US commercialization rights to tadekinig alfa.",
       "zh": "行使AB2 Bio期权后，获得tadekinig alfa的美国商业化权利。",
       "src": "https://www.nippon-shinyaku.co.jp/english/ir/ir_news.php?id=3778"
+    },
+    {
+      "k": "deal",
+      "en": "In November 2026 Nippon Shinyaku took exclusive Japanese commercialization rights to Nanoscope's MCO-010, which is under review in Japan with SAKIGAKE designation.",
+      "zh": "2026年11月,Nippon Shinyaku获得Nanoscope旗下MCO-010在日本的独家商业化权益;该产品正在日本接受审评,并获SAKIGAKE认定。",
+      "src": "https://www.nippon-shinyaku.co.jp/english/ir/ir_news.php?id=3855"
     }
   ],
   "sources": [
@@ -287,6 +293,22 @@
     [
       "REGENXBIO Q3 2026 filing, November 5: RGX-121 remains on hold",
       "https://regenxbio.gcs-web.com/static-files/b78e9ff4-c134-4068-b0c8-56c8919cc658"
+    ],
+    [
+      "Deramiocel complete response letter, November 24, 2026",
+      "https://www.nippon-shinyaku.co.jp/english/ir/ir_news.php?id=3858"
+    ],
+    [
+      "FDA statement on deramiocel BLA, November 20, 2026",
+      "https://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/statement-deramiocel-bla-duchenne-muscular-dystrophy"
+    ],
+    [
+      "Capricor next steps after CRL, December 8, 2026",
+      "https://www.capricor.com/investors/news-events/press-releases/detail/363/capricor-releases-additional-analyses-supporting-hope-3"
+    ],
+    [
+      "MCO-010 Japan commercialization agreement, November 24, 2026",
+      "https://www.nippon-shinyaku.co.jp/english/ir/ir_news.php?id=3855"
     ]
   ],
   "gaps": [
@@ -295,6 +317,8 @@
     "Deramiocel has no verified single molecular target; NS-229 modality remains unverified. Most selected assets have no verified dated next milestone.",
     "Tadekinig phase 3 is supported by the September 2021 sponsor protocol; the November 2026 pipeline supplies its current BLA-preparation status.",
     "Historical sources before June 2026 establish mechanisms or provenance only: the 2024 deramiocel agreement, selexipag and NS-229 releases, and January 2026 Chugai pipeline.",
-    "Fenfluramine retains the Japanese Phase 3 status in Nippon Shinyaku's November pipeline; UCB's filed CDKL5 programme and 2029 Rett readout concern the partner portfolio, without verified Japanese timing."
+    "Fenfluramine retains the Japanese Phase 3 status in Nippon Shinyaku's November pipeline; UCB's filed CDKL5 programme and 2029 Rett readout concern the partner portfolio, without verified Japanese timing.",
+    "Deramiocel is shown as Phase 3 because the BLA received a complete response letter (2026-11-20) and is no longer under review; no resubmission date has been given.",
+    "MCO-010 Japanese review timing and Nippon Shinyaku's financial terms were not disclosed. NS-035 (Phase 2, Fukuyama congenital muscular dystrophy) was dropped to keep 10 items."
   ]
 }

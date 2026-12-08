@@ -1,6 +1,6 @@
 {
   "id": "organon",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Organon's accessible disclosures emphasize marketed women's-health products and partner-supplied biosimilars, with a thin verified investigational pipeline after program closures. Sun Pharma's agreed acquisition remains a key corporate event.",
     "zh": "Organon可获取的披露内容侧重于已上市的女性健康产品和合作伙伴供应的生物类似药，项目终止后经核实的在研管线较为单薄。Sun Pharma已达成的收购仍是关键公司事件。"
@@ -10,9 +10,9 @@
   "watch": [
     {
       "k": "deal",
-      "en": "Sun Pharma agreed to acquire Organon for USD 14 per share in cash; the September filing still describes the transaction as pending.",
-      "zh": "Sun Pharma同意以每股14美元现金收购Organon；9月的申报文件仍将该交易描述为待完成。",
-      "src": "https://www.sec.gov/Archives/edgar/data/1821825/000182182526000004/ogn-20260930.htm"
+      "en": "Sun Pharma agreed to acquire Organon for USD 14 per share in cash; a December 1, 2026 filing shows closing still pending, with Organon's notes to be redeemed on closing.",
+      "zh": "Sun Pharma同意以每股14美元现金收购Organon;2026年12月1日的文件显示交易尚未完成,Organon的票据将在交易完成时赎回。",
+      "src": "https://www.sec.gov/Archives/edgar/data/1821825/000110465926133083/tm2630939d1_8k.htm"
     },
     {
       "k": "other",
@@ -49,6 +49,10 @@
     [
       "July 16, 2026 Australian biosimilar agreement",
       "https://www.organon.com/australia/news/organon-and-samsung-bioepis-broaden-biosimilar-access-in-australia-through-expanded-commercialisation-agreement/"
+    ],
+    [
+      "Form 8-K, December 1, 2026: note redemption conditional on merger closing",
+      "https://www.sec.gov/Archives/edgar/data/1821825/000110465926133083/tm2630939d1_8k.htm"
     ]
   ],
   "gaps": [
