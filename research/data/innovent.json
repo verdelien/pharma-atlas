@@ -1,6 +1,6 @@
 {
   "id": "innovent",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Innovent's pipeline spans oncology, metabolism, immunology and eye disease. ADCs and immune-engaging therapies are advancing into pivotal trials alongside licensed and collaborative programs.",
     "zh": "信达的管线涵盖肿瘤、代谢、免疫和眼病。ADC和免疫接合疗法正推进至关键试验,同时有授权引进和合作项目。"
@@ -211,9 +211,9 @@
   "watch": [
     {
       "k": "catalyst",
-      "en": "IBI343 is under NMPA review; several other pivotal readouts could support filings.",
-      "zh": "IBI343正在NMPA审评中;其他多项关键读出可能支持申报。",
-      "src": "https://en.innoventbio.com/InvestorsAndMedia/PressReleaseDetail?key=612"
+      "en": "IBI343 is under NMPA review. China's CDE proposed priority review for IBI354 in platinum-resistant ovarian cancer on 2026-12-07; Innovent has not yet announced an NDA acceptance.",
+      "zh": "IBI343正在接受NMPA审评。中国CDE于2026年12月7日拟将IBI354用于铂耐药卵巢癌纳入优先审评;Innovent尚未宣布NDA获受理。",
+      "src": "https://pharnexcloud.com/zixun/zcsp_403022"
     },
     {
       "k": "deal",
@@ -223,9 +223,9 @@
     },
     {
       "k": "policy",
-      "en": "Thirteen marketed products were listed on China's reimbursement list at the interim reporting date.",
-      "zh": "截至中期报告日,有十三个上市产品列入中国医保目录。",
-      "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0929/2026092900476.pdf"
+      "en": "Seven Innovent products, including first-time listings for mazdutide and picankibart, enter China's 2026 reimbursement list. The list takes effect on 2027-01-01, and inclusion usually comes with price cuts.",
+      "zh": "Innovent的七款产品进入中国2026年医保目录,其中mazdutide和picankibart为首次纳入。目录于2027年1月1日生效,纳入通常伴随降价。",
+      "src": "https://www.prnewswire.com/news-releases/innovent-announces-seven-innovative-products-including-mazdutide-and-pecondle-successfully-included-in-the-2026-national-reimbursement-drug-list-302939483.html"
     }
   ],
   "sources": [
@@ -244,6 +244,14 @@
     [
       "Innovent announcement: IBI324 discovered internally; Phase 3 recruitment started, November 16, 2026",
       "https://iis.aastocks.com/20261116/12414967-0.PDF"
+    ],
+    [
+      "Pharnexcloud on CDE proposed priority review for IBI354, 2026-12-07",
+      "https://pharnexcloud.com/zixun/zcsp_403022"
+    ],
+    [
+      "Innovent release on 2026 NRDL inclusion, 2026-11-14",
+      "https://www.prnewswire.com/news-releases/innovent-announces-seven-innovative-products-including-mazdutide-and-pecondle-successfully-included-in-the-2026-national-reimbursement-drug-list-302939483.html"
     ]
   ],
   "gaps": [
@@ -251,6 +259,8 @@
     "Origins remain unverified for arcotatug tavatecan, IBI354, efdamrofusp alfa, IBI3002 and IBI3032.",
     "No later NDA acceptance for IBI354 or IBI302 was verified. Their stated 2026 submission plans remain forward-looking.",
     "IBI324 Phase 3 recruitment is confirmed by the November 16 company announcement; the former planned-start milestone has been removed.",
-    "No dated next milestone was verified for arcotatug tavatecan, IBI3003, tigulixostat, IBI3016, IBI3002, IBI324 or IBI3032. The IBI3016 Japan start and further IBI3032 data have no stated dates."
+    "No dated next milestone was verified for arcotatug tavatecan, IBI3003, tigulixostat, IBI3016, IBI3002, IBI324 or IBI3032. The IBI3016 Japan start and further IBI3032 data have no stated dates.",
+    "IBI354 is kept at Phase 3. CDE's proposed priority review (2026-12-07, reported by Pharnexcloud) suggests a marketing application, but no Innovent announcement of NDA acceptance was found.",
+    "Mazdutide 9 mg (high dose, moderate-to-severe obesity) NDA acceptance by NMPA was reported on 2026-11-25. It is not added as an item because it is a higher dose of an approved drug in the same indication."
   ]
 }

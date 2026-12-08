@@ -1,6 +1,6 @@
 {
   "id": "incyte",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Incyte combines late-stage hematology and immunology with expanding gastrointestinal oncology programs. ([Q3 update](https://incytecorp.gcs-web.com/news-releases/news-release-details/incyte-reports-third-quarter-2026-financial-results-and-provides))",
     "zh": "Incyte将后期血液学和免疫学与不断扩展的胃肠道肿瘤项目相结合。([第三季度更新](https://incytecorp.gcs-web.com/news-releases/news-release-details/incyte-reports-third-quarter-2026-financial-results-and-provides))"
@@ -16,8 +16,8 @@
         "zh": "JAK1抑制剂"
       },
       "ind": {
-        "en": "US filing for moderate-to-severe hidradenitis suppurativa; EU approved; also vitiligo and prurigo nodularis",
-        "zh": "美国中重度化脓性汗腺炎申报;欧盟已获批;另有白癜风和结节性痒疹"
+        "en": "Moderate-to-severe hidradenitis suppurativa (US filed; EU approved); also prurigo nodularis (two positive Phase 3 trials, December 2026) and vitiligo",
+        "zh": "中重度化脓性汗腺炎(美国已递交申请;欧盟已获批);另有结节性痒疹(两项 III 期研究结果积极,2026年12月)和白癜风"
       },
       "phase": "reg",
       "ta": "Immunology",
@@ -148,17 +148,13 @@
         "zh": "CDK2抑制剂"
       },
       "ind": {
-        "en": "Platinum-resistant ovarian cancer; first-line maintenance planned",
-        "zh": "铂耐药卵巢癌;计划开展一线维持治疗"
+        "en": "Platinum-resistant ovarian cancer (Phase 2 MAESTRA-1); planned first-line maintenance Phase 3 cancelled",
+        "zh": "铂耐药卵巢癌(II 期MAESTRA-1);原计划的一线维持治疗 III 期研究已取消"
       },
       "phase": "2",
       "ta": "Oncology",
       "origin": null,
-      "next": {
-        "en": "MAESTRA-3 first-line maintenance Phase 3 initiation",
-        "zh": "MAESTRA-3一线维持治疗III期启动",
-        "when": "2026Q4"
-      },
+      "next": null,
       "src": "https://investor.incyte.com/static-files/c25050a7-f3ca-4ba9-bc3d-dbe8fa8c365e"
     },
     {
@@ -193,9 +189,9 @@
     },
     {
       "k": "catalyst",
-      "en": "Povorcitinib's prurigo nodularis Phase 3 data are expected in Q4 2026.",
-      "zh": "Povorcitinib结节性痒疹III期数据预计于2026年第四季度公布。",
-      "src": "https://incytecorp.gcs-web.com/news-releases/news-release-details/incyte-reports-third-quarter-2026-financial-results-and-provides"
+      "en": "Both povorcitinib Phase 3 prurigo nodularis trials met their primary endpoints (Dec 3, 2026); Incyte plans global regulatory submissions, timing not stated.",
+      "zh": "povorcitinib的两项结节性痒疹 III 期研究均达到主要终点(2026年12月3日);Incyte计划在全球递交监管申请,时间未公布。",
+      "src": "https://dermatologytimes.com/view/phase-3-povorcitinib-trials-meet-primary-endpoints-in-prurigo-nodularis"
     },
     {
       "k": "balance",
@@ -205,9 +201,9 @@
     },
     {
       "k": "other",
-      "en": "INCB123667 enrollment in Phase 3 platinum-resistant ovarian cancer was stopped as focus shifted to maintenance.",
-      "zh": "随着重心转向维持治疗,INCB123667在III期铂耐药卵巢癌中的入组已停止。",
-      "src": "https://incytecorp.gcs-web.com/news-releases/news-release-details/incyte-reports-third-quarter-2026-financial-results-and-provides"
+      "en": "Incyte stopped Phase 3 MAESTRA-2 enrolment and on Nov 13, 2026 dropped the planned MAESTRA-3 maintenance Phase 3 for INCB123667, citing portfolio prioritization.",
+      "zh": "Incyte停止了 III 期MAESTRA-2的入组,并于2026年11月13日以产品组合优先排序为由,放弃了INCB123667原计划的MAESTRA-3维持治疗 III 期研究。",
+      "src": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000068/incy-20261113.htm"
     }
   ],
   "sources": [
@@ -238,6 +234,14 @@
     [
       "EU povorcitinib approval; US review continues, November 16, 2026",
       "https://investor.incyte.com/news-releases/news-release-details/povofortayr-povorcitinib-approved-europe-first-once-daily-oral"
+    ],
+    [
+      "Incyte Form 8-K, 2026-11-13 (MAESTRA-3 not proceeding)",
+      "https://www.sec.gov/Archives/edgar/data/879169/000087916926000068/incy-20261113.htm"
+    ],
+    [
+      "Dermatology Times on povorcitinib STOP-PN Phase 3 results, 2026-12-03",
+      "https://dermatologytimes.com/view/phase-3-povorcitinib-trials-meet-primary-endpoints-in-prurigo-nodularis"
     ]
   ],
   "gaps": [
@@ -246,6 +250,8 @@
     "INCB123667 retains its ongoing Phase 2 MAESTRA-1 status: enrollment in Phase 3 MAESTRA-2 was discontinued, while MAESTRA-3 initiation is planned for 2026Q4.",
     "Povorcitinib received EU approval in November 2026; registration status here refers to its pending US filing, with potential approval and launch in 2027Q1.",
     "The povorcitinib discovery release and 2025 annual report used for tafasitamab provenance predate June 2026. Current stages and milestones use October/November 2026 sources.",
-    "INCA33890 is also written INCA033890 in company material. Merus collaborations for INCA33890 and INCA035784 are identified in portfolio footnotes."
+    "INCA33890 is also written INCA033890 in company material. Merus collaborations for INCA33890 and INCA035784 are identified in portfolio footnotes.",
+    "The povorcitinib prurigo nodularis Phase 3 result (2026-12-03) is cited from Dermatology Times because Incyte's investor site blocked access (403). No filing date for prurigo nodularis was stated.",
+    "INCB123667: Incyte will not run the planned MAESTRA-3 Phase 3 (8-K, 2026-11-13). The asset is kept at Phase 2 because the company did not say it was discontinued."
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "id": "almirall",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "watch:catalyst",
+      "field": "en",
+      "from": "The November results update expects first pipeline readouts in Q4 2026; it does not allocate dates to individual assets.",
+      "to": "First readout: IL-2mu-Fc (SIM0278/LAD603) met its Week 16 primary endpoint in a Phase II atopic-dermatitis study (November 26, 2026); Week 52 data and an alopecia areata study are ongoing.",
+      "src": "https://blob.almirall.com/files/2026-11/Press-Release-Simcere-Almirall-IL-2mu-Fc-week-16-Phase-II-atopic-dermatitis-study_final.pdf"
+    },
+    {
+      "item": "IL-2muFc",
+      "field": "code",
+      "from": null,
+      "to": "SIM0278 / LAD603",
+      "src": "https://blob.almirall.com/files/2026-11/Press-Release-Simcere-Almirall-IL-2mu-Fc-week-16-Phase-II-atopic-dermatitis-study_final.pdf"
+    },
+    {
+      "item": "IL-2muFc",
+      "field": "target",
+      "from": "IL-2 mutant Fc fusion protein",
+      "to": "IL-2 mutant Fc fusion protein; selective regulatory T-cell activation",
+      "src": "https://blob.almirall.com/files/2026-11/Press-Release-Simcere-Almirall-IL-2mu-Fc-week-16-Phase-II-atopic-dermatitis-study_final.pdf"
+    }
+  ],
+  "no_change_note": null
+}

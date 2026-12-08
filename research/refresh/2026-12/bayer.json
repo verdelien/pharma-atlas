@@ -1,0 +1,22 @@
+{
+  "id": "bayer",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "watch",
+      "field": "policy",
+      "from": "Nubeqa and Kerendia are the main pharmaceutical growth drivers (concentration)",
+      "to": "Kerendia withdrawn from German market from Dec 15, 2026 after G-BA assessment",
+      "src": "https://www.bayer.com/media/medizinischer-wert-findet-im-deutschen-erstattungssystem-keine-angemessene-anerkennung"
+    },
+    {
+      "item": "watch",
+      "field": "deal",
+      "from": "Perfuse PER-001 deal only",
+      "to": "adds Hansoh HS-20122 Phase I bispecific ADC licence (Nov 25, 2026)",
+      "src": "https://www.bayer.com/media/en-us/bayer-strengthens-next-generation-oncology-pipeline-through-global-licensing-agreement-with-hansoh-pharma/"
+    }
+  ],
+  "no_change_note": null
+}

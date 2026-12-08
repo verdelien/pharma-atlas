@@ -1,6 +1,6 @@
 {
   "id": "bayer",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Bayer's pharmaceutical pipeline combines new renal and women's-health indications with cell/gene therapies and molecular imaging. Recent approvals shift several former late-stage programs into commercial execution, leaving a substantial Phase 2 research portfolio.",
     "zh": "Bayer 制药研发结合肾病及女性健康新适应症、细胞与基因疗法及分子影像。近期多项获批使原后期项目转入商业化阶段，剩余组合包含较多 II 期研发项目。"
@@ -220,10 +220,10 @@
       "src": "https://reports.bayer.com/quarterly-statement-q3-2026/en/business-development-by-division/pharmaceuticals.html"
     },
     {
-      "k": "concentration",
-      "en": "Nubeqa and Kerendia are the main pharmaceutical growth drivers.",
-      "zh": "Nubeqa 与 Kerendia 是制药业务的主要增长动力。",
-      "src": "https://reports.bayer.com/quarterly-statement-q3-2026/en/business-development-by-division/pharmaceuticals.html"
+      "k": "policy",
+      "en": "Bayer is withdrawing Kerendia (finerenone) from the German market from December 15, 2026, in both approved indications, after the G-BA found no added benefit in heart failure; Kerendia is also one of the main pharmaceutical growth drivers alongside Nubeqa.",
+      "zh": "由于G-BA认定其在心力衰竭中无额外获益,Bayer将自2026年12月15日起在德国市场撤回Kerendia(finerenone)的两项已获批适应症;Kerendia也是与Nubeqa并列的主要医药增长动力之一。",
+      "src": "https://www.bayer.com/media/medizinischer-wert-findet-im-deutschen-erstattungssystem-keine-angemessene-anerkennung"
     },
     {
       "k": "catalyst",
@@ -233,9 +233,9 @@
     },
     {
       "k": "deal",
-      "en": "Perfuse added PER-001 for $300 million upfront, with contingent payments taking potential value to $2.45 billion.",
-      "zh": "Perfuse 交易以 3 亿美元首付款引入 PER-001，计入或有付款后的潜在总额为 24.5 亿美元。",
-      "src": "https://www.bayer.com/media/en-us/bayer-completes-acquisition-of-perfuse-therapeutics/"
+      "en": "Bayer keeps adding external assets: Perfuse brought PER-001 ($300 million upfront, up to $2.45 billion), and on November 25, 2026 Bayer licensed the Phase I EGFR/c-MET bispecific ADC HS-20122 from Hansoh ($150 million upfront, up to $3.1 billion in milestones; subject to antitrust clearance).",
+      "zh": "Bayer持续引入外部资产:收购Perfuse获得PER-001(首付款3亿美元,总额最高24.5亿美元);2026年11月25日,Bayer又从Hansoh引进 I 期EGFR/c-MET双特异性ADC HS-20122(首付款1.5亿美元,里程碑款最高31亿美元;尚待反垄断审批)。",
+      "src": "https://www.bayer.com/media/en-us/bayer-strengthens-next-generation-oncology-pipeline-through-global-licensing-agreement-with-hansoh-pharma/"
     },
     {
       "k": "other",
@@ -304,6 +304,14 @@
     [
       "German pipeline: BAY 3401016 antibody and Bayer/Evotec research collaboration",
       "https://www.bayer.com/de-de/portfolio/pharma/pharma-innovationen/pipeline-ueberblick"
+    ],
+    [
+      "Kerendia withdrawal from Germany, November 24, 2026 (German)",
+      "https://www.bayer.com/media/medizinischer-wert-findet-im-deutschen-erstattungssystem-keine-angemessene-anerkennung"
+    ],
+    [
+      "Hansoh HS-20122 licence, November 25, 2026",
+      "https://www.bayer.com/media/en-us/bayer-strengthens-next-generation-oncology-pipeline-through-global-licensing-agreement-with-hansoh-pharma/"
     ]
   ],
   "gaps": [
@@ -316,6 +324,7 @@
     "The German company pipeline identifies BAY 3401016 as a monoclonal antibody from Bayer/Evotec research collaboration; modality is antibody and origin co-developed. AT-01 remains other because it is a PET diagnostic tracer.",
     "The October pipeline package reproduces ClinicalTrials.gov estimated primary-completion dates; these are labeled estimates, not data-release guidance. Completed SIRIUS and ALPINE-1 trials are not future milestones. No future date was verified for inclocibart, nurandociguat, edonentan or AT-01.",
     "No separate development codes for finerenone/elinzanetant were added in this fill pass.",
-    "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved."
+    "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
+    "HS-20122 (licensed from Hansoh, November 2026) is Phase I and not added as an item. No FDA action date was verified for the Lynkuet endocrine-therapy VMS or non-diabetic CKD finerenone filings."
   ]
 }

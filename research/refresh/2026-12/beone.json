@@ -1,0 +1,22 @@
+{
+  "id": "beone",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "BGB-B2033",
+      "field": "phase",
+      "from": "2",
+      "to": "3",
+      "src": "https://clinicaltrials.gov/study/NCT07836530"
+    },
+    {
+      "item": "BGB-B2033",
+      "field": "next",
+      "from": "Phase 3 GroundBBreaker-301 initiation (2026Q4)",
+      "to": null,
+      "src": "https://clinicaltrials.gov/study/NCT07836530"
+    }
+  ],
+  "no_change_note": null
+}

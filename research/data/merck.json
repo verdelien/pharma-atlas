@@ -1,6 +1,6 @@
 {
   "id": "merck",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "A broad late-stage pipeline combines oncology ADCs and a personalized cancer vaccine with immunology, HIV prevention and ophthalmology. Acquisitions and collaborations supply many of the selected assets.",
     "zh": "广泛的后期管线涵盖肿瘤ADC和个体化癌症疫苗，以及免疫、HIV预防和眼科领域。许多入选资产来自收购和合作。"
@@ -116,7 +116,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Merck and Moderna working toward regulatory submissions in adjuvant melanoma (INTerpath-001)",
+        "zh": "Merck和Moderna正推进黑色素瘤辅助治疗(INTerpath-001)的监管申报",
+        "when": null
+      },
       "src": "https://www.merck.com/research/product-pipeline/"
     },
     {
@@ -144,7 +148,7 @@
     {
       "name": "remigromig",
       "code": "MK-3000",
-      "modality": "other",
+      "modality": "trispecific",
       "target": {
         "en": "Wnt pathway agonist, trispecific antibody",
         "zh": "Wnt通路激动剂，三特异性抗体"
@@ -169,9 +173,9 @@
     },
     {
       "k": "catalyst",
-      "en": "Sac-TMT is under US priority review with a June 15, 2027 target date; Merck is discussing a possible earlier decision.",
-      "zh": "Sac-TMT正在接受美国优先审评，目标日期为2027年6月15日；默沙东正在讨论可能提前作出决定。",
-      "src": "https://www.merck.com/news/merck-co-inc-rahway-n-j-usa-announces-third-quarter-2026-financial-results-highlights-multiple-milestones-advancing-broad-diverse-pipeline/"
+      "en": "Sac-TMT is under US priority review in previously treated endometrial cancer (target date June 15, 2027); in December Merck said the late-line gastric Phase 3 (TroFuse-015) is positive and 18 Phase 3 trials will read out over time.",
+      "zh": "Sac-TMT用于经治子宫内膜癌的申请正在接受美国优先审评(目标日期2027年6月15日);12月,Merck表示后线胃癌 III 期研究(TroFuse-015)结果积极,另有18项 III 期研究将陆续读出。",
+      "src": "https://s21.q4cdn.com/488056881/files/doc_events/2026/Dec/02/MRK-USQ_Transcript_2026-12-02.pdf"
     },
     {
       "k": "other",
@@ -202,13 +206,26 @@
     [
       "August 2026 prepared remarks: alimatravir readout guidance",
       "https://web.archive.org/web/20260907123044/https://www.merck.com/wp-content/uploads/sites/124/2026/08/2Q26-Merck-Prepared-Remarks.pdf"
+    ],
+    [
+      "MSD global pipeline page (Dec 2026)",
+      "https://www.msd.com/research/product-pipeline/"
+    ],
+    [
+      "Merck at Citi Global Healthcare Conference transcript, Dec 2, 2026",
+      "https://s21.q4cdn.com/488056881/files/doc_events/2026/Dec/02/MRK-USQ_Transcript_2026-12-02.pdf"
+    ],
+    [
+      "Moderna Q3 2026 results release (SEC exhibit 99.1)",
+      "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/exhibit9912026q3pressrelea.htm"
     ]
   ],
   "gaps": [
     "No complete company-published phase-count series was verified; counts is null and no counts were derived from the selected items.",
     "Alimatravir discovery origin remains unverified; null. No next milestone established for the other Phase 3 assets. Alimatravir's 2027 readout guidance is from August 2026.",
-    "Remigromig is described as Phase 2/3; phase 3 follows its placement in the November company pipeline PDF. Its trispecific antibody modality maps to other because the permitted modality list has no trispecific value.",
+    "Remigromig is described as Phase 2/3; phase 3 follows its placement in the November company pipeline PDF. The MSD pipeline page describes it as a tri-specific antibody, so modality is trispecific.",
     "Ifinatamab deruxtecan is Phase 3 rather than reg after voluntary BLA withdrawal. Patritumab deruxtecan uses breast cancer as its current Phase 3 indication, not an obsolete lung-cancer filing.",
-    "Sac-TMT license origin is described in the opened TroFuse-005 release; dates are target dates, not guaranteed approvals."
+    "Sac-TMT license origin is described in the opened TroFuse-005 release; dates are target dates, not guaranteed approvals.",
+    "December 2026 refresh: merck.com is geo-blocked from the refresh location (403); the MSD global pipeline page, Merck's Dec 2, 2026 Citi conference transcript and Moderna's Q3 2026 release (SEC) were used. Intismeran submission timing is not dated by the companies."
   ]
 }

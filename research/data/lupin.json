@@ -1,6 +1,6 @@
 {
   "id": "lupin",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Complex generics, inhaled medicines and biosimilars dominate development. Named clinical-stage disclosure is limited, with much of the pipeline presented as product categories and launch ambitions.",
     "zh": "复杂仿制药、吸入药物和生物类似药主导研发。已披露的临床阶段项目有限，管线大部分以产品类别和上市目标形式呈现。"
@@ -34,21 +34,6 @@
       "phase": "reg",
       "ta": "Ophthalmology",
       "origin": "internal",
-      "next": null,
-      "src": "https://www.lupin.com/integrated-report-2026/intellectual-capital.html"
-    },
-    {
-      "name": "nivolumab biosimilar",
-      "code": null,
-      "modality": "antibody",
-      "target": null,
-      "ind": {
-        "en": "Oncology; India-focused clinical development",
-        "zh": "肿瘤；以印度为重点的临床开发"
-      },
-      "phase": null,
-      "ta": "Oncology",
-      "origin": null,
       "next": null,
       "src": "https://www.lupin.com/integrated-report-2026/intellectual-capital.html"
     },
@@ -133,14 +118,19 @@
     [
       "Ophthalmology: aflibercept developed at Pune facility",
       "https://www.lupin.com/our-business/india/therapies/ophthalmology"
+    ],
+    [
+      "ET Pharma: CDSCO approval of Lupin nivolumab biosimilar, October 19, 2026",
+      "https://pharma.economictimes.indiatimes.com/news/drug-approvals-and-launches/lupin-gets-cdsco-nod-for-nivolumab-biosimilar/135025868"
     ]
   ],
   "gaps": [
     "No complete current asset-by-phase pipeline or company phase totals verified.",
-    "Numbered phases for nivolumab and pembrolizumab remain undisclosed in reviewed company materials; null.",
+    "Numbered phase for pembrolizumab remains undisclosed in reviewed company materials; null.",
     "Denosumab registration reflects Japan submission; aflibercept registration reflects India submission. Later decisions in these markets were not verified.",
     "Targets, asset-specific milestone dates and origins other than aflibercept were not established; null. Telacebec collaboration responsibilities do not establish discovery origin.",
     "Ranibizumab and pegfilgrastim are already approved and excluded.",
-    "The January 2026 TB Alliance release predates June 2026; its active Phase 2 Buruli ulcer study supplies telacebec's phase. The FY2026 review covers the year ending March 2026; November quarterly materials provide no newer numbered phases for these assets."
+    "The January 2026 TB Alliance release predates June 2026; its active Phase 2 Buruli ulcer study supplies telacebec's phase. The FY2026 review covers the year ending March 2026; November quarterly materials provide no newer numbered phases for these assets.",
+    "approved 2026-10 (India, CDSCO; reported October 19, 2026): nivolumab biosimilar (oncology), removed. No Lupin press release on this approval was found, so the source is ET Pharma news. Lupin releases to 2026-12-08 otherwise cover generic approvals and the European ranibizumab launch only."
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "servier",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Servier's foundation-governed R&D focuses on rare cancers and neurology, combining partnerships with acquisitions. Darovasertib and the acquired ADC portfolio are prominent after sevasemten development was discontinued.",
     "zh": "Servier由基金会治理的研发聚焦罕见癌症和神经科学，将合作与收购相结合。在sevasemten开发终止后，darovasertib和收购的ADC组合尤为突出。"
@@ -22,7 +22,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "US FDA decision (PDUFA May 30, 2027) on partner IDEAYA's NDA for darovasertib + crizotinib in metastatic uveal melanoma; Servier holds rights outside the US",
+        "zh": "美国FDA对合作伙伴IDEAYA的darovasertib联合crizotinib治疗转移性葡萄膜黑色素瘤NDA作出决定(PDUFA 2027年5月30日);Servier拥有美国以外权益",
+        "when": "2027Q2"
+      },
       "src": "https://ir.ideayabio.com/2026-09-09-IDEAYA-Biosciences-and-Servier-Announce-First-Patient-Dosed-in-OptimUM-11-Global-Phase-3-Registrational-Trial-of-Darovasertib-and-Crizotinib-as-Adjuvant-Therapy-for-Subjects-with-Uveal-Melanoma"
     },
     {
@@ -101,6 +105,12 @@
   "watch": [
     {
       "k": "catalyst",
+      "en": "FDA accepted IDEAYA's darovasertib + crizotinib NDA in metastatic uveal melanoma with priority review (PDUFA May 30, 2027); Servier's ex-US filings have not been dated.",
+      "zh": "FDA已受理IDEAYA的darovasertib联合crizotinib治疗转移性葡萄膜黑色素瘤NDA并给予优先审评(PDUFA 2027年5月30日);Servier在美国以外的申报时间尚未确定。",
+      "src": "https://ir.ideayabio.com/2026-11-30-IDEAYA-Biosciences-Announces-FDA-Acceptance-of-New-Drug-Application-for-Darovasertib-in-Combination-with-Crizotinib-for-Patients-with-Metastatic-Uveal-Melanoma"
+    },
+    {
+      "k": "catalyst",
       "en": "The pivotal Phase 2 EMBLEM-1 cohort for Emi-Le began dosing in October 2026.",
       "zh": "Emi-Le的关键性II期EMBLEM-1队列于2026年10月开始给药。",
       "src": "https://servier.mediaroom.com/2026-10-19-Servier-Announces-First-Patients-Dosed-in-Pivotal-Phase-2-EMBLEM-1-Cohort-Evaluating-Emiltatug-Ledadotin-Emi-Le-in-Adenoid-Cystic-Carcinoma"
@@ -168,6 +178,10 @@
     [
       "Early-stage oncology: S243249 / BN104 Phase 1/2",
       "https://oncology-pipeline.serviermedical.us/early-stage-oncology.html"
+    ],
+    [
+      "IDEAYA NDA acceptance release, Nov 30, 2026",
+      "https://ir.ideayabio.com/2026-11-30-IDEAYA-Biosciences-Announces-FDA-Acceptance-of-New-Drug-Application-for-Darovasertib-in-Combination-with-Crizotinib-for-Patients-with-Metastatic-Uveal-Melanoma"
     ]
   ],
   "gaps": [
@@ -178,6 +192,7 @@
     "Darovasertib is co-developed with IDEAYA; Servier holds regulatory/commercial rights outside the U.S. A rolling U.S. NDA submission had started, but no completed Servier-territory filing was verified.",
     "The April 23 Day One acquisition source predates June 2026; it establishes acquired provenance for Emi-Le and DAY301.",
     "Next milestone dates were not verified for selected assets; next is null. Unverified codes are null.",
-    "The October pipeline still lists sevasemten; the November 13 discontinuation update supersedes it. Approved ivosidenib, vorasidenib and tovorafenib without a verified major new filed indication are excluded."
+    "The October pipeline still lists sevasemten; the November 13 discontinuation update supersedes it. Approved ivosidenib, vorasidenib and tovorafenib without a verified major new filed indication are excluded.",
+    "December 2026 refresh: darovasertib's US NDA is IDEAYA's (US rights); Servier's own regulatory timing outside the US is not stated. The Servier pipeline page 'updated in November 2026' does not list DAY301 by name (it lists S253272, a PTK-7 compound); the link between the two names was not verified, so DAY301 is kept."
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "id": "innovent",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "watch:catalyst",
+      "field": "en",
+      "from": "IBI343 under NMPA review; other readouts could support filings",
+      "to": "adds CDE proposed priority review for IBI354 (2026-12-07)",
+      "src": "https://pharnexcloud.com/zixun/zcsp_403022"
+    },
+    {
+      "item": "watch:policy",
+      "field": "en",
+      "from": "Thirteen marketed products on NRDL at interim date",
+      "to": "Seven products added/renewed in 2026 NRDL, effective 2027-01-01",
+      "src": "https://www.prnewswire.com/news-releases/innovent-announces-seven-innovative-products-including-mazdutide-and-pecondle-successfully-included-in-the-2026-national-reimbursement-drug-list-302939483.html"
+    }
+  ],
+  "no_change_note": null
+}

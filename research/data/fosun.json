@@ -1,6 +1,6 @@
 {
   "id": "fosun",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Fosun’s pipeline spans oncology, immune-inflammatory and neurodegenerative disease, combining internal development with licensing. It includes antibody/ADC programs and multiple Chinese regulatory submissions.",
     "zh": "复星的管线涵盖肿瘤、免疫炎症和神经退行性疾病,结合内部开发与授权引进。其中包括抗体/ADC项目和多项中国监管申报。"
@@ -22,42 +22,6 @@
       "phase": "reg",
       "ta": "Oncology",
       "origin": null,
-      "next": null,
-      "src": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505529.PDF"
-    },
-    {
-      "name": "Velinotamig",
-      "code": "GR1803",
-      "modality": "bispecific",
-      "target": {
-        "en": "BCMA × CD3",
-        "zh": "BCMA × CD3"
-      },
-      "ind": {
-        "en": "Multiple myeloma (China)",
-        "zh": "多发性骨髓瘤(中国)"
-      },
-      "phase": "reg",
-      "ta": "Hematology",
-      "origin": "licensed",
-      "next": null,
-      "src": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505529.PDF"
-    },
-    {
-      "name": "Luvometinib",
-      "code": "FCN-159",
-      "modality": "small molecule",
-      "target": {
-        "en": "MEK1/2",
-        "zh": "MEK1/2"
-      },
-      "ind": {
-        "en": "Adult NF1-associated symptomatic inoperable plexiform neurofibromas (China)",
-        "zh": "成人NF1相关有症状不可手术丛状神经纤维瘤(中国)"
-      },
-      "phase": "reg",
-      "ta": "Rare disease",
-      "origin": "internal",
       "next": null,
       "src": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505529.PDF"
     },
@@ -191,9 +155,9 @@
     },
     {
       "k": "catalyst",
-      "en": "Foritinib, GR1803 and adult-NF1 luvometinib submissions require regulatory decisions; decision dates were not verified.",
-      "zh": "Foritinib、GR1803和成人NF1 luvometinib的申报需待监管决定;决定日期未经核实。",
-      "src": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505529.PDF"
+      "en": "Foritinib's China NDA for ALK-positive NSCLC awaits a regulatory decision (date not verified); GR1803 and adult-NF1 luvometinib were approved in August/September 2026.",
+      "zh": "Foritinib用于ALK阳性NSCLC的中国NDA正等待监管决定(日期未经核实);GR1803和luvometinib成人NF1适应症已于2026年8月/9月获批。",
+      "src": "https://fosunpharma.com/content/details37_16751.html"
     },
     {
       "k": "other",
@@ -230,14 +194,23 @@
     [
       "AR1001 POLARIS-AD topline results, company release November 17, 2026",
       "https://en.fosun.com/content/details46_5675.html"
+    ],
+    [
+      "GR1803 (velinotamig) conditional NMPA approval, August 27, 2026",
+      "https://fosunpharma.com/content/details37_16751.html"
+    ],
+    [
+      "Luvometinib adult NF1-PN NMPA approval, September 3, 2026",
+      "https://fosunpharma.com/content/details37_16796.html"
     ]
   ],
   "gaps": [
     "Company phase-by-phase totals were not verified. The pipeline combines pivotal trials and NDA/BLA programs into 32+ and therefore does not support separate phase 3 and registration counts; counts is null.",
     "Most asset phases reflect the August interim report; AR1001 was updated from the November 17 disclosure. The Q3 filing was reviewed for newer context, but current asset-specific changes could not be independently resolved from its extracted text; no claim of a complete November pipeline is made.",
     "English Q3 and interim press-release pages timed out on opening; primary exchange/company filings were used instead. Some pipeline detail is image-based.",
-    "Luvometinib is included only for its filed adult NF1 indication, not already approved uses.",
     "AR1001 POLARIS-AD results were disclosed November 16/17, so the obsolete 2026H2 readout was removed. The prespecified monotherapy population met its significance threshold; the overall population did not. No subsequent dated milestone was verified. The November 17 filing says the expanded global option had not been exercised.",
-    "HLX43 has an international Phase 2/3 squamous-NSCLC study initiated in May 2026, mapped to 3; this does not establish that every cohort has entered Phase 3. Other solid-tumor trials remain Phase 2. Origins for foritinib, HLX22 and FXS6837 remain null; internal origins were verified for luvometinib, HLX43 and FXS7553. Parent 2025 review predates June 2026 and is used only for provenance."
+    "HLX43 has an international Phase 2/3 squamous-NSCLC study initiated in May 2026, mapped to 3; this does not establish that every cohort has entered Phase 3. Other solid-tumor trials remain Phase 2. Origins for foritinib, HLX22 and FXS6837 remain null; internal origins were verified for luvometinib, HLX43 and FXS7553. Parent 2025 review predates June 2026 and is used only for provenance.",
+    "approved 2026-08-27: velinotamig (GR1803) (relapsed/refractory multiple myeloma after 3+ lines, China conditional approval), removed.",
+    "approved 2026-09-03: luvometinib (adult NF1 plexiform neurofibromas, China), removed."
   ]
 }

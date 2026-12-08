@@ -1,6 +1,6 @@
 {
   "id": "kelun",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Kelun-Biotech, Kelun Pharmaceutical's innovative-drug subsidiary, concentrates on oncology ADCs and external development collaborations. Respiratory immunology provides a smaller diversification stream.",
     "zh": "科伦博泰是科伦药业的创新药子公司,专注于肿瘤ADC和外部开发合作。呼吸免疫提供规模较小的多元化业务。"
@@ -105,9 +105,9 @@
   "watch": [
     {
       "k": "deal",
-      "en": "MSD is running 17 global Phase 3 sac-TMT studies.",
-      "zh": "MSD正在开展17项全球sac-TMT III期研究。",
-      "src": "https://www.prnewswire.com/news-releases/kelun-biotech-announces-2026-interim-results-302852801.html"
+      "en": "MSD (Merck) says it is running 18 global Phase 3 sac-TMT trials; the late-line gastric trial TroFuse-015 has read out positive.",
+      "zh": "MSD(Merck)表示正在开展18项sac-TMT全球 III 期研究;后线胃癌研究TroFuse-015已读出积极结果。",
+      "src": "https://s21.q4cdn.com/488056881/files/doc_events/2026/Dec/02/MRK-USQ_Transcript_2026-12-02.pdf"
     },
     {
       "k": "policy",
@@ -160,6 +160,14 @@
     [
       "SKB575 joint development, July 2026",
       "https://www.prnewswire.com/apac/news-releases/kelun-biotech-and-harbour-biomed-announce-nmpa-approval-of-ind-application-for-skb575hbm7575-for-the-treatment-of-asthma-302826296.html"
+    ],
+    [
+      "Merck at Citi Global Healthcare Conference transcript, Dec 2, 2026",
+      "https://s21.q4cdn.com/488056881/files/doc_events/2026/Dec/02/MRK-USQ_Transcript_2026-12-02.pdf"
+    ],
+    [
+      "Kelun-Biotech HKEX announcement, A400 manufacturing framework agreement, Dec 7, 2026",
+      "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120701583.pdf"
     ]
   ],
   "gaps": [
@@ -167,6 +175,7 @@
     "China filing statuses and most phases use the August 2026 interim results; subsequent China regulatory decisions were not verified.",
     "SKB118 Phase 1/2 is represented as Phase 2; SKB378 asthma Phase 2/3 is represented as Phase 3, with COPD in Phase 2.",
     "No stated next milestone verified for sac-TMT's China first-line filings, SKB378, SKB118 or SKB575.",
-    "The January 2025 SKB378 disclosure predates June 2026 and is used only for historical joint-development origin."
+    "The January 2025 SKB378 disclosure predates June 2026 and is used only for historical joint-development origin.",
+    "December 2026 refresh: Kelun-Biotech's website blocks automated access; HKEX filings from 2026-11-18 to 2026-12-08 were reviewed. A Dec 7, 2026 filing restates that the A400 (lunbotinib) NDA is filed with commercialization expected in 1H 2027. The sac-TMT trial count comes from Merck's Dec 2, 2026 conference transcript."
   ]
 }

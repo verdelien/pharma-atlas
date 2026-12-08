@@ -1,0 +1,22 @@
+{
+  "id": "kyowakirin",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "atidarsagene autotemcel (Japan)",
+      "field": "phase",
+      "from": "reg",
+      "to": "approved in Japan 2026-11-30 (removed)",
+      "src": "https://www.kyowakirin.com/media_center/news_releases/2026/pdf/e20261130_01.pdf"
+    },
+    {
+      "item": "watch:catalyst",
+      "field": "en",
+      "from": "OTL-200 is filed in Japan; OTL-203's pivotal Hurler study and Japanese infigratinib Phase 3 are ongoing.",
+      "to": "Libmeldy (OTL-200) approved in Japan Nov 30, 2026; OTL-203 and Japanese infigratinib Phase 3 ongoing",
+      "src": "https://www.kyowakirin.com/media_center/news_releases/2026/pdf/e20261130_01.pdf"
+    }
+  ],
+  "no_change_note": null
+}

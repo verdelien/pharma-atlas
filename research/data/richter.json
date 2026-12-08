@@ -1,6 +1,6 @@
 {
   "id": "richter",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Women's health and neuropsychiatry anchor development, supported by biosimilars and generics. Public materials identify a small set of named clinical candidates amid many unnamed portfolio projects.",
     "zh": "女性健康和神经精神疾病是研发的支柱，并辅以生物类似药和仿制药。公开资料在众多未具名产品组合项目中仅明确了少数已命名的临床候选药物。"
@@ -8,7 +8,7 @@
   "counts": null,
   "items": [
     {
-      "name": "estetrol (US menopause)",
+      "name": "estetrol (FYLREVY, US menopause)",
       "code": null,
       "modality": "small molecule",
       "target": {
@@ -16,14 +16,18 @@
         "zh": "雌激素受体"
       },
       "ind": {
-        "en": "Menopausal symptoms; US NDA accepted",
-        "zh": "更年期症状；美国NDA已获受理"
+        "en": "Moderate to severe vasomotor symptoms due to menopause; US NDA accepted October 2026 (EU-approved March 2026)",
+        "zh": "绝经相关中重度血管舒缩症状;美国NDA于2026年10月获受理(2026年3月已在欧盟获批)"
       },
       "phase": "reg",
       "ta": "Women's health",
       "origin": null,
-      "next": null,
-      "src": "https://www.gedeonrichter.com/-/media/sites/hq/documents/investors/presentations/en/2026/presentationq32026.pdf?hash=B6844E1B2198B31145CCAA8CA3113CB5&rev=4d08b3abd54d48d6b59469b043aae58d"
+      "next": {
+        "en": "FDA expected to complete NDA review",
+        "zh": "预计FDA完成NDA审评",
+        "when": "2027Q3"
+      },
+      "src": "https://www.gedeonrichter.com/en/news/261014"
     },
     {
       "name": "RGH-932",
@@ -74,9 +78,9 @@
     },
     {
       "k": "catalyst",
-      "en": "Estetrol's US application has been accepted; a decision date was not verified.",
-      "zh": "Estetrol的美国申请已获受理；未核实到决定日期。",
-      "src": "https://www.gedeonrichter.com/-/media/sites/hq/documents/investors/presentations/en/2026/presentationq32026.pdf?hash=B6844E1B2198B31145CCAA8CA3113CB5&rev=4d08b3abd54d48d6b59469b043aae58d"
+      "en": "FYLREVY (estetrol) US NDA was accepted in October 2026; Richter expects the FDA to complete its review by Q3 2027.",
+      "zh": "FYLREVY(estetrol)美国NDA于2026年10月获受理;Richter预计FDA将在2027年第三季度前完成审评。",
+      "src": "https://www.gedeonrichter.com/en/news/261014"
     },
     {
       "k": "balance",
@@ -109,12 +113,16 @@
     [
       "H1 2026 report: standalone RGH-202 and social anxiety indication",
       "https://website-prod-cm.gedeonrichter.com/-/media/sites/hq/documents/investors/earnings/2026/q2/earnings_report_h1_2026_en.pdf"
+    ],
+    [
+      "FYLREVY US NDA acceptance, October 14, 2026",
+      "https://www.gedeonrichter.com/en/news/261014"
     ]
   ],
   "gaps": [
     "Only three distinct named clinical/registration assets were verified; many pipeline-chart projects are unnamed. No complete company phase totals were verified.",
     "RGH-202 target and modality remain unverified. The H1 report identifies it as Richter's standalone compound in social anxiety disorder; the November pipeline supplies Phase 2 status.",
-    "Estetrol discovery origin and future milestone dates for all selected assets remain unverified.",
+    "Estetrol discovery origin and milestone dates for RGH-932 and RGH-202 remain unverified; the estetrol US review timing (by Q3 2027) comes from the October 14, 2026 NDA acceptance release.",
     "The original-research page dates to March 2025, before June 2026; current named-asset stages come from November 2026 presentations."
   ]
 }

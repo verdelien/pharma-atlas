@@ -1,34 +1,12 @@
 {
   "id": "alnylam",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "RNA interference is the common platform across Alnylam's pipeline, from late-stage TTR and hypertension programs to expanding neuroscience, metabolic and bleeding-disorder studies.",
     "zh": "RNA 干扰是 Alnylam 整个管线的共同平台,涵盖从后期 TTR 和高血压项目,到不断扩展的神经科学、代谢和出血性疾病研究。"
   },
   "counts": null,
   "items": [
-    {
-      "name": "cemdisiran",
-      "code": null,
-      "modality": "siRNA",
-      "target": {
-        "en": "Complement C5",
-        "zh": "补体C5"
-      },
-      "ind": {
-        "en": "Generalized myasthenia gravis; also PNH and geographic atrophy",
-        "zh": "全身型重症肌无力;另有PNH和地图样萎缩"
-      },
-      "phase": "reg",
-      "ta": "Neuroscience",
-      "origin": null,
-      "next": {
-        "en": "FDA decision on generalized myasthenia gravis NDA; target action date November 2026",
-        "zh": "FDA对全身型重症肌无力新药申请的决定;目标行动日期为2026年11月",
-        "when": "2026Q4"
-      },
-      "src": "https://investors.alnylam.com/press-release?id=db6ecd67-f517-425f-ab01-177f9e4aab44"
-    },
     {
       "name": "nucresiran",
       "code": null,
@@ -181,9 +159,9 @@
     },
     {
       "k": "catalyst",
-      "en": "Cemdisiran has a November 2026 FDA action date; ALN-6400 and obesity data are expected in February 2027.",
-      "zh": "Cemdisiran 的 FDA 行动日期为 2026 年 11 月;ALN-6400 和肥胖数据预计在 2027 年 2 月公布。",
-      "src": "https://investors.alnylam.com/press-release?id=db6ecd67-f517-425f-ab01-177f9e4aab44"
+      "en": "Cemdisiran (Livsayis) was approved for generalized myasthenia gravis in November 2026, triggering a $25 million milestone to Alnylam plus royalties; ALN-6400 Phase 1 data are due at ASH (December 12-15) and ALN-6400 HHT and obesity data in February 2027.",
+      "zh": "Cemdisiran(Livsayis)于2026年11月获批用于全身型重症肌无力,触发向Alnylam支付2,500万美元里程碑款及特许权使用费;ALN-6400 I 期数据将在ASH(12月12-15日)公布,ALN-6400的HHT和肥胖症数据将于2027年2月公布。",
+      "src": "https://investors.alnylam.com/press-release?id=10d98b15-1f66-4478-a56b-acc5dfc93feb"
     },
     {
       "k": "deal",
@@ -216,14 +194,18 @@
     [
       "October 2026 downloadable pipeline",
       "https://www.alnylam.com/sites/default/files/pdfs/alnylam-pipeline-2026-portrait-product.pdf"
+    ],
+    [
+      "Cemdisiran FDA approval, November 19, 2026",
+      "https://investors.alnylam.com/press-release?id=10d98b15-1f66-4478-a56b-acc5dfc93feb"
     ]
   ],
   "gaps": [
     "No explicit totals by phase verified.",
     "Origins are null where discovery provenance was not explicit; out-licensing alone was not treated as an origin.",
     "Cemdisiran C5 and zilebesiran AGT targets are explicit in the Q3 filing. Remaining undisclosed development codes and discovery origins remain null; no compound-specific readout dates were verified for zilebesiran, mivelsiran or ALN-4324.",
-    "Current FDA approval status after the stated November action date was not established; cemdisiran remains represented as under review in the latest opened results.",
     "Nucresiran guidance is a conditional launch by 2030, not a 2030 trial readout. ALN-6400 next records the nearer December 2026 Phase 1 presentation separately from February 2027 Phase 2 data.",
-    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation."
+    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
+    "approved 2026-11-18: cemdisiran (Livsayis, Regeneron) (generalized myasthenia gravis), removed. Partner-led cemdisiran ± pozelimab programmes in PNH and geographic atrophy remain on the October 2026 pipeline, but their phases could not be read from the page text, so they are not kept as an item."
   ]
 }

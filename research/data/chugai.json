@@ -1,6 +1,6 @@
 {
   "id": "chugai",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Chugai combines internally created antibody medicines with a broad Roche in-licensed pipeline. Important near-term filings sit alongside global hemophilia and renal disease programs.",
     "zh": "Chugai 将自主研发的抗体药物与广泛的 Roche 授权引进管线相结合。重要的近期申报与全球血友病和肾脏疾病项目并行。"
@@ -94,7 +94,11 @@
       "phase": "reg",
       "ta": "Neuroscience",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "US FDA decision on MOGAD sBLA (priority review), expected January 2027",
+        "zh": "美国FDA对MOGAD sBLA的决定(优先审评),预计2027年1月",
+        "when": "2027Q1"
+      },
       "src": "https://www.chugai-pharm.co.jp/english/ir/reports_downloads/pipeline/files/260930ePipeline.pdf"
     },
     {
@@ -238,6 +242,10 @@
     [
       "October 27 Q3 2026 results",
       "https://www.chugai-pharm.co.jp/english/news/detail/20261027170000_1297.html"
+    ],
+    [
+      "Genentech Enspryng release, Oct 15, 2026 (MOGAD decision timing)",
+      "https://www.gene.com/media/press-releases/15137/2026-10-15/fda-approves-genentechs-enspryng-a-first"
     ]
   ],
   "gaps": [
@@ -247,6 +255,7 @@
     "Specific next regulatory-decision dates were not disclosed for filed assets; next is null.",
     "Sparsentan is coded licensed because the pipeline identifies Travere as licensor; the corporate acquisition pathway is not represented separately.",
     "Unverified development codes are null. The 10-asset selection omits other Phase 3 assets and is not the full portfolio.",
-    "Sefaxersen is an antisense oligonucleotide, mapped to other. Its stated submission horizon, 2029 and beyond, is preserved verbatim in next.when; this is not a specific-year commitment."
+    "Sefaxersen is an antisense oligonucleotide, mapped to other. Its stated submission horizon, 2029 and beyond, is preserved verbatim in next.when; this is not a specific-year commitment.",
+    "Satralizumab MOGAD decision timing comes from partner Genentech (Oct 15, 2026). PiaSky (crovalimab) was filed in Japan for aHUS on Nov 30, 2026 but not added (10-item limit; label expansion)."
   ]
 }

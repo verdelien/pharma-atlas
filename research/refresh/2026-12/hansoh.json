@@ -1,0 +1,29 @@
+{
+  "id": "hansoh",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "HS-10374",
+      "field": "phase",
+      "from": "3",
+      "to": "reg",
+      "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1120/2026112001115.pdf"
+    },
+    {
+      "item": "HS-10374",
+      "field": "name",
+      "from": "HS-10374",
+      "to": "socrodeucitinib",
+      "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1120/2026112001115.pdf"
+    },
+    {
+      "item": "watch: Bayer HS-20122 licence",
+      "field": "watch",
+      "from": null,
+      "to": "In November 2026 Hansoh out-licensed ex-China rights to HS-20122, an EGFR/c-Met bispecific ADC, to Bayer for US$150 million upfront and up to US$3.1 billion in milestones plus royalties.",
+      "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112501597.pdf"
+    }
+  ],
+  "no_change_note": null
+}

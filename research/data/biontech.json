@@ -1,6 +1,6 @@
 {
   "id": "biontech",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "BioNTech's oncology pipeline combines partnered antibodies and ADCs with mRNA immunotherapies, including several pivotal programs.",
     "zh": "BioNTech 的肿瘤管线将合作抗体和 ADC 与 mRNA 免疫疗法相结合,包括多个关键性项目。"
@@ -41,11 +41,11 @@
       "ta": "Oncology",
       "origin": "co-developed",
       "next": {
-        "en": "First stage-2 interim analysis, event-dependent",
-        "zh": "首次第 2 阶段中期分析,取决于事件数",
-        "when": "2026"
+        "en": "Second pre-specified interim OS analysis of PRESERVE-003 (IDMC recommended continuing unchanged after the first interim)",
+        "zh": "PRESERVE-003第二次预设OS期中分析(首次期中分析后,IDMC建议研究按原方案继续)",
+        "when": "2027"
       },
-      "src": "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2026/11/BioNTech-Announces-Third-Quarter-2026-Financial-Results-and-Corporate-Update.html"
+      "src": "https://www.biontech.com/int/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html"
     },
     {
       "name": "trastuzumab pamirtecan",
@@ -196,6 +196,10 @@
     [
       "Q3 2026 quarterly report: full clinical portfolio and BNT324 Phase 3",
       "https://investors.biontech.de/static-files/5248a6ea-b3c1-4985-95d4-a56e0aaa1e7a"
+    ],
+    [
+      "BioNTech statement on PRESERVE-003, 2026-12-03",
+      "https://www.biontech.com/int/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html"
     ]
   ],
   "gaps": [
@@ -204,6 +208,7 @@
     "Autogene cevumeran's terminated colorectal trial is excluded; pancreatic development remains active.",
     "BNT324/elfetabart is corrected to Phase 3 for mCRPC and B7-H3, based on the Q3 2026 report; Phase 2 combination studies do not determine its highest asset phase.",
     "BNT116 and BNT211 discovery origins remain unverified. No precise forward date was verified for most assets. Trastuzumab pamirtecan’s BLA plans are under discussion after October data; no obsolete 2026 filing promise is assigned.",
-    "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved."
+    "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
+    "Gotistobart: the first PRESERVE-003 interim OS analysis passed without modification on 2026-12-03, and both companies remain blinded to the results."
   ]
 }

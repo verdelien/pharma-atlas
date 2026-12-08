@@ -1,0 +1,29 @@
+{
+  "id": "pfizer",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "ritlecitinib",
+      "field": "next",
+      "from": null,
+      "to": "FDA decision on vitiligo sNDA, 2027H2",
+      "src": "https://dermatologytimes.com/view/fda-accepts-ritlecitinib-application-adults-nonsegmental-vitiligo"
+    },
+    {
+      "item": "tivunatamig",
+      "field": "ind",
+      "from": "First-line NSCLC; also metastatic colorectal cancer",
+      "to": "adds Phase 3 pMMR endometrial and urothelial studies",
+      "src": "https://clinicaltrials.gov/study/NCT07578649"
+    },
+    {
+      "item": "tivunatamig",
+      "field": "next",
+      "from": "Initiate two additional Phase 3 trials (2026Q4)",
+      "to": null,
+      "src": "https://clinicaltrials.gov/study/NCT07954882"
+    }
+  ],
+  "no_change_note": null
+}

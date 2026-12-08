@@ -1,0 +1,15 @@
+{
+  "id": "ipsen",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "Dysport (migraine prevention)",
+      "field": "item",
+      "from": null,
+      "to": "added (phase reg; decisions expected 2027H2)",
+      "src": "https://ipsen.com/press-release/late-breaking-phase-iii-beond-data-at-ehc-demonstrate-dysport-potential-to-become-the-first-and-only-botulinum-toxin-to-prevent-both-episodic-and-chronic-migraine-in-adults-3416919"
+    }
+  ],
+  "no_change_note": null
+}

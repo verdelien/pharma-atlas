@@ -1,0 +1,15 @@
+{
+  "id": "tanabe",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "watch",
+      "field": "catalyst",
+      "from": "ND0612 remains filed in the US",
+      "to": "ND0612 still listed as US filed, but developer subsidiary NeuroDerm is being wound down (Nov 19, 2026)",
+      "src": "https://www.tanabe-pharma.com/en/news/rel_261119/main/0/link/e_rel_261119.pdf"
+    }
+  ],
+  "no_change_note": null
+}

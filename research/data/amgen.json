@@ -1,6 +1,6 @@
 {
   "id": "amgen",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Late-stage programmes span obesity, cardiovascular disease, autoimmune disease and oncology, alongside biosimilars. MariTide's broad phase 3 programme is a major development commitment.",
     "zh": "后期项目覆盖肥胖症、心血管病、自身免疫病及肿瘤，同时布局生物类似药。MariTide 庞大的 III 期项目群是重要研发投入方向。"
@@ -27,7 +27,7 @@
         "zh": "预计年底前获得 FDA 审评决定",
         "when": "2026Q4"
       },
-      "src": "https://investors.amgen.com/news-releases/news-release-details/amgen-reports-third-quarter-2026-financial-results"
+      "src": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-secures-pathway-for-u-s--launch-of-biosimilar-to-opdivo-following-settlement-agreement"
     },
     {
       "name": "ABP 234",
@@ -196,6 +196,12 @@
       "en": "FDA has requested voluntary withdrawal of Tavneos; Amgen is contesting it.",
       "zh": "FDA 要求自愿撤回 Tavneos，Amgen 正对此提出申辩。",
       "src": "https://investors.amgen.com/news-releases/news-release-details/amgen-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "k": "other",
+      "en": "A November 2026 patent settlement with BMS/Ono lets Amgen launch ABP 206 (Opdivo biosimilar) in the US on October 1, 2028, subject to FDA approval; FDA action is expected by end-2026.",
+      "zh": "2026年11月与BMS/Ono达成的专利和解,允许Amgen在获FDA批准的前提下于2028年10月1日在美国上市ABP 206(Opdivo生物类似药);FDA预计在2026年底前作出决定。",
+      "src": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-secures-pathway-for-u-s--launch-of-biosimilar-to-opdivo-following-settlement-agreement"
     }
   ],
   "sources": [
@@ -222,6 +228,10 @@
     [
       "2024 proxy: dazodalibep and daxdilimab acquired with Horizon",
       "https://www.amgen.com/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/investors/2024_proxy_statement.pdf"
+    ],
+    [
+      "Amgen ABP 206 settlement release, Nov 24, 2026",
+      "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-secures-pathway-for-u-s--launch-of-biosimilar-to-opdivo-following-settlement-agreement"
     ]
   ],
   "gaps": [
@@ -232,6 +242,7 @@
     "ABP 234 is filed but awaiting FDA acceptance, so it is 'reg' under the brief's filed/under-review definition; this does not imply an accepted application.",
     "MariTide is an antibody–peptide conjugate and dazodalibep a fusion protein, both represented as 'other'.",
     "Approved drugs with unfiled new indications and formulation-only changes remain excluded. The 2024 proxy predates 2026-06 and is used only for acquisition provenance; current phases follow November 2026 sources.",
-    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation."
+    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
+    "December 2026 refresh: Amgen's investor site returned 403; amgen.com releases and the pipeline page (as of Nov 3, 2026) were used. No OASIZ-303 dazodalibep result or ABP 206 FDA decision was found by 2026-12-08."
   ]
 }

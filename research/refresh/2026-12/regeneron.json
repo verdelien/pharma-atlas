@@ -1,0 +1,50 @@
+{
+  "id": "regeneron",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "cemdisiran",
+      "field": "phase",
+      "from": "reg",
+      "to": "approved (removed)",
+      "src": "https://investors.alnylam.com/press-release?id=10d98b15-1f66-4478-a56b-acc5dfc93feb"
+    },
+    {
+      "item": "olatorepatide",
+      "field": "phase",
+      "from": "2",
+      "to": "3",
+      "src": "https://clinicaltrials.gov/study/NCT07896265"
+    },
+    {
+      "item": "ALN-CIDEB",
+      "field": "phase",
+      "from": "2",
+      "to": "3",
+      "src": "https://clinicaltrials.gov/study/NCT07854782"
+    },
+    {
+      "item": "baloncibart",
+      "field": "next",
+      "from": "Report Phase 2 POTS results; Phase 3 planned H1 2027 (2026Q4)",
+      "to": "Phase 3 start in POTS (2027H1)",
+      "src": "https://www.biospace.com/drug-development/regenerons-pots-antibody-curbs-heart-rate-spikes-teeing-up-phase-3-trial"
+    },
+    {
+      "item": "watch:catalyst",
+      "field": "en",
+      "from": "Cemdisiran US action date November 2026",
+      "to": "Approved 2026-11-18",
+      "src": "https://investors.alnylam.com/press-release?id=10d98b15-1f66-4478-a56b-acc5dfc93feb"
+    },
+    {
+      "item": "ALN-CIDEB",
+      "field": "ind",
+      "from": "Metabolic dysfunction-associated steatohepatitis",
+      "to": "MASLD (Phase 3); also fibrotic MASH and ALD (Phase 2)",
+      "src": "https://clinicaltrials.gov/study/NCT07854782"
+    }
+  ],
+  "no_change_note": null
+}

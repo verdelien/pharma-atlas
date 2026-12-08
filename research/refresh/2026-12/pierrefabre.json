@@ -1,0 +1,15 @@
+{
+ "id": "pierrefabre",
+ "checked": "2026-12-08",
+ "changed": true,
+ "changes": [
+  {
+   "item": "PFL-721",
+   "field": "name/target",
+   "from": "PFL-721; EGFR exon 20 insertion",
+   "to": "elticertinib; EGFR and HER2 exon 20 insertion (FDA Fast Track Nov 17, 2026)",
+   "src": "https://www.prnewswire.com/news-releases/laboratoires-pierre-fabre--fda-fast-track-designation-for-elticertinib-in-nsclc-302941043.html"
+  }
+ ],
+ "no_change_note": null
+}

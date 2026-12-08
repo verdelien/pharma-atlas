@@ -1,0 +1,29 @@
+{
+  "id": "merck",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "remigromig",
+      "field": "modality",
+      "from": "other",
+      "to": "trispecific",
+      "src": "https://www.msd.com/research/product-pipeline/"
+    },
+    {
+      "item": "intismeran autogene",
+      "field": "next",
+      "from": null,
+      "to": "Merck and Moderna working toward regulatory submissions in adjuvant melanoma (INTerpath-001)",
+      "src": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/exhibit9912026q3pressrelea.htm"
+    },
+    {
+      "item": "watch: sac-TMT catalyst",
+      "field": "watch",
+      "from": "Sac-TMT is under US priority review with a June 15, 2027 target date; Merck is discussing a possible earlier decision.",
+      "to": "Sac-TMT is under US priority review in previously treated endometrial cancer (target date June 15, 2027); in December Merck said the late-line gastric Phase 3 (TroFuse-015) is positive and 18 Phase 3 trials will read out over time.",
+      "src": "https://s21.q4cdn.com/488056881/files/doc_events/2026/Dec/02/MRK-USQ_Transcript_2026-12-02.pdf"
+    }
+  ],
+  "no_change_note": null
+}

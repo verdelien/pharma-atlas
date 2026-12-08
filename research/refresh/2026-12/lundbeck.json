@@ -1,0 +1,36 @@
+{
+  "id": "lundbeck",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "bexicaserin",
+      "field": "next",
+      "from": "DEEp OCEAN pivotal results 2026Q4",
+      "to": "DEEp SEA data Q1 2027; US NDA ~mid-2027 (2027Q1)",
+      "src": "https://news.cision.com/h--lundbeck-a-s/r/bexicaserin-delivers-positive-phase-iii-headline-results-across-a-broad-range-of-developmental-and-e,c4431574"
+    },
+    {
+      "item": "bocunebart",
+      "field": "phase",
+      "from": "2",
+      "to": "3",
+      "src": "https://news.cision.com/h--lundbeck-a-s/r/lundbeck-advances-pacap-targeting-bocunebart-into-phase-3-with-establish-trials-in-chronic-migraine,c4431718"
+    },
+    {
+      "item": "bocunebart",
+      "field": "next",
+      "from": "Planned Phase 3 initiation 2026",
+      "to": "ESTABLISH Phase 3 headline results 2028",
+      "src": "https://news.cision.com/h--lundbeck-a-s/r/lundbeck-outlines-path-to-usd-2-3-billion-migraine-franchise-at-capital-markets-event,c4433951"
+    },
+    {
+      "item": "watch:catalyst",
+      "field": "en",
+      "from": "DEEp OCEAN results expected Q4 2026",
+      "to": "DEEp OCEAN positive; DEEp SEA Q1 2027; bocunebart results 2028",
+      "src": "https://news.cision.com/h--lundbeck-a-s/r/bexicaserin-delivers-positive-phase-iii-headline-results-across-a-broad-range-of-developmental-and-e,c4431574"
+    }
+  ],
+  "no_change_note": null
+}

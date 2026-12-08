@@ -1,6 +1,6 @@
 {
   "id": "abbvie",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Immunology remains central, while myeloma bispecifics, solid-tumor ADCs and retinal gene therapy broaden the late-stage portfolio. Apogee and external partnerships also extend the dermatology and obesity pipeline.",
     "zh": "免疫仍是研发核心，多发性骨髓瘤双抗、实体瘤 ADC 和视网膜基因疗法拓宽后期布局；Apogee 收购及外部合作进一步补充皮肤病和肥胖管线。"
@@ -30,7 +30,7 @@
       "src": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-third-quarter-2026-financial-results"
     },
     {
-      "name": "upadacitinib (Rinvoq)",
+      "name": "upadacitinib (Rinvoq, alopecia areata)",
       "code": null,
       "modality": "small molecule",
       "target": {
@@ -38,18 +38,14 @@
         "zh": "JAK1抑制剂"
       },
       "ind": {
-        "en": "Nonsegmental vitiligo (US filing); also alopecia areata filed",
-        "zh": "非节段型白癜风(美国申报);斑秃亦已申报"
+        "en": "Severe alopecia areata in adults and adolescents (US filing April 2026); also Phase 3 in HS, Takayasu arteritis and SLE",
+        "zh": "成人及青少年重度斑秃(2026年4月已在美国递交申请);另有化脓性汗腺炎(HS)、Takayasu动脉炎和SLE的 III 期研究"
       },
       "phase": "reg",
       "ta": "Immunology",
       "origin": "internal",
-      "next": {
-        "en": "Potential US vitiligo approval",
-        "zh": "美国白癜风潜在获批",
-        "when": "2026"
-      },
-      "src": "https://investors.abbvie.com/static-files/11ea5ca5-2893-407f-903d-7c0ecf66cb0a"
+      "next": null,
+      "src": "https://news.abbvie.com/2026-04-28-AbbVie-Submits-Application-to-FDA-for-Upadacitinib-RINVOQ-R-for-Adults-and-Adolescents-with-Severe-Alopecia-Areata"
     },
     {
       "name": "lutikizumab",
@@ -242,6 +238,14 @@
     [
       "Upadacitinib discovery provenance (December 2018)",
       "https://news.abbvie.com/2018-12-20-AbbVie-Submits-New-Drug-Application-to-U-S-FDA-and-Marketing-Authorization-Application-to-EMA-for-Upadacitinib-for-Treatment-of-Adults-with-Moderate-to-Severe-Rheumatoid-Arthritis"
+    ],
+    [
+      "RINVOQ US vitiligo approval, November 23, 2026",
+      "https://news.abbvie.com/2026-11-23-AbbVies-RINVOQ-R-upadacitinib-Approved-as-the-First-Systemic-Therapy-in-the-U-S-to-Treat-Adult-and-Pediatric-Patients-With-Nonsegmental-Vitiligo"
+    ],
+    [
+      "RINVOQ alopecia areata US submission, April 28, 2026",
+      "https://news.abbvie.com/2026-04-28-AbbVie-Submits-Application-to-FDA-for-Upadacitinib-RINVOQ-R-for-Adults-and-Adolescents-with-Severe-Alopecia-Areata"
     ]
   ],
   "gaps": [
@@ -251,6 +255,8 @@
     "No dated next milestone was verified for ABBV-706, zumilokibart or ABBV-295; next is null. Zumilokibart remains Phase 2 in the October pipeline grid despite being described broadly as late-stage in the results release.",
     "REGENXBIO’s November 2026 update brings the subretinal sura-vec readout to Q4 2026; this newer partner disclosure is used over the October AbbVie slide timing.",
     "Reproxalap was excluded from the selected items: AbbVie holds an option rather than an exercised license, and Aldeyra is appealing a complete response letter. Approved tavapadon is excluded.",
-    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation."
+    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
+    "approved 2026-11-23: upadacitinib (nonsegmental vitiligo, US), removed; item kept as the alopecia areata US filing programme. No FDA decision date for alopecia areata was verified, so next is null.",
+    "Sura-vec ATMOSPHERE/ASCENT topline data guided for Q4 2026 had not been announced by 2026-12-08. Bretisilocin (MDD) Phase 3 start is planned before end-2026 per AbbVie's Dec 1 release but not yet confirmed, so it was not added."
   ]
 }

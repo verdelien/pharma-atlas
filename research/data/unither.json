@@ -1,6 +1,6 @@
 {
   "id": "unither",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "United Therapeutics combines pulmonary medicines and new-indication filings with gene-edited organ transplantation programs. Treprostinil and ralinepag are its principal near-term regulatory opportunities.",
     "zh": "United Therapeutics将肺部药物和新适应症申报与基因编辑器官移植项目相结合。曲前列尼尔和ralinepag是其近期主要的监管机会。"
@@ -82,7 +82,7 @@
       "ta": "Other",
       "origin": null,
       "next": null,
-      "src": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm"
+      "src": "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/press-releases/2026/uthymokidney-extend-study-press-release-20-nov-2026.pdf"
     },
     {
       "name": "UHeart",
@@ -141,13 +141,17 @@
     [
       "Q3 2026 results",
       "https://ir.unither.com/press-releases/2026/11-04-2026-113032987"
+    ],
+    [
+      "United Therapeutics EXTEND first-transplant release, Nov 20, 2026",
+      "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/press-releases/2026/uthymokidney-extend-study-press-release-20-nov-2026.pdf"
     ]
   ],
   "gaps": [
     "No company phase counts verified.",
     "Xenografts use modality other and functional organ-replacement descriptions for target; conventional numeric phases are not applicable or not established.",
     "UKidney has an ongoing combined Phase 1/2/3, described as phaseless; its phase is null to avoid implying conventional late-stage maturity.",
-    "UThymoKidney and UHeart have IND clearance; current enrollment and numeric stages were not verified.",
+    "UThymoKidney's first clinical transplant in the EXTEND study took place on Nov 20, 2026; UHeart has IND clearance, current enrollment not verified. Numeric stages are not stated for either.",
     "Several discovery origins and treprostinil receptor details were not verified.",
     "Treprostinil delivery variants are consolidated into one asset; proposed new clinical formulations are not counted separately."
   ]

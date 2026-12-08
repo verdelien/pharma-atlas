@@ -1,6 +1,6 @@
 {
   "id": "daiichi",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "The pipeline is concentrated in oncology, especially DXd antibody-drug conjugates. Merck partnerships support several lead ADCs and a DLL3 T-cell engager.",
     "zh": "管线集中于肿瘤,尤其是DXd抗体偶联药物。Merck的合作支持多个主打ADC和一款DLL3 T细胞接合器。"
@@ -68,7 +68,7 @@
     {
       "name": "gocatamig",
       "code": "MK-6070 / DS3280",
-      "modality": "other",
+      "modality": "trispecific",
       "target": {
         "en": "DLL3 trispecific T-cell engagement",
         "zh": "DLL3三特异性T细胞接合"
@@ -206,6 +206,10 @@
     [
       "DS3790 discovered by Daiichi Sankyo; Phase 1/2 start, February 2026",
       "https://daiichisankyo.us/press-releases/-/article/ds3790-enters-clinical-development-as-first-dxd-adc-in-hematology-from-industry-leading-adc-portfolio-of-daiichi-sankyo"
+    ],
+    [
+      "MSD global pipeline page (gocatamig description)",
+      "https://www.msd.com/research/product-pipeline/"
     ]
   ],
   "gaps": [
@@ -215,6 +219,7 @@
     "R-DXd is in Phase 2/3 REJOICE-Ovarian01, mapped to 3; additional Phase 3 ovarian trials marked in preparation are not treated as initiated.",
     "No next milestone was verified for the other seven assets; next is null. IDeate-Lung02 guidance uses the company fiscal year, retained without converting it to a calendar period.",
     "Approved drugs including Enhertu, Datroway, quizartinib and valemetostat were excluded where no major new indication filing was verified. Trispecific gocatamig maps to modality other.",
-    "DS-3939 origin is acquired for the gatipotuzumab antibody IP bought in 2025 after a 2018 license; the ADC uses Daiichi technology. DS3790 was discovered internally. These provenance releases predate June 2026. DS-7011 and DS-1103 origins remain unverified. Primary-host quarterly PDFs timed out; the loaded company webcast presentation supports current stages and IDeate-Lung02 FY2027 guidance."
+    "DS-3939 origin is acquired for the gatipotuzumab antibody IP bought in 2025 after a 2018 license; the ADC uses Daiichi technology. DS3790 was discovered internally. These provenance releases predate June 2026. DS-7011 and DS-1103 origins remain unverified. Primary-host quarterly PDFs timed out; the loaded company webcast presentation supports current stages and IDeate-Lung02 FY2027 guidance.",
+    "December 2026 refresh: gocatamig modality set to trispecific because Merck's pipeline describes it as a tri-specific T-cell activating construct (TriTAC) targeting DLL3. Daiichi Sankyo press releases to Dec 1, 2026 showed no change to the other selected items."
   ]
 }

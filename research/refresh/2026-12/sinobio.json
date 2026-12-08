@@ -1,0 +1,22 @@
+{
+  "id": "sinobio",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "bepirovirsen",
+      "field": "phase",
+      "from": "reg",
+      "to": "approved (removed)",
+      "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700099.pdf"
+    },
+    {
+      "item": "watch:catalyst",
+      "field": "en",
+      "from": "China decision expected H1 2027",
+      "to": "approved Nov 26, 2026",
+      "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700099.pdf"
+    }
+  ],
+  "no_change_note": null
+}

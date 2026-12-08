@@ -1,6 +1,6 @@
 {
   "id": "almirall",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Almirall concentrates on medical dermatology, combining biologic lifecycle expansion with a largely proof-of-concept pipeline. Its November update highlights four ongoing Phase 2 studies and two additional planned studies across three investigational molecules.",
     "zh": "Almirall 专注于医学皮肤病领域,将生物制剂生命周期拓展与以概念验证为主的管线相结合。其 11 月更新重点介绍了涉及三个在研分子的四项进行中的 II 期研究和两项计划开展的研究。"
@@ -67,11 +67,11 @@
     },
     {
       "name": "IL-2muFc",
-      "code": null,
+      "code": "SIM0278 / LAD603",
       "modality": "other",
       "target": {
-        "en": "IL-2 mutant Fc fusion protein",
-        "zh": "IL-2突变体Fc融合蛋白"
+        "en": "IL-2 mutant Fc fusion protein; selective regulatory T-cell activation",
+        "zh": "IL-2突变体Fc融合蛋白;选择性激活调节性T细胞"
       },
       "ind": {
         "en": "Alopecia areata; atopic dermatitis; planned SLE with cutaneous manifestations",
@@ -127,9 +127,9 @@
   "watch": [
     {
       "k": "catalyst",
-      "en": "The November results update expects first pipeline readouts in Q4 2026; it does not allocate dates to individual assets.",
-      "zh": "11 月业绩更新预计首批管线数据将于 2026 年第四季度读出;未给出各个资产的具体时间。",
-      "src": "https://www.almirall.com/news-media/newsroom/almirall-continues-deliver-solid-results-9m-2026-growing-its-european"
+      "en": "First readout: IL-2mu-Fc (SIM0278/LAD603) met its Week 16 primary endpoint in a Phase II atopic-dermatitis study (November 26, 2026); Week 52 data and an alopecia areata study are ongoing.",
+      "zh": "首个数据读出:IL-2mu-Fc(SIM0278/LAD603)在特应性皮炎 II 期研究中达到第16周主要终点(2026年11月26日);第52周数据及斑秃研究仍在进行中。",
+      "src": "https://blob.almirall.com/files/2026-11/Press-Release-Simcere-Almirall-IL-2mu-Fc-week-16-Phase-II-atopic-dermatitis-study_final.pdf"
     },
     {
       "k": "concentration",
@@ -164,6 +164,10 @@
     [
       "Lebrikizumab molecular target and European license (November 2023)",
       "https://www.almirall.com/news-media/newsroom/almirall-receives-european-commission-approval-ebglyssr-lebrikizumab-moderate"
+    ],
+    [
+      "IL-2mu-Fc Phase II atopic dermatitis Week 16 results, November 26, 2026",
+      "https://blob.almirall.com/files/2026-11/Press-Release-Simcere-Almirall-IL-2mu-Fc-week-16-Phase-II-atopic-dermatitis-study_final.pdf"
     ]
   ],
   "gaps": [
@@ -172,6 +176,7 @@
     "Tirbanibulin registration is actinic-keratosis lifecycle management without a verified new indication and remains excluded; multiple indications of each molecule are combined.",
     "Origin of the anti-IL-13/OX40L bispecific remains unverified. Lebrikizumab, anti-IL-1RAP, anti-IL-21, IL-2muFc and readthrough-inducer licenses are explicit in company materials; source releases from 2023/2025 and the February 2026 deck predate 2026-06 and are used for provenance/mechanism only.",
     "The November release forecasts first PoC readouts this quarter without allocating them by molecule; no asset-specific readout date is inferred. Other next milestones remain null.",
-    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation."
+    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
+    "December 2026 refresh: IL-2mu-Fc Phase II AD met its primary endpoint (Nov 26, 2026). Start of the planned SLE and pyoderma gangrenosum proof-of-concept studies not yet confirmed by 2026-12-08; next milestones kept. Lebrikizumab paediatric EU decision not yet announced."
   ]
 }

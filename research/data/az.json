@@ -1,6 +1,6 @@
 {
   "id": "az",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Oncology dominates this late-stage selection, supported by respiratory, metabolic and rare-disease programs. Internally developed platforms sit alongside licensed ADC/GLP-1 assets and acquired endocrine therapies.",
     "zh": "所选后期管线以肿瘤为主，并涵盖呼吸、代谢和罕见病；内部研发平台与授权引进的 ADC、GLP-1 项目及收购获得的内分泌疗法并行。"
@@ -41,15 +41,15 @@
         "en": "Previously treated CLDN18.2-positive gastric/GEJ cancer",
         "zh": "既往接受治疗的 CLDN18.2 阳性胃癌或胃食管结合部癌"
       },
-      "phase": "3",
+      "phase": "reg",
       "ta": "Oncology",
       "origin": "licensed",
       "next": {
-        "en": "CLARITY-PanTumour01 Phase 2 data",
-        "zh": "CLARITY-PanTumour01 II 期数据",
-        "when": "2027H1"
+        "en": "Anticipated US FDA action (PDUFA) under priority review",
+        "zh": "预计美国FDA在优先审评下作出决定(PDUFA)",
+        "when": "2027Q2"
       },
-      "src": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf"
+      "src": "https://www.astrazeneca.com/media-centre/press-releases/2026/sonesitatug-vedotin-granted-priority-review-us-for-2nd-later-line-treatment-patients-with-cldn182-positive-advanced-gastric-gej-cancers.html"
     },
     {
       "name": "rilvegostomig",
@@ -252,6 +252,10 @@
     [
       "Neurimmune exclusive worldwide license completed, March 2022",
       "https://www.astrazeneca.com/media-centre/press-releases/2022/astrazeneca-and-neurimmune-close-deal-for-ni006.html"
+    ],
+    [
+      "Sonesitatug vedotin BLA accepted with US Priority Review, 19 November 2026",
+      "https://www.astrazeneca.com/media-centre/press-releases/2026/sonesitatug-vedotin-granted-priority-review-us-for-2nd-later-line-treatment-patients-with-cldn182-positive-advanced-gastric-gej-cancers.html"
     ]
   ],
   "gaps": [
@@ -260,7 +264,8 @@
     "The 2023 KYM/Eccogene and 2024 Amolyt releases predate 2026-06; they establish transaction history only. Current stages come from October 2026 materials.",
     "The current general pipeline page still lists tozorakimab in Phase III; its accepted BLA and priority review in the September release take precedence, so phase is reg.",
     "No subsequent dated milestone was verified for eneboparatide after its completed CALYPSO readout; next is null. Elecoglipron EMBOLD and cliramitug DepleTTR-CM are guided only as after 2027, so next.when is null and that open-ended horizon is preserved in the text.",
-    "Compugen explicitly states the exclusive license underpinning rilvegostomig. The March 2022 Neurimmune release predates 2026-06 and is used for license provenance only. Sonesitatug Phase 3 OS success does not itself establish a filing.",
-    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation."
+    "Compugen explicitly states the exclusive license underpinning rilvegostomig. The March 2022 Neurimmune release predates 2026-06 and is used for license provenance only.",
+    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
+    "Refresh 2026-12-08: sonesitatug vedotin moved Phase 3 → reg after its US BLA was accepted with Priority Review on 19 November 2026 (PDUFA anticipated Q2 2027). No approvals, discontinuations or other phase changes for the listed items were found in AstraZeneca releases to 2026-12-08; the pipeline page and clinical-trials appendix were not republished after 30 October 2026."
   ]
 }

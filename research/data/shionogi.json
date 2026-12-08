@@ -1,6 +1,6 @@
 {
   "id": "shionogi",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
     "en": "Infectious disease remains central, alongside a broad portfolio of dermatology, neurological and other specialty programs. Several late-stage projects involve external originators.",
     "zh": "感染性疾病仍是核心，同时拥有广泛的皮肤科、神经科及其他专科项目。若干后期项目涉及外部原研方。"
@@ -203,6 +203,12 @@
       "en": "Management is prioritizing R&D investments following portfolio expansion.",
       "zh": "管理层在产品组合扩张后优先考虑研发投入。",
       "src": "https://www.shionogi.com/global/en/investors/latest-ir-information.html"
+    },
+    {
+      "k": "deal",
+      "en": "Shionogi agreed on Dec 1, 2026 to buy F2G for US$800m upfront plus up to US$750m in milestones, which would give it global rights to olorofim. The deal is subject to closing conditions.",
+      "zh": "Shionogi于2026年12月1日同意以8亿美元首付款加最高7.5亿美元里程碑款收购F2G,从而获得olorofim的全球权益。交易尚需满足交割条件。",
+      "src": "https://www.shionogi.com/global/en/news/2026/12/202612011.html"
     }
   ],
   "sources": [
@@ -233,12 +239,17 @@
     [
       "SR-0379 peptide and global licence, October 29, 2015",
       "https://www.shionogi.com/content/dam/shionogi/global/news/pdf/2015/e_151029_1.pdf"
+    ],
+    [
+      "Shionogi planned acquisition of F2G, Dec 1, 2026",
+      "https://www.shionogi.com/global/en/news/2026/12/202612011.html"
     ]
   ],
   "gaps": [
     "No published phase counts or dated next milestones verified. Phase II/III represented as Phase 3.",
     "Selection emphasizes drug programs; digital medical-device programs excluded.",
     "All ten selected phases were rechecked against the working October 29, 2026 PDF. The three filing statuses, six Phase III/II–III entries and Phase II S-337395 were confirmed. The PDF contains no dated future milestones for these entries; next remains null. Tapinarof paediatric approval is separate from the retained infant Phase III programme.",
-    "S-588410 origin and molecular antigen targets remain unverified. Olorofim, zatolmilast, SR-0379 and tapinarof provenance uses historical sources older than June 2026; current phases use the October 29 pipeline. No dated next milestones were established."
+    "S-588410 origin and molecular antigen targets remain unverified. Olorofim, zatolmilast, SR-0379 and tapinarof provenance uses historical sources older than June 2026; current phases use the October 29 pipeline. No dated next milestones were established.",
+    "The F2G acquisition (olorofim global rights) was announced 2026-12-01 and had not closed by 2026-12-08, so olorofim origin stays 'licensed'. No olorofim filing date stated."
   ]
 }

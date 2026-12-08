@@ -1,0 +1,15 @@
+{
+  "id": "shionogi",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "watch:deal",
+      "field": "new",
+      "from": null,
+      "to": "Planned F2G acquisition (olorofim global rights)",
+      "src": "https://www.shionogi.com/global/en/news/2026/12/202612011.html"
+    }
+  ],
+  "no_change_note": null
+}

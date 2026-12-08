@@ -1,0 +1,22 @@
+{
+  "id": "sanofi",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "venglustat",
+      "field": "phase",
+      "from": "reg",
+      "to": "approved in US 2026-11-18 (removed)",
+      "src": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-18-22-19-06-3406209"
+    },
+    {
+      "item": "watch:deal",
+      "field": "added",
+      "from": null,
+      "to": "Pending $41.0bn Insmed acquisition (Brinsupri, Arikayce, Phase 3 TPIP), closing expected H1 2027",
+      "src": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-24-06-30-00-3409002"
+    }
+  ],
+  "no_change_note": null
+}

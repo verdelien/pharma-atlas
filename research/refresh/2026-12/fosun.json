@@ -1,0 +1,29 @@
+{
+  "id": "fosun",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "Velinotamig (GR1803)",
+      "field": "phase",
+      "from": "reg",
+      "to": "approved (removed)",
+      "src": "https://fosunpharma.com/content/details37_16751.html"
+    },
+    {
+      "item": "Luvometinib (FCN-159, adult NF1-PN)",
+      "field": "phase",
+      "from": "reg",
+      "to": "approved (removed)",
+      "src": "https://fosunpharma.com/content/details37_16796.html"
+    },
+    {
+      "item": "watch:catalyst",
+      "field": "en",
+      "from": "Foritinib, GR1803 and adult-NF1 luvometinib submissions require regulatory decisions; decision dates were not verified.",
+      "to": "Foritinib's China NDA for ALK-positive NSCLC awaits a regulatory decision (date not verified); GR1803 and adult-NF1 luvometinib were approved in August/September 2026.",
+      "src": "https://fosunpharma.com/content/details37_16751.html"
+    }
+  ],
+  "no_change_note": null
+}

@@ -1,9 +1,9 @@
 {
   "id": "zydus",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
-    "en": "A large generics business is developing a specialty portfolio around liver disease, biosimilars and rare diseases. Saroglitazar's US review is the most immediate disclosed innovative-drug milestone.",
-    "zh": "一家大型仿制药企业正围绕肝病、生物类似药和罕见病构建专科产品组合。Saroglitazar的美国审评是已披露的最近期创新药里程碑。"
+    "en": "A large generics business is developing a specialty portfolio around liver disease, biosimilars and rare diseases. Saroglitazar's US approval was delayed by a manufacturing-linked complete response letter in November 2026.",
+    "zh": "一家大型仿制药企业正围绕肝病、生物类似药和罕见病打造特药产品组合。Saroglitazar在美国的获批因2026年11月一份与生产相关的完全回复函而推迟。"
   },
   "counts": null,
   "items": [
@@ -16,18 +16,14 @@
         "zh": "PPARα/γ激动剂"
       },
       "ind": {
-        "en": "Primary biliary cholangitis; MASH Phase 2b completed",
-        "zh": "原发性胆汁性胆管炎;MASH IIb期已完成"
+        "en": "Primary biliary cholangitis (US NDA received a complete response letter on November 26, 2026, tied to the Moraiya facility inspection); MASH Phase 2b completed",
+        "zh": "原发性胆汁性胆管炎(美国NDA于2026年11月26日收到完全回复函,与Moraiya工厂检查有关);MASH IIb 期研究已完成"
       },
       "phase": "reg",
       "ta": "Metabolic",
       "origin": "internal",
-      "next": {
-        "en": "FDA target action date November 27",
-        "zh": "FDA目标行动日期11月27日",
-        "when": "2026Q4"
-      },
-      "src": "https://www.prnewswire.com/news-releases/zydus-therapeutics-new-drug-application-nda-for-saroglitazar-to-treat-primary-biliary-cholangitis-pbc-granted-priority-review-by-the-us-fda-302784488.html"
+      "next": null,
+      "src": "https://nsearchives.nseindia.in/corporate/Cadilahc_26112026154721_SEIntimation26112026.pdf"
     },
     {
       "name": "pembrolizumab biosimilar",
@@ -90,10 +86,10 @@
   ],
   "watch": [
     {
-      "k": "catalyst",
-      "en": "Saroglitazar's FDA target action date is November 27, 2026.",
-      "zh": "Saroglitazar的FDA目标行动日期为2026年11月27日。",
-      "src": "https://www.prnewswire.com/news-releases/zydus-therapeutics-new-drug-application-nda-for-saroglitazar-to-treat-primary-biliary-cholangitis-pbc-granted-priority-review-by-the-us-fda-302784488.html"
+      "k": "policy",
+      "en": "The FDA issued a complete response letter for saroglitazar on November 26, 2026; it relates to the resolution of October 2026 Moraiya inspection observations. No resubmission date has been given.",
+      "zh": "FDA于2026年11月26日就saroglitazar发出完全回复函,涉及2026年10月Moraiya检查发现问题的整改。尚未给出重新递交日期。",
+      "src": "https://nsearchives.nseindia.in/corporate/Cadilahc_26112026154721_SEIntimation26112026.pdf"
     },
     {
       "k": "deal",
@@ -158,12 +154,17 @@
     [
       "Alvelestat Phase 2 studies and Phase 3 preparation",
       "https://www.mereobiopharma.com/our-pipeline/alvelestat-mph966/"
+    ],
+    [
+      "Saroglitazar CRL, exchange filing, November 26, 2026",
+      "https://nsearchives.nseindia.in/corporate/Cadilahc_26112026154721_SEIntimation26112026.pdf"
     ]
   ],
   "gaps": [
     "Saroglitazar priority-review release predates June 2026; November results still anticipate approval. Usnoflast company release is also older than June 2026; June 26 government trial record corroborates Phase 2.",
     "No company-reported phase counts or dated FYB206/usnoflast next milestones were verified.",
     "Alvelestat phase 2 denotes its completed clinical stage; Phase 3 remains planned, contingent on Sentynl exercising its license option. Licensed origin describes the option-and-license arrangement, not confirmation that the option has been exercised.",
-    "The December 2025 FYB206 license and April 2024 usnoflast discovery releases predate June 2026 and establish historical provenance only."
+    "The December 2025 FYB206 license and April 2024 usnoflast discovery releases predate June 2026 and establish historical provenance only.",
+    "Saroglitazar received a CRL (not a rejection on efficacy) on November 26, 2026; it is kept as phase reg pending resubmission, with no company-stated resubmission or decision date. The December 7, 2026 RGB-17 romiplostim biosimilar asset purchase was not added as an item."
   ]
 }

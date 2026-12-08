@@ -1,0 +1,22 @@
+{
+  "id": "az",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "sonesitatug vedotin",
+      "field": "phase",
+      "from": "3",
+      "to": "reg",
+      "src": "https://www.astrazeneca.com/media-centre/press-releases/2026/sonesitatug-vedotin-granted-priority-review-us-for-2nd-later-line-treatment-patients-with-cldn182-positive-advanced-gastric-gej-cancers.html"
+    },
+    {
+      "item": "sonesitatug vedotin",
+      "field": "next",
+      "from": "CLARITY-PanTumour01 Phase 2 data (2027H1)",
+      "to": "Anticipated US FDA action under priority review (2027Q2)",
+      "src": "https://www.astrazeneca.com/media-centre/press-releases/2026/sonesitatug-vedotin-granted-priority-review-us-for-2nd-later-line-treatment-patients-with-cldn182-positive-advanced-gastric-gej-cancers.html"
+    }
+  ],
+  "no_change_note": null
+}

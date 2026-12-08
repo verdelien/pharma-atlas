@@ -1,0 +1,29 @@
+{
+  "id": "richter",
+  "checked": "2026-12-08",
+  "changed": true,
+  "changes": [
+    {
+      "item": "estetrol (US menopause)",
+      "field": "next",
+      "from": null,
+      "to": "FDA expected to complete review by 2027Q3",
+      "src": "https://www.gedeonrichter.com/en/news/261014"
+    },
+    {
+      "item": "estetrol (US menopause)",
+      "field": "name/ind/src",
+      "from": "https://www.gedeonrichter.com/-/media/sites/hq/documents/investors/presentations/en/2026/presentationq32026.pdf?hash=B6844E1B2198B31145CCAA8CA3113CB5&rev=4d08b3abd54d48d6b59469b043aae58d",
+      "to": "FYLREVY brand added; src = NDA acceptance release",
+      "src": "https://www.gedeonrichter.com/en/news/261014"
+    },
+    {
+      "item": "watch: estetrol catalyst",
+      "field": "watch",
+      "from": "decision date not verified",
+      "to": "FDA review completion expected by Q3 2027",
+      "src": "https://www.gedeonrichter.com/en/news/261014"
+    }
+  ],
+  "no_change_note": null
+}
