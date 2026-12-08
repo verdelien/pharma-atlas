@@ -1,9 +1,9 @@
 {
   "id": "jnj",
-  "asof": "2026-11",
+  "asof": "2026-12",
   "summary": {
-    "en": "The selected pipeline is weighted toward next-generation hematology and prostate-cancer immunotherapies, with additional immunology, depression and thrombosis programs. Collaborations are important across these platforms.",
-    "zh": "入选管线偏重新一代血液学和前列腺癌免疫疗法,另有免疫、抑郁症和血栓项目。合作对这些平台均十分重要。"
+    "en": "Late-stage work centres on multiple myeloma (bispecific combinations and the trispecific ramantamig) and prostate cancer (the KLK2×CD3 bispecific pasritamig), plus immunology, depression and thrombosis. Oncology bispecifics are built in house on licensed antibody platforms; since 2024 J&J has also bought bispecifics outside oncology.",
+    "zh": "后期项目集中在多发性骨髓瘤(双抗联用与三抗 ramantamig)和前列腺癌(KLK2×CD3 双抗 pasritamig),另有免疫、抑郁症和血栓项目。肿瘤双抗由 J&J 在授权的抗体平台上自主研发;2024 年起也在肿瘤以外收购双抗。"
   },
   "counts": {
     "p1": 24,
@@ -34,18 +34,18 @@
     {
       "name": "ramantamig",
       "code": "JNJ-79635322",
-      "modality": "other",
+      "modality": "trispecific",
       "target": {
-        "en": "BCMA × GPRC5D × CD3 trispecific",
-        "zh": "BCMA × GPRC5D × CD3三特异性"
+        "en": "BCMA × GPRC5D × CD3 trispecific T-cell engager",
+        "zh": "BCMA × GPRC5D × CD3 三特异性 T 细胞衔接器"
       },
       "ind": {
-        "en": "Relapsed/refractory multiple myeloma",
-        "zh": "复发/难治性多发性骨髓瘤"
+        "en": "Relapsed/refractory multiple myeloma (Phase 3 head-to-head vs a BCMA×CD3 bispecific, NCT07258511)",
+        "zh": "复发/难治性多发性骨髓瘤(III 期与 BCMA×CD3 双抗头对头比较,NCT07258511)"
       },
       "phase": "3",
       "ta": "Hematology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "ASH presentation of combination data, December 12–15",
         "zh": "12月12-15日ASH大会公布联合用药数据",
@@ -89,7 +89,7 @@
       },
       "phase": "3",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-73-PSA-response-rate-with-investigational-pasritamig-based-immunotherapy-combination-in-advanced-prostate-cancer/default.aspx"
     },
@@ -148,6 +148,28 @@
       "src": "https://s203.q4cdn.com/636242992/files/doc_financials/2026/q3/JNJ-Pipeline-3Q26.pdf"
     },
     {
+      "name": "JNJ-7528",
+      "code": "JNJ-95597528",
+      "modality": "bispecific",
+      "target": {
+        "en": "IL-13 × TSLP",
+        "zh": "IL-13 × TSLP"
+      },
+      "ind": {
+        "en": "Moderate-to-severe atopic dermatitis (Phase 2b READY-AD met its primary endpoint); also asthma",
+        "zh": "中重度特应性皮炎(IIb 期 READY-AD 达到主要终点);另有哮喘"
+      },
+      "phase": "2",
+      "ta": "Immunology",
+      "origin": "acquired",
+      "next": {
+        "en": "Start of Phase 3 in atopic dermatitis (planned by J&J; timing not stated)",
+        "zh": "启动特应性皮炎 III 期(J&J 已计划,未给出时间)",
+        "when": null
+      },
+      "src": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-jnj-7528-in-atopic-dermatitis"
+    },
+    {
       "name": "JNJ-2056",
       "code": "ACI-35.030",
       "modality": "vaccine",
@@ -178,6 +200,12 @@
       "en": "Rybrevant Faspro gained US head-and-neck cancer approval on November 5, superseding its October pipeline filing status.",
       "zh": "Rybrevant Faspro于11月5日获美国头颈癌批准,取代其10月管线申报状态。",
       "src": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-announces-U-S--FDA-Approval-of-RYBREVANT-FASPRO-amivantamab-and-hyaluronidase-lpuj-as-First-and-Only-Dual-Targeted-Therapy-for-Advanced-Head-and-Neck-Cancer/default.aspx"
+    },
+    {
+      "k": "deal",
+      "en": "Unconfirmed pattern (under review): \"J&J likes to buy bispecifics\" is only partly supported. Its oncology bispecifics (Tecvayli, Talvey, Rybrevant, ramantamig, pasritamig) were made in house on licensed platforms (Genmab DuoBody 2012, Zymeworks 2017, Xencor 2020–21). Outside oncology it bought three bispecific assets: Proteologix ($850M, 2024), Numab's NM26 (~$1.25B, 2024; failed Phase 2) and Ollin's OLN324 ($2.2B upfront, announced Nov 2026). That is about $4.3B in total, against single deals such as Intra-Cellular (~$14.6B).",
+      "zh": "存疑(持续观察):「J&J 爱买双抗」只部分成立。肿瘤双抗(Tecvayli、Talvey、Rybrevant、ramantamig、pasritamig)是 J&J 在授权平台上自主研发的(Genmab DuoBody 2012、Zymeworks 2017、Xencor 2020–21)。肿瘤以外买入了三个双抗资产:Proteologix(8.5 亿美元,2024)、Numab 的 NM26(约 12.5 亿美元,2024;II 期失败)和 Ollin 的 OLN324(首付 22 亿美元,2026 年 11 月宣布),合计约 43 亿美元,对比单笔 Intra-Cellular 收购约 146 亿美元。",
+      "src": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecific-antibody-with-best-in-class-potential-in-ophthalmology"
     },
     {
       "k": "deal",
@@ -244,16 +272,33 @@
     [
       "Genmab H1 2025 filing: talquetamab discovered and developed by J&J",
       "https://ir.genmab.com/node/48211/html"
+    ],
+    [
+      "JNJ-7528 Phase 2b topline, 30 Nov 2026",
+      "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-jnj-7528-in-atopic-dermatitis"
+    ],
+    [
+      "Ramantamig Phase 3 vs BCMA×CD3 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/study/NCT07258511"
+    ],
+    [
+      "Zymeworks 2026 10-Q (pasritamig from the Azymetric licence)",
+      "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000047/zyme-20260630.htm"
+    ],
+    [
+      "Genmab 2025 annual report (DuoBody collaboration with Janssen)",
+      "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000014/gmab-20251231_d2.htm"
     ]
   ],
   "gaps": [
     "Counts are the company’s October 13, 2026 programme snapshot, not unique molecule totals, and may include programmes subsequently approved.",
     "No future regulatory action date was verified for talquetamab’s earlier-line combination filings.",
-    "Origins remain unverified for ramantamig, bleximenib, pasritamig and JNJ-4804.",
     "No dated next milestone was verified for pasritamig, seltorexant, milvexian, JNJ-4804 or JNJ-2056; additional unverified codes remain null.",
     "Seltorexant mechanism uses a May 2024 release and its historical co-development uses a March 2026 partner filing. JNJ-4804 mechanism and AC Immune provenance also use pre-June 2026 sources; stages use October/November 2026.",
     "JNJ-2056 enrollment was paused in February 2026; a restart was not verified despite continued October pipeline listing.",
     "Ramantamig is represented as other for its trispecific format; JNJ-4804 is a co-formulated antibody pair.",
-    "Talquetamab discovery provenance uses Genmab’s H1 2025 filing, before June 2026; its current filing status uses the October 2026 J&J pipeline."
+    "Talquetamab discovery provenance uses Genmab’s H1 2025 filing, before June 2026; its current filing status uses the October 2026 J&J pipeline.",
+    "JNJ-7528 origin: J&J's release does not name it; 'acquired with Proteologix (PX128)' rests on trade press (BioPharma Dive).",
+    "Pasritamig: discovered by J&J using Zymeworks' licensed Azymetric platform (Zymeworks filings); recorded as internal. Ramantamig: J&J does not say whether a licensed platform was used."
   ]
 }

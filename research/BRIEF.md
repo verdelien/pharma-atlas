@@ -52,7 +52,7 @@ Field rules:
 - `counts`: only if the company publishes counts by phase; otherwise `null`. Do not count items yourself.
 - `items`: the 4–10 most important assets, late-stage first (registration/filed, then Phase 3, then notable Phase 2). One entry per asset; put the lead indication in `ind` and mention others briefly in `ind.en` (e.g. "Obesity; also OSA, knee OA").
 - `phase`: one of `"1"`, `"2"`, `"3"`, `"reg"` (filed / under regulatory review), or null if undisclosed. An already-approved drug may be included for a major NEW indication in Phase 3 or filed (name it e.g. "zanidatamab (1L gastroesophageal cancer)", phase = that programme's phase), especially when such label expansions are the company's main late-stage activity; keep these to the most important ones.
-- `modality`: short lowercase word(s): small molecule, antibody, ADC, bispecific, peptide, siRNA, cell therapy, gene therapy, vaccine, radioligand, other.
+- `modality`: short lowercase word(s): small molecule, antibody, ADC, bispecific, trispecific, peptide, siRNA, cell therapy, gene therapy, vaccine, radioligand, other.
 - `ta`: one of Oncology, Immunology, Neuroscience, Metabolic, Cardiovascular, Infectious disease, Vaccines, Rare disease, Hematology, Respiratory, Ophthalmology, Women's health, Bone, Other.
 - `origin`: internal, licensed, acquired, co-developed.
 - `next`: either null or an object with BOTH `en` and `zh` text plus `when`. Never a bare string.
