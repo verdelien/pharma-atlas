@@ -80,6 +80,8 @@ main{position:relative;overflow:hidden;min-height:0}
 .years{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px 12px}
 .years input{flex:1;accent-color:var(--ink);min-width:80px}
 .years output{color:var(--ink);font-weight:600;min-width:2.6em;text-align:right}
+.years select{font:inherit;font-size:13px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:2px 4px;cursor:pointer}
+.years output{white-space:nowrap}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted)}
 .legend button{display:flex;align-items:center;gap:6px;background:none;border:0;padding:2px 0;cursor:pointer;color:inherit}
 .legend button[aria-pressed="false"]{opacity:.35}
@@ -330,7 +332,7 @@ dialog#howto .x{float:right}
       </div>
       <div class="overlay dock">
         <div class="snapnote" id="snap-note" hidden></div>
-        <label class="years">Signed by <input id="year" type="range" min="1977" max="2026" step="1" value="2026" aria-label="Show collaborations signed up to year"><output id="year-out">2026</output></label>
+        <div class="years"><select id="year-mode" aria-label="时间滑块的时间轴"><option value="deal">合作签约截至</option><option value="founded">公司成立截至</option><option value="root">最早前身成立截至</option></select><input id="year" type="range" min="1977" max="2026" step="1" value="2026" aria-label="显示截至该年签约的合作"><output id="year-out">2026</output></div>
         <div class="legend" id="legend"></div>
       </div>
       <aside class="panel" id="panel" aria-live="polite">
@@ -443,8 +445,8 @@ dialog#howto .x{float:right}
 
         <h2>Products and loss of exclusivity</h2>
         <p>Phase 3 为原型公司加入 profile(成立年份、总部、简介、优势领域)和 FY2025 前五大产品。产品收入来自公司 FY2025 业绩公告、10-K / 20-F,以及 Drug Discovery &amp; Development 基于一手文件整理的 FY2025 畅销药物表。收入占比的分母是公司药品收入;Merck 与 Novartis 使用公司自己披露的药品销售口径,卡片上会写明。</p>
-        <p>LOE(失去独占)按地区和依据逐行列出,例如 US 2028 核心专利到期、EU 专利加 SPC、专利和解约定的仿制药上市日。只有公司明确披露或广泛报道的日期才写具体年份,其余标注"待核实",将在 Phase 4 用 10-K 专利表逐条核对。无法核实的收入数字显示为"FY2025 待核实",不做估算。</p>
-        <p>16 家原型公司的 profile 与产品数据均已加入。非美元数字按 IRS 2025 年均汇率折算(EUR 0.886、GBP 0.759、DKK 6.617 兑 1 美元),与 Top 100 排名口径一致,卡片上保留原币金额。Novo Nordisk 的胰岛素、Gilead 的肝病与细胞疗法以产品组合列示;Regeneron 列出的是自身收入口径,Dupixent 以合作收入计。Daiichi Sankyo 的财年截至 2026 年 3 月,分产品数字尚未核实。</p>
+        <p>LOE(失去独占)按地区和依据逐行列出,例如 US 2028 核心专利到期、EU 专利加 SPC、专利和解约定的仿制药上市日。只有公司明确披露或广泛报道的日期才写具体年份,其余标注"待核实";之后几轮核实见下文“LOE 核实”。无法核实的收入数字显示为"FY2025 待核实",不做估算。</p>
+        <p>16 家原型公司的 profile 与产品数据均已加入。非美元数字按 IRS 2025 年均汇率折算(EUR 0.886、GBP 0.759、DKK 6.617 兑 1 美元),与 Top 100 排名口径一致,卡片上保留原币金额。Novo Nordisk 的胰岛素、Gilead 的肝病与细胞疗法以产品组合列示;Regeneron 列出的是自身收入口径,Dupixent 以合作收入计。Daiichi Sankyo 的财年截至 2026 年 3 月,分产品数字已在 2026 年 11 月一轮中核实。</p>
 
         <h2>Historical Top 100 (Phase 9)</h2>
         <p>打开 <b>Historical Top 100</b> 后,时间滑块同时决定显示哪一个排名快照:2000、2005、2010、2015、2020、2025,取不晚于所选年份的最近一个。只有该快照来源中可核实的公司才会出现,跌出名单或来源未收录的公司从图中消失;已被收购的历史公司(Aventis、Pharmacia、Wyeth、Schering-Plough)在它们仍独立在榜的年份作为正常的实心节点出现,节点大小按当年收入。合作连线只显示当年两端都在榜、且签约年份不晚于所选年份的合作。Roll-up 在此模式下自动关闭。</p>
@@ -457,7 +459,7 @@ dialog#howto .x{float:right}
         <h2>LOE 核实(Phase 10)</h2>
         <p>经过 2026 年 11 月的两轮核实,379 条产品行中只剩 13 条在至少一个地区仍显示「待核实」,主要是非上市公司或不披露产品层面日期的公司的业务板块行。已核实的数据来自公司自己披露的文件:Lilly、Amgen、Gilead、Regeneron、Biogen、Vertex、BMS、Teva、Incyte、Alnylam、Neurocrine、Jazz、United Therapeutics、Alkermes、BeOne、BioMarin、argenx、Bausch、Sarepta、Organon 的 10-K / 20-F(以及 Takeda 20-F 中的 Entyvio),以及 J&J 公开的美国专利表。注意:Orencia、Xywav、Epidiolex、Vyvgart 等只给出了监管独占期或「预计」年份,不等于专利到期;只有在有明确美国年份(含和解后的仿制药最早进入日)时才填 us 字段(它决定时间线)。</p>
         <p><b>2026 年 11 月核实</b>:对照公司年报和业绩公告,核实了 55 个此前未核实的 FY2025 产品收入和 8 个 LOE 日期(现均附来源链接 ↗),并为原先没有产品数据的 14 家公司补充了主要产品(多为印度仿制药企业,通常只按地区披露收入,因此产品收入留空)。第二轮核实(专利和解、已上市仿制药、FDA 橙皮书/紫皮书、合作方披露及日本再审查期)为仍未核实的 91 条中的 75 条补充了日期;每条说明都注明日期类型(专利到期、独占期结束或仿制药实际上市),三者并不相同。仍有 16 条未核实,主要是不披露产品层面数据的非上市公司。2026 年 11 月 18 日,所有在研项目的阶段和下一里程碑均已对照公司最新管线页面复核,有来源的空白字段已补充,已获批或已终止的项目已移除。这些更新保存在 <code>prodfix.js</code> 中,由 <code>research/prod/</code> 生成。</p>
-        <p>仍未核实:AstraZeneca、Roche、Novartis(除 Entresto)、GSK、Sanofi、Takeda、Bayer、Daiichi、BI、Astellas、UCB、Otsuka 以及多数日本、欧洲公司。原因是这些公司的年报只在页面全文被截断的部分披露专利年份,或根本不按产品披露;在找到可核对来源之前保持「待核实」,不用第三方估算代替。J&J 各产品的 EU / Japan 年份也尚未核实。</p>
+        <p>仍未核实(截至 2026 年 12 月,用 <code>node research/page_audit.js</code> 统计):J&amp;J 的 Tremfya 与 Erleada(EU)、Daiichi Sankyo 的 Lixiana / Savaysa、Ono 的 Qinlock 与 Romvimza、Jazz 的 Rylaze / Enrylaze、Sun 的 Ilumya、Eurofarma 的 semaglutide,以及 CSL(Kcentra)、Shionogi(海外子公司)、Servier(肿瘤)、Chiesi(罕见病)、LEO(战略皮肤科品牌)、Menarini(肿瘤)的分部级条目。这些公司不按产品披露日期,或只按分部报告;在找到一手来源之前保持“待核实”,不用第三方估算代替。</p>
 
         <h2>Re-screen (Phase 10)</h2>
         <p>对 Top 100 做了一次复查,补入两家被遗漏、收入明确高于榜单末位的公司:Eurofarma(2025 年 US$2.24B,B 级)与 Intas Pharmaceuticals(FY2025 ₹20,855.5 crore,约 $2.45B,B 级)。两家都是私营公司,已加入 profile、收入、少量产品行(无分产品收入)与近期事件,暂无合作记录。因此排名表现在含 102 家公司;第 101、102 名(Hanmi、Nippon Shinyaku,约 $1.0–1.1B)接近榜单边界,仍保留。复查并非穷尽:Zentiva、EMS、Qilu、Taisho、Hetero 等可能达到该规模的公司没有找到可核实的最新收入,因此没有加入。Sinopharm 与 Jointown 等分销型集团、以及 Siemens Healthineers、Kenvue、Haleon 等非处方药或器械公司按口径不计入。</p>
@@ -488,7 +490,7 @@ dialog#howto .x{float:right}
         <p><b>LEO Pharma、Menarini、Octapharma</b>:新增 2 项合作(Boehringer Ingelheim → LEO 的 Spevigo、LEO → Gilead 的 STAT6 项目)。Octapharma 最新可查的年度收入为 2024 年 €3.47B,排名收入按此下调并保留 B 级。</p>
         <p><b>Krka、Aspen、Ferring</b>:新增 2 项合作(Sandoz–Aspen 产品互换、Lilly–Aspen 的南非 Mounjaro)。Krka 的排名收入改为处方药口径(€1.69B)。</p>
         <p><b>Grünenthal、上海医药</b>:新增 2 项资产收购(AstraZeneca → Grünenthal 的 Nexium 欧洲权利、Bayer → Grünenthal 的 Nebido)。上海医药的排名收入改为医药工业口径(RMB 245.2 亿元)。</p>
-        <p><b>Lupin、Glenmark</b>:排名收入改为 FY26 公司公告数字;新增 2 项合作(恒瑞、翰森分别向 Glenmark 授权 HER2 ADC 与 aumolertinib 的印度及新兴市场权利)。Alkem、Mankind、Torrent 的 FY26 全年数字仍待核实。</p>
+        <p><b>Lupin、Glenmark</b>:排名收入改为 FY26 公司公告数字;新增 2 项合作(恒瑞、翰森分别向 Glenmark 授权 HER2 ADC 与 aumolertinib 的印度及新兴市场权利)。Alkem、Mankind、Torrent 的 FY26 全年数字之后已按公司公告补上。</p>
         <p>口径说明:Astellas 在 Top 100 排名中使用的是 FY2024 收入($12.8B),其 FY2025(截至 2026-03)收入为 ¥2,139.2B(约 $14.3B),产品占比按后者计算。Takeda、Vertex 的多数产品缺少全年分产品数字,显示为"FY2025 待核实",并附上已公布的季度数字。</p>
 
         <h2>Compare and competition</h2>
@@ -504,6 +506,8 @@ dialog#howto .x{float:right}
         <p>每张卡片标注签约年份。少数合作的签约年份尚未核实,卡片会写明"approval year",并按获批年份排序。状态分为四类:Active(进行中)、Product marketed, deal historical(产品在售,合作已成历史)、Ended(已结束)、Failed or terminated(失败或终止)。</p>
         <p>来源以"发布方 + 日期"形式注明。已找到原文的卡片带 <b>Open ↗</b> 链接;其余卡片提供 <b>查找原始公告 ↗</b>,按药名和双方公司名直接搜索原始公告,方便自行核对。产品数据的来源链接列在每家公司产品列表的末尾。</p>
 
+        <p><b>时间轴</b>:时间滑块旁的下拉菜单决定滑块按什么筛选。<b>合作签约截至</b>(默认)显示截至所选年份签约的合作。<b>公司成立截至</b>显示截至该年已成立的所有上榜公司(不论有无合作),用的是 profile 里现有公司的成立年份(例如 AstraZeneca 为 1999);<b>最早前身成立截至</b>则改用 profile 里列出的最早前身(AstraZeneca 为 1913,来自 Astra)。两种成立年份模式下,可见公司之间的所有合作都会画出,不论签约年份;辅助节点(已被收购或较小的公司)没有记录成立年份,只在与可见公司有连线时出现。Historical Top 100 只能配合签约年份使用,打开时会把时间轴切回签约。</p>
+
         <h2>Verification log</h2>
         <p>Phase 4 用公司 10-K / 20-F 和原始公告逐项核对了高影响字段。改动如下:</p>
         <ul>
@@ -517,7 +521,7 @@ dialog#howto .x{float:right}
           <li><b>撤回</b>:Trulicity 的"约 2027"和 Dupixent 的"约 2031"未能用一手来源确认,改回"待核实"。</li>
           <li><b>签约年份</b>:Enbrel 北美共同推广协议为 1997 年 9 月;Aricept 战略联盟为 1994 年 10 月。Effient 与 Vaxelis 的签约年份仍未确认,继续按获批年份排序。</li>
         </ul>
-        <p>仍待核实的主要字段:AstraZeneca、Roche、Novartis、J&amp;J、GSK 多数产品的 LOE;Gilead Descovy 与 Daiichi Sankyo 的 FY2025 分产品收入;两项合作的签约年份。</p>
+        <p>仍待核实的主要字段(2026 年 12 月):上文“LOE 核实”列出的 13 条 LOE,以及两项合作的签约年份。Gilead Descovy 与 Daiichi Sankyo 的分产品收入已在 2026 年 11 月核实。</p>
 
         <h2>Build plan</h2>
         <ol class="phases">
@@ -527,8 +531,8 @@ dialog#howto .x{float:right}
           <li class="done"><div><b>Test pass</b><br><span>核对 LOE 与签约年份,补充来源链接,检查连线、产品页、搜索、roll-up 与时间滑块在桌面和手机上的行为。</span></div></li>
           <li class="done"><div><b>Recent events and stock snapshots</b><br><span>16 家原型公司的精选近期事件,以及季度收盘价构成的 5 年走势与回报。</span></div></li>
           <li class="done"><div><b>Compare view and competitor layer</b><br><span>两家公司对比页;29 组基于具体产品的竞争关系,作为可开关的图层。</span></div></li>
-          <li><div><b>Expand to 100</b><br><span>进行中:Top 100 的 profile 已全部完成;产品数据覆盖 89 家(新增 Sun、Amneal、Hikma,只填公司披露的产品或分部数字;Biocon 的分部数字来源之间不一致,暂不填;Dr. Reddy's、Cipla、Lupin、Zydus、Aurobindo、Glenmark、Alkem、Mankind、Torrent、Octapharma 尚未找到可核对的分产品收入,留空)(其中 Grünenthal、Ferring、BioNTech 等仍是部分数据),Kedrion、Tanabe、Hypera 因未披露分产品收入暂缺;股价覆盖 87 家:全部公开上市公司中只有 Kelun 没有找到可核对的历史序列。其余公司分批补全,同时核实 C 级数字。</span></div></li>
-          <li><div><b>Pipeline and modality layer</b><br><span>只收录能解释公司战略或合作关系的资产、靶点和 modality。</span></div></li>
+          <li class="done"><div><b>Expand to 100</b><br><span>102 家公司的 profile 与产品数据均已覆盖。其中 16 家(多为印度仿制药企业、血浆制品公司、Tanabe 与 Hypera)不披露分产品 FY2025 收入,产品收入留空。股价覆盖 87 家:所有上市公司中只有科伦没有可核对的历史序列。3 家 C 级排名收入仍待重新核实。</span></div></li>
+          <li><div><b>Pipeline and modality layer</b><br><span>研发管线已完成(2026 年 11 月,101 家公司、641 个资产,每条附来源;见公司面板)。待做:用同一份数据做 modality 视图(例如哪些公司持有或买入 bispecific、ADC),需要先清理 modality 和 origin 字段。</span></div></li>
           <li class="done"><div><b>Historical Top 100 on the timeline</b><br><span>按每 5 年一个快照(2000、2005、2010、2015、2020、2025)重建当年的 Top 100。拖动时间滑块时,只显示当年在榜的公司;跌出榜单的公司从图中消失,已被收购的历史公司(如 Wyeth、Schering-Plough、Genentech)在当年在榜时作为正常节点出现。</span></div></li>
         </ol>
       </article>
@@ -2682,6 +2686,11 @@ tabs.forEach(t=>t.addEventListener("click",()=>show(t.dataset.view)));
 /* ---------- state ---------- */
 let histMem=new Map(),histSnap=null;
 let showAll=false,rollup=false,showOwn=true,showComp=false,histMode=false,yearMax=2026,taFilter=null,query="";
+let yearMode="deal"; // what the time slider filters: "deal" = signing year, "founded" = company founding year, "root" = oldest predecessor
+const FOUND={},ROOTY={};
+D.forEach(d=>{const ys=String((PROF[d.id]&&PROF[d.id].f)||"").match(/\d{4}/g);if(ys){FOUND[d.id]=+ys[0];ROOTY[d.id]=Math.min(...ys.map(Number));}});
+const dealMax=()=>yearMode==="deal"?yearMax:Infinity;
+function inYear(id){if(yearMode==="deal")return true;const x=byId[id];if(!x||x.sup)return true;const y=(yearMode==="root"?ROOTY:FOUND)[id];return y==null||y<=yearMax;}
 const hiddenRegions=new Set();
 let hover=null,selected=null; // {t:"n",id} or {t:"e",k}
 const matches=x=>!query||x.key.includes(query);
@@ -2725,7 +2734,7 @@ function openSnap(){const s=histSnap;if(!s)return;selected=null;
    '</tbody></table></div><p class="src">Source: '+esc(s.src)+(s.url?' <a href="'+s.url+'" target="_blank" rel="noopener">Open ↗</a>':'')+'</p>',openSnap);}
 function build(){
   const m=new Map();
-  for(const d of DEALS){if(d.y>yearMax)continue;const a=ep(d.a),b=ep(d.b);if(a===b)continue;const k=pairKey(a,b);
+  for(const d of DEALS){if(d.y>dealMax())continue;const a=ep(d.a),b=ep(d.b);if(a===b||!inYear(a)||!inYear(b))continue;const k=pairKey(a,b);
     if(!m.has(k)){const [p,q]=a<b?[a,b]:[b,a];m.set(k,{k,a:p,b:q,deals:[]});}m.get(k).deals.push(d);}
   edges=[...m.values()];edges.forEach(e=>{e.deals.sort((x,y)=>x.y-y.y);e.active=e.deals.some(d=>d.st==="active");});
   if(histMode){histSnap=snapFor(yearMax);histMem=new Map(histSnap.list);edges=edges.filter(e=>histMem.has(e.a)&&histMem.has(e.b));}else{histSnap=null;histMem=new Map();}
@@ -2734,9 +2743,10 @@ function build(){
   const ids=new Set();
   if(histMode){histMem.forEach((v,id)=>{if(byId[id])ids.add(id);});}
   else{
-  D.forEach(d=>{if(showAll||deg[d.id]||d.p)ids.add(d.id);});
+  D.forEach(d=>{if(showAll||yearMode!=="deal"||deg[d.id]||d.p)ids.add(d.id);});
   SUP.forEach(s=>{if(deg[s.id]&&(!rollup||!parentOf[s.id]))ids.add(s.id);});
-  if(showOwn&&!rollup)SUP.forEach(s=>{if(ids.has(s.id)&&parentOf[s.id])ids.add(parentOf[s.id].p);});}
+  if(showOwn&&!rollup)SUP.forEach(s=>{if(ids.has(s.id)&&parentOf[s.id])ids.add(parentOf[s.id].p);});
+  if(yearMode!=="deal")[...ids].forEach(id=>{if(!inYear(id))ids.delete(id);});}
   updateSnapNote();
   owns=showOwn?OWN.filter(o=>ids.has(o.c)&&ids.has(o.p)):[];
   nodes=[...ids].map(nodeObj);nodes.forEach(n=>n.deg=deg[n.id]||0);
@@ -2843,12 +2853,18 @@ canvas.addEventListener("click",ev=>{const h=pick(ev);if(!h)return closePanel();
 function bindToggle(id,get,set){const b=document.getElementById(id);b.addEventListener("click",()=>{set(!get());b.setAttribute("aria-pressed",String(get()));build();});return b;}
 document.getElementById("t-fit").addEventListener("click",()=>{userZoomed=false;fit(true);});
 bindToggle("t-comp",()=>showComp,v=>showComp=v);
-bindToggle("t-hist",()=>histMode,v=>{histMode=v;if(v&&rollup){rollup=false;const tr=document.getElementById("t-roll");if(tr)tr.setAttribute("aria-pressed","false");}});
+bindToggle("t-hist",()=>histMode,v=>{histMode=v;if(v&&yearMode!=="deal"){setYearMode("deal");yr.value=yr.max;yearMax=+yr.max;showYear();}if(v&&rollup){rollup=false;const tr=document.getElementById("t-roll");if(tr)tr.setAttribute("aria-pressed","false");}});
 const tAll=bindToggle("t-all",()=>showAll,v=>showAll=v);
 bindToggle("t-roll",()=>rollup,v=>{rollup=v;if(selected&&selected.t==="n"&&v&&byId[selected.id].sup)selected={t:"n",id:root(selected.id)};});
 bindToggle("t-own",()=>showOwn,v=>showOwn=v);
 const yr=document.getElementById("year"),yrOut=document.getElementById("year-out");
-yr.addEventListener("input",()=>{yearMax=+yr.value;yrOut.textContent=yr.value;build();if(panel.classList.contains("open")&&lastPanel)lastPanel();});
+const yMode=document.getElementById("year-mode");
+const AXIS={deal:{min:+yr.min,aria:"显示截至该年签约的合作"},founded:{min:Math.min(...Object.values(FOUND)),aria:"显示截至该年成立的公司"},root:{min:Math.min(...Object.values(ROOTY)),aria:"显示最早前身截至该年成立的公司"}};
+function showYear(){yrOut.textContent=yr.value+(yearMode==="deal"?"":" · "+nodes.filter(n=>!n.d.sup).length+" 家");}
+function setYear(v){yearMax=v;yr.value=v;build();showYear();if(panel.classList.contains("open")&&lastPanel)lastPanel();}
+function setYearMode(m){yearMode=m;yMode.value=m;yr.min=AXIS[m].min;yr.setAttribute("aria-label",AXIS[m].aria);}
+yr.addEventListener("input",()=>setYear(+yr.value));
+yMode.addEventListener("change",()=>{if(yMode.value!=="deal"&&histMode){histMode=false;const th=document.getElementById("t-hist");if(th)th.setAttribute("aria-pressed","false");}setYearMode(yMode.value);setYear(+yr.max);});
 const taPill=document.getElementById("ta-pill");
 function setTA(t){taFilter=t;taPill.hidden=!t;document.getElementById("ta-name").textContent=t?"Therapeutic area: "+t:"";draw();}
 document.getElementById("ta-clear").addEventListener("click",()=>setTA(null));
@@ -2871,7 +2887,7 @@ function openPanel(html,render){pb.innerHTML=html;panel.classList.add("open");pa
 function partyLabel(id){const x=byId[id];if(!x)return esc(id);const po=parentOf[x.id];
   return esc(x.n)+(x.sup&&po?' <span style="color:var(--muted);font-weight:400">('+(po.k==="stake"?"controlled by ":"now ")+esc(nameOf(po.p))+(po.k==="stake"?"":", "+po.y)+')</span>':"");}
 function dealCard(d,focus){
-  const later=d.y>yearMax;
+  const later=d.y>dealMax();
   return '<article class="deal'+(focus?" focus":"")+(later?" later":"")+'" id="deal-'+d.id+'">'+
    '<header><h4>'+esc(d.p)+'<span class="gen">'+esc(d.g)+'</span></h4><div class="yr">'+d.y+'<small>'+(d.yk==="a"?"approval year":"signed")+'</small></div></header>'+
    '<div class="types">'+d.ty.map(t=>'<span>'+TYPE[t]+'</span>').join("")+'<span>'+esc(d.ta)+'</span></div>'+
@@ -3042,10 +3058,10 @@ function openNode(id){
   const list=DEALS.filter(d=>d.a===id||d.b===id||root(d.a)===id||root(d.b)===id).sort((a,b)=>a.y-b.y);
   h+='<h3 class="sec">Collaboration history</h3>';
   if(!list.length)h+='<p class="sub">目前没有收录这家公司与 Top 100 公司或其历史实体之间的药物合作。</p>';
-  else{h+='<p class="sub">按年份排列,点击查看合作卡片。'+(list.some(d=>d.y>yearMax)?'灰色条目晚于时间滑块所选年份。':'')+'</p><ul class="timeline">';
+  else{h+='<p class="sub">按年份排列,点击查看合作卡片。'+(list.some(d=>d.y>dealMax())?'灰色条目晚于时间滑块所选年份。':'')+'</p><ul class="timeline">';
     list.forEach(d=>{const self=d.a===id?"a":d.b===id?"b":(root(d.a)===id?"a":"b");const me=self==="a"?d.a:d.b,other=self==="a"?d.b:d.a;
       const via=me!==id?' <small>via '+esc(nameOf(me))+'</small>':'';
-      const po2=byId[other]&&byId[other].sup&&parentOf[other];h+='<li'+(d.y>yearMax?' style="opacity:.5"':'')+'><button data-deal="'+d.id+'"><span class="yr">'+d.y+'</span><span><b>'+esc(d.p)+'</b> with '+esc(nameOf(other))+(po2?' (now '+esc(nameOf(po2.p))+')':'')+'<small>'+esc(d.ind)+'; '+STATUS_ZH[d.st]+'</small>'+via+'</span></button></li>';});
+      const po2=byId[other]&&byId[other].sup&&parentOf[other];h+='<li'+(d.y>dealMax()?' style="opacity:.5"':'')+'><button data-deal="'+d.id+'"><span class="yr">'+d.y+'</span><span><b>'+esc(d.p)+'</b> with '+esc(nameOf(other))+(po2?' (now '+esc(nameOf(po2.p))+')':'')+'<small>'+esc(d.ind)+'; '+STATUS_ZH[d.st]+'</small>'+via+'</span></button></li>';});
     h+='</ul>';}
   if(!x.sup&&!x.p)h+='<p class="next">目前没有收录该公司的产品与合作记录。</p>';
   openPanel(h,()=>openNode(id));
@@ -3082,7 +3098,7 @@ function renderResults(){
   res.innerHTML=h;res.hidden=false;resIdx=-1;}
 function chooseResult(i){const it=resItems[i];if(!it)return;res.hidden=true;q.value="";query="";renderRows();q.blur();show("graph");
   if(it.k==="c"){ensureVisible(it.id);openNode(it.id);}
-  else if(it.k==="d"){const d=DEALS.find(x=>x.id===it.id);if(d.y>yearMax){yearMax=2026;yr.value=2026;yrOut.textContent="2026";build();}openDeal(it.id);}
+  else if(it.k==="d"){const d=DEALS.find(x=>x.id===it.id);if(d.y>dealMax()||!inYear(ep(d.a))||!inYear(ep(d.b)))setYear(+yr.max);openDeal(it.id);}
   else if(it.k==="p"){ensureVisible(it.id);openNode(it.id);const el=document.getElementById("prod-"+it.id+"-"+it.i);if(el){panel.scrollTop=el.offsetTop-12;el.classList.add("flash");}}
   else setTA(it.id);}
 q.addEventListener("input",()=>{query=q.value.trim().toLowerCase();renderResults();renderRows();draw();});
