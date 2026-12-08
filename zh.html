@@ -82,6 +82,7 @@ main{position:relative;overflow:hidden;min-height:0}
 .years output{color:var(--ink);font-weight:600;min-width:2.6em;text-align:right}
 .years select{font:inherit;font-size:13px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:2px 4px;cursor:pointer}
 .years output{white-space:nowrap}
+.years .play{font:inherit;font-size:12px;line-height:1;width:26px;height:24px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);cursor:pointer;padding:0}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted)}
 .legend button{display:flex;align-items:center;gap:6px;background:none;border:0;padding:2px 0;cursor:pointer;color:inherit}
 .legend button[aria-pressed="false"]{opacity:.35}
@@ -332,7 +333,7 @@ dialog#howto .x{float:right}
       </div>
       <div class="overlay dock">
         <div class="snapnote" id="snap-note" hidden></div>
-        <div class="years"><select id="year-mode" aria-label="时间滑块的时间轴"><option value="deal">合作签约截至</option><option value="founded">公司成立截至</option><option value="root">最早前身成立截至</option></select><input id="year" type="range" min="1977" max="2026" step="1" value="2026" aria-label="显示截至该年签约的合作"><output id="year-out">2026</output></div>
+        <div class="years"><button type="button" id="year-play" class="play" aria-label="播放时间轴" title="播放时间轴">▶</button><select id="year-mode" aria-label="时间滑块的时间轴"><option value="deal">合作签约截至</option><option value="lineage">公司沿革</option></select><input id="year" type="range" min="1977" max="2026" step="1" value="2026" aria-label="显示截至该年签约的合作"><output id="year-out">2026</output></div>
         <div class="legend" id="legend"></div>
       </div>
       <aside class="panel" id="panel" aria-live="polite">
@@ -506,7 +507,7 @@ dialog#howto .x{float:right}
         <p>每张卡片标注签约年份。少数合作的签约年份尚未核实,卡片会写明"approval year",并按获批年份排序。状态分为四类:Active(进行中)、Product marketed, deal historical(产品在售,合作已成历史)、Ended(已结束)、Failed or terminated(失败或终止)。</p>
         <p>来源以"发布方 + 日期"形式注明。已找到原文的卡片带 <b>Open ↗</b> 链接;其余卡片提供 <b>查找原始公告 ↗</b>,按药名和双方公司名直接搜索原始公告,方便自行核对。产品数据的来源链接列在每家公司产品列表的末尾。</p>
 
-        <p><b>时间轴</b>:时间滑块旁的下拉菜单决定滑块按什么筛选。<b>合作签约截至</b>(默认)显示截至所选年份签约的合作。<b>公司成立截至</b>显示截至该年已成立的所有上榜公司(不论有无合作),用的是 profile 里现有公司的成立年份(例如 AstraZeneca 为 1999);<b>最早前身成立截至</b>则改用 profile 里列出的最早前身(AstraZeneca 为 1913,来自 Astra)。两种成立年份模式下,可见公司之间的所有合作都会画出,不论签约年份;辅助节点(已被收购或较小的公司)没有记录成立年份,只在与可见公司有连线时出现。Historical Top 100 只能配合签约年份使用,打开时会把时间轴切回签约。</p>
+        <p><b>时间轴</b>:时间滑块旁的下拉菜单决定滑块显示什么。<b>合作签约截至</b>(默认)显示截至所选年份签约的合作。<b>公司沿革</b>显示该年实际存在的公司(从 1977 年起):合并前前身以各自名称出现,在合并当年合成新公司(伴随短动画和例如"Astra AB + Zeneca → AstraZeneca · 1999"的标签);被收购的公司并入收购方;拆分出的公司从母公司分出;改过名的公司显示当时的名称。合作只在当年存在的公司之间画出;记录在当时尚未成立的公司名下的合作,从该公司成立那年开始显示。沿革事件(合并、收购、拆分、改名)来自 <code>research/lineage.json</code>,每条附来源;没有核实成立年份的公司在整个时间段内都显示。▶ 按钮按年自动播放。Historical Top 100 只能配合签约年份使用,打开时会把时间轴切回签约。</p>
 
         <h2>Verification log</h2>
         <p>Phase 4 用公司 10-K / 20-F 和原始公告逐项核对了高影响字段。改动如下:</p>
@@ -865,7 +866,7 @@ const DEALS=[
 {id:"tamiflu",a:"gilead",b:"roche",y:1996,p:"Tamiflu",g:"oseltamivir",ind:"Influenza",ta:"Infectious disease",ty:["L"],ap:"FDA 1999",now:"Roche (Gilead royalties)",
  s:"Gilead 发现 oseltamivir,授权 Roche 负责全球开发、生产和销售。2005 年 Gilead 以合同执行问题要求终止协议,同年双方修订协议,Gilead 继续收取 royalties。",
  ca:"发现化合物,收取 royalties",cb:"全球开发、生产与商业化",st:"legacy",sx:"已仿制化;这是 Gilead 早期最重要的对外授权之一。",src:"Gilead and Roche releases, 1996 and 2005"},
-{id:"venclexta",a:"abbvie",b:"genentech",y:2007,p:"Venclexta / Venclyxto",g:"venetoclax",ind:"CLL, AML",ta:"Oncology",ty:["R","CD","CC"],ap:"FDA 2016",now:"AbbVie and Genentech (US) / AbbVie (ex-US)",
+{id:"venclexta",a:"abbott",b:"genentech",y:2007,p:"Venclexta / Venclyxto",g:"venetoclax",ind:"CLL, AML",ta:"Oncology",ty:["R","CD","CC"],ap:"FDA 2016",now:"AbbVie and Genentech (US) / AbbVie (ex-US)",
  s:"合作最初由 Abbott 与 Genentech 在 2007 年签署,研究 Bcl-2 抑制剂;2013 年 Abbott 的制药业务分拆为 AbbVie,合作随之转入。美国由双方共同商业化,美国以外由 AbbVie 负责。",
  ca:"化合物发现(Abbott 时期)、开发、美国以外销售",cb:"共同开发、美国共同商业化",st:"active",sx:"持续合作,CLL 与 AML 适应症已获批。",src:"AbbVie 10-K; Roche annual report"},
 {id:"regencov",a:"regeneron",b:"roche",y:2020,p:"REGEN-COV / Ronapreve",g:"casirivimab + imdevimab",ind:"COVID-19",ta:"Infectious disease",ty:["CD","L"],ap:"FDA EUA 2020",now:"Regeneron (US) / Roche (ex-US)",
@@ -901,13 +902,13 @@ const DEALS=[
 {id:"beyfortus",a:"az",b:"sanofi",y:2017,p:"Beyfortus",g:"nirsevimab",ind:"RSV prevention in infants",ta:"Vaccines",ty:["CD","CC"],ap:"EU 2022; FDA 2023",now:"Sanofi and AstraZeneca",
  s:"AstraZeneca(当时经 MedImmune)发现并主导开发与生产长效单抗,Sanofi 负责商业化,双方分担开发成本、分享收益。",
  ca:"发现、开发、生产",cb:"共同开发、全球商业化",st:"active",sx:"已成为婴儿 RSV 预防的主力产品。",src:"AstraZeneca and Sanofi releases, Mar 2017"},
-{id:"spmsd",a:"merck",b:"sanofi",y:1994,p:"Sanofi Pasteur MSD",g:"European vaccines joint venture",ind:"Paediatric and adult vaccines",ta:"Vaccines",ty:["JV"],ap:"—",
+{id:"spmsd",a:"merck",b:"rhonepoulenc",y:1994,p:"Sanofi Pasteur MSD",g:"European vaccines joint venture",ind:"Paediatric and adult vaccines",ta:"Vaccines",ty:["JV"],ap:"—",
  s:"Merck 与 Pasteur Mérieux(Sanofi 的前身之一)在欧洲成立疫苗合资公司,销售双方的疫苗。",
  ca:"疫苗产品",cb:"疫苗产品与欧洲渠道",st:"ended",sx:"2016 年底解散,双方各自在欧洲运营疫苗业务。",src:"Merck and Sanofi releases, 2016"},
 {id:"vaxelis",a:"merck",b:"sanofi",y:2016,yk:"a",p:"Vaxelis",g:"DTaP-IPV-Hib-HepB hexavalent vaccine",ind:"Paediatric immunisation",ta:"Vaccines",ty:["CD","CC"],ap:"EU 2016; FDA 2018",now:"Merck and Sanofi",
  s:"双方合作开发六联儿童疫苗,在美国通过合作公司 MSP Vaccine Company 销售。",
  ca:"疫苗组分、共同开发",cb:"疫苗组分、共同开发",st:"active",sx:"在售。签约年份未核实,按获批年份排序。",src:"Merck and Sanofi releases"},
-{id:"plavix",a:"sanofi",b:"bms",y:1993,p:"Plavix / Avapro",g:"clopidogrel / irbesartan",ind:"Atherothrombosis; hypertension",ta:"Cardiovascular",ty:["CD","CC"],ap:"FDA 1997",now:"BMS (US Plavix) / Sanofi (elsewhere)",
+{id:"plavix",a:"sanofiold",b:"bms",y:1993,p:"Plavix / Avapro",g:"clopidogrel / irbesartan",ind:"Atherothrombosis; hypertension",ta:"Cardiovascular",ty:["CD","CC"],ap:"FDA 1997",now:"BMS (US Plavix) / Sanofi (elsewhere)",
  s:"Sanofi 发现两款药物,与 BMS 结成全球联盟共同开发和销售。2013 年起合作重组:除 Plavix 美国和波多黎各市场外,权利全部回到 Sanofi。",
  ca:"发现 clopidogrel 与 irbesartan",cb:"共同开发、美国等市场销售",st:"legacy",sx:"均已仿制化。",src:"BMS 10-K; Sanofi release, Sep 2012"},
 {id:"eliquis",a:"bms",b:"pfizer",y:2007,p:"Eliquis",g:"apixaban",ind:"Stroke prevention in AF, VTE",ta:"Cardiovascular",ty:["CD","CC"],ap:"FDA 2012",now:"BMS and Pfizer",
@@ -1453,7 +1454,7 @@ DEALS.push(
  s:"Seattle Genetics 开发 CD30 ADC,Millennium(Takeda 旗下)取得美国和加拿大以外的共同开发与商业化权利,双方分担开发成本。",ca:"ADC 技术与分子,美国与加拿大商业化",cb:"美国与加拿大以外的开发与商业化",st:"active",sx:"Pfizer 2023 年收购 Seagen 后继续这一合作。",src:"Seattle Genetics and Millennium release, Dec 2009"},
 {id:"nubeqa",a:"orion",b:"bayer",y:2014,p:"Nubeqa",g:"darolutamide",ind:"Prostate cancer (nmCRPC, mHSPC)",ta:"Oncology",ty:["CD","L"],ap:"FDA 2019",now:"Bayer (Orion manufactures and receives royalties)",
  s:"Orion 发现 darolutamide,2014 年与 Bayer 签署全球共同开发协议;Bayer 负责全球商业化,Orion 负责生产并收取分级 royalties。",ca:"发现化合物,生产",cb:"共同开发,全球商业化",st:"active",sx:"2025 年销售 €2.4B(+57%),是 Bayer 医药板块最大的增长来源。",src:"Orion and Bayer releases, 2014; Bayer 2025 results",url:"https://www.fiercepharma.com/pharma/bayer-looking-one-more-year-resilience-growth-kicks-behind-nubeqa-kerendia"},
-{id:"mylan_biocon",a:"viatris",b:"biocon",y:2009,p:"Biosimilars portfolio (Ogivri, Fulphila, Semglee)",g:"trastuzumab, pegfilgrastim and insulin glargine biosimilars",ind:"Oncology, supportive care, diabetes",ta:"Portfolio",ty:["CD","CC"],ap:"FDA 2017 (Ogivri)",now:"Biocon Biologics",
+{id:"mylan_biocon",a:"mylan",b:"biocon",y:2009,p:"Biosimilars portfolio (Ogivri, Fulphila, Semglee)",g:"trastuzumab, pegfilgrastim and insulin glargine biosimilars",ind:"Oncology, supportive care, diabetes",ta:"Portfolio",ty:["CD","CC"],ap:"FDA 2017 (Ogivri)",now:"Biocon Biologics",
  s:"Mylan 与 Biocon 共同开发 biosimilars 与胰岛素类似物,Mylan 负责主要市场的注册与商业化。Mylan 2020 年与 Pfizer 的 Upjohn 合并为 Viatris。",ca:"注册与商业化(当时为 Mylan)",cb:"开发与生产",st:"ended",sx:"2022 年 Viatris 以约 $3.3B 把 biosimilars 业务出售给 Biocon Biologics。",src:"Viatris and Biocon releases, 2022"},
 {id:"casgevy",a:"vertex",b:"crispr",y:2015,p:"Casgevy",g:"exagamglogene autotemcel",ind:"Sickle cell disease, transfusion-dependent beta thalassaemia",ta:"Rare disease",ty:["R","CD","CC"],ap:"UK and FDA 2023",now:"Vertex (CRISPR Therapeutics shares 40%)",
  s:"2015 年开始基因编辑研究合作;2021 年重组后由 Vertex 主导开发与商业化,双方按 60/40 分担成本与利润。这是第一个获批的 CRISPR 基因编辑疗法。",ca:"主导开发、生产与商业化",cb:"CRISPR/Cas9 平台,分担 40%",st:"active",sx:"上市后放量缓慢,2025 年第三季度收入约 $17M。",src:"Vertex and CRISPR Therapeutics releases, 2015 and 2021"},
@@ -1779,7 +1780,7 @@ DEALS.push(
  s:"Shionogi 发现单剂量抗流感药 baloxavir,授权 Roche 在日本和台湾以外开发与商业化,Shionogi 收取 royalties。",ca:"发现化合物,日本与台湾商业化",cb:"其余地区的开发与商业化",st:"active",sx:"在售。",src:"Shionogi and Roche releases, Feb 2016"},
 {id:"cabometyx",a:"exelixis",b:"ipsen",y:2016,p:"Cabometyx",g:"cabozantinib",ind:"Renal cell carcinoma, HCC, thyroid cancer, NET",ta:"Oncology",ty:["L"],ap:"EU 2016",now:"Exelixis (US) / Ipsen (outside US, Canada, Japan)",
  s:"Ipsen 以 $200M upfront 取得 cabozantinib 在美国、加拿大和日本以外的商业化权利;日本另由 Takeda 负责。",ca:"发现与开发,美国商业化",cb:"美国、加拿大、日本以外的商业化",st:"active",sx:"Cabometyx 几乎是 Exelixis 的全部收入来源。",src:"Exelixis and Ipsen releases, Feb 2016"},
-{id:"orilissa",a:"neurocrine",b:"abbvie",y:2010,p:"Orilissa / Oriahnn",g:"elagolix",ind:"Endometriosis pain; uterine fibroids",ta:"Women's health",ty:["L"],ap:"FDA 2018",now:"AbbVie (Neurocrine royalties)",
+{id:"orilissa",a:"neurocrine",b:"abbott",y:2010,p:"Orilissa / Oriahnn",g:"elagolix",ind:"Endometriosis pain; uterine fibroids",ta:"Women's health",ty:["L"],ap:"FDA 2018",now:"AbbVie (Neurocrine royalties)",
  s:"Neurocrine 把口服 GnRH 拮抗剂 elagolix 授权给 Abbott;Abbott 的制药业务 2013 年分拆为 AbbVie 后继续开发并上市。",ca:"发现化合物,收取 royalties",cb:"开发与全球商业化",st:"legacy",sx:"商业表现低于预期。",src:"Neurocrine and Abbott releases, Jun 2010"},
 {id:"vumerity",a:"alkermes",b:"biogen",y:2017,p:"Vumerity",g:"diroximel fumarate",ind:"Relapsing MS",ta:"Neuroscience",ty:["L"],ap:"FDA 2019",now:"Biogen (Alkermes royalties)",
  s:"Alkermes 把口服富马酸盐 diroximel fumarate 的全球独家权利授权给 Biogen,作为胃肠耐受性更好的 Tecfidera 接替产品。",ca:"发现与早期开发,收取 royalties",cb:"后期开发与全球商业化",st:"active",sx:"2025 年销售 $747M。",src:"Alkermes and Biogen releases, Nov 2017; Biogen 2025 annual report"},
@@ -1930,7 +1931,7 @@ exelixis:[["Q3 2025 results","https://www.sec.gov/Archives/edgar/data/939767/000
 
 // ===== Phase 7, products pass 3 =====
 DEALS.push(
-{id:"aldurazyme",a:"biomarin",b:"sanofi",y:1998,p:"Aldurazyme",g:"laronidase",ind:"Mucopolysaccharidosis I",ta:"Rare disease",ty:["JV","CD"],ap:"FDA 2003",now:"BioMarin (manufacturing) and Sanofi (commercialisation)",
+{id:"aldurazyme",a:"biomarin",b:"genzyme",y:1998,p:"Aldurazyme",g:"laronidase",ind:"Mucopolysaccharidosis I",ta:"Rare disease",ty:["JV","CD"],ap:"FDA 2003",now:"BioMarin (manufacturing) and Sanofi (commercialisation)",
  s:"BioMarin 与 Genzyme 于 1998 年成立合资公司开发 laronidase;BioMarin 负责生产,Genzyme 负责全球商业化。Genzyme 2011 年被 Sanofi 收购后合作延续。",ca:"开发与生产",cb:"全球商业化(当时为 Genzyme)",st:"active",sx:"BioMarin 继续向 Sanofi 供货。",src:"BioMarin annual reports"}
 );
 Object.assign(PROD,{
@@ -1960,7 +1961,7 @@ biomarin:[["FY2025 results","https://www.biospace.com/press-releases/biomarin-re
 
 // ===== Phase 7, products pass 4 =====
 DEALS.push(
-{id:"benralizumab",a:"kyowakirin",b:"az",y:2006,p:"Fasenra",g:"benralizumab",ind:"Severe eosinophilic asthma, EGPA",ta:"Respiratory",ty:["L"],ap:"FDA 2017",now:"AstraZeneca (Kyowa Kirin royalties)",
+{id:"benralizumab",a:"kyowahakko",b:"medimmune",y:2006,p:"Fasenra",g:"benralizumab",ind:"Severe eosinophilic asthma, EGPA",ta:"Respiratory",ty:["L"],ap:"FDA 2017",now:"AstraZeneca (Kyowa Kirin royalties)",
  s:"Kyowa Hakko Kirin(经子公司 BioWa)把基于 POTELLIGENT 去岩藻糖基化技术的 anti-IL-5R 抗体授权给 MedImmune(2007 年并入 AstraZeneca)。",ca:"发现抗体与 POTELLIGENT 技术,收取 royalties",cb:"全球开发与商业化",st:"active",sx:"royalties 计入 Kyowa Kirin 的技术收入(2025 年 ¥58.4B,含其他授权)。",src:"Kyowa Kirin company overview; AstraZeneca annual report"},
 {id:"hengrui_emd",a:"hengrui",b:"merckkgaa",y:2023,p:"HRS-1167 (PARP1) and SHR-A1904 (Claudin 18.2 ADC)",g:"PARP1 inhibitor; Claudin 18.2 ADC",ind:"Solid tumours",ta:"Oncology",ty:["L"],ap:"—",
  s:"Merck KGaA 以 €160M upfront(潜在总额最高约 €1.4B)取得恒瑞 PARP1 抑制剂的中国以外权利,并获得 Claudin 18.2 ADC 的选择权。",ca:"发现分子,保留中国权利",cb:"全球开发与商业化",st:"ended",sx:"2026 年 3 月 Merck KGaA 退回授权,反映高额 license-out 交易的不确定性。",src:"Hengrui releases; Chinese press coverage, Mar 2026"},
@@ -2283,7 +2284,7 @@ DEALS.push(
  s:"Lilly 把 tadalafil 用于肺动脉高压的美国商业化权利授予 United Therapeutics,Lilly 负责生产供货。",ca:"产品持有方,生产",cb:"美国 PAH 适应症商业化",st:"legacy",sx:"已面临仿制竞争;2025 年销售 $30M。",src:"United Therapeutics 10-K 2025",url:"https://www.sec.gov/Archives/edgar/data/1082554/000108255426000006/uthr-20251231.htm"},
 {id:"invega_lai",a:"alkermes",b:"jnj",y:2009,yk:"a",p:"Invega Sustenna / Trinza / Hafyera",g:"paliperidone palmitate (NanoCrystal technology)",ind:"Schizophrenia (long-acting injectable)",ta:"Neuroscience",ty:["L"],ap:"FDA 2009",now:"J&J (Alkermes royalties)",
  s:"J&J 的长效 paliperidone 使用 NanoCrystal 技术(原属 Elan,Alkermes 于 2011 年收购 Elan Drug Technologies),Alkermes 收取生产与 royalty 收入;2023 年仲裁胜诉后恢复部分美国 royalties。",ca:"NanoCrystal 技术,生产与 royalties",cb:"开发与全球商业化",st:"active",sx:"Invega Sustenna 美国 royalty 已于 2024 年 8 月到期;2025 年其他剂型 royalties $110M。签约年份未核实,按获批年份排序。",src:"Alkermes 10-K 2025; Q4 2025 results",url:"https://investor.alkermes.com/static-files/5f9eb70d-a7bd-42a7-8617-42c30f63e5b4"},
-{id:"sobi_haemophilia",a:"biogen",b:"sobi",y:2007,p:"Elocta, Alprolix, Altuvoct / Altuviiio",g:"efmoroctocog alfa, eftrenonacog alfa, efanesoctocog alfa",ind:"Haemophilia A and B",ta:"Hematology",ty:["CD","CC"],ap:"FDA 2014 (Alprolix, Eloctate)",now:"Sanofi (North America and others) / Sobi (Europe and others)",
+{id:"sobi_haemophilia",a:"biogen",b:"biovitrum",y:2007,p:"Elocta, Alprolix, Altuvoct / Altuviiio",g:"efmoroctocog alfa, eftrenonacog alfa, efanesoctocog alfa",ind:"Haemophilia A and B",ta:"Hematology",ty:["CD","CC"],ap:"FDA 2014 (Alprolix, Eloctate)",now:"Sanofi (North America and others) / Sobi (Europe and others)",
  s:"当时的 Biogen Idec 与 Sobi 共同开发长效凝血因子;Biogen 的血友病业务 2017 年分拆为 Bioverativ,Sanofi 2018 年收购 Bioverativ 后成为合作方。",ca:"开发,北美等市场商业化(现属 Sanofi)",cb:"共同开发,欧洲等市场商业化",st:"active",sx:"Sobi 的 Altuvoct 2025 年第四季度销售 SEK 1,023M,并收取 Sanofi Altuviiio 的 royalties。",src:"Sobi Q4 and FY2025 report",url:"https://www.inderes.dk/en/releases/swedish-orphan-biovitrum-ab-sobi-q4-and-fy-2025-report-closing-the-year-with-significant-growth-and-strategic-progress"},
 {id:"synagis_sobi",a:"az",b:"sobi",y:2018,p:"Synagis (US) and Beyfortus US economics",g:"palivizumab; nirsevimab",ind:"RSV prevention in infants",ta:"Vaccines",ty:["A"],ap:"—",now:"Sobi (Synagis US); Sanofi / AstraZeneca (Beyfortus)",
  s:"Sobi 以约 $1.5B 从 AstraZeneca 取得 Synagis 美国权利,以及参与 nirsevimab 美国经济收益的权利;后续转为按 Sanofi 美国 Beyfortus 销售收取 royalty。",ca:"出售资产",cb:"收购并商业化",st:"active",sx:"Beyfortus royalty 2025 年第四季度 SEK 849M,同比下降。",src:"Sobi reports",url:"https://www.inderes.dk/en/releases/swedish-orphan-biovitrum-ab-sobi-q4-and-fy-2025-report-closing-the-year-with-significant-growth-and-strategic-progress"},
@@ -2671,6 +2672,11 @@ DEALS.push(
  s:"J&J 同意以 22 亿美元首付加最高约 11 亿美元里程碑收购 Ollin;Ollin 的核心资产是授权自信达的 VEGF×Ang2 双抗。",
  ca:"OLN324",cb:"收购方;III 期开发",st:"active",sx:"已宣布;预计 2026 年底前完成交割,尚未确认。",src:"J&J release, 16 Nov 2026; Innovent release",url:"https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecific-antibody-with-best-in-class-potential-in-ophthalmology"}
 );
+// LIN-BEGIN generated by research/build_lineage.py from research/lineage.json. Do not edit by hand.
+SUP.push(...[{"id":"zeneca","n":"Zeneca","c":"UK","t":"1993 年成立。 1999 年与 Astra AB 合并为 AstraZeneca。","lin":1},{"id":"glaxo","n":"Glaxo","c":"UK","t":"1995 年与 Wellcome 合并为 Glaxo Wellcome。","lin":1},{"id":"wellcome","n":"Wellcome","c":"UK","t":"1995 年与 Glaxo 合并为 Glaxo Wellcome。","lin":1},{"id":"glaxowellcome","n":"Glaxo Wellcome","c":"UK","t":"1995 年成立。 2000 年与 SmithKline Beecham 合并为 GlaxoSmithKline。","lin":1},{"id":"smithkline","n":"SmithKline Beckman","c":"US","t":"1989 年与 Beecham Group 合并为 SmithKline Beecham。","lin":1},{"id":"beecham","n":"Beecham Group","c":"UK","t":"1989 年与 SmithKline Beckman 合并为 SmithKline Beecham。","lin":1},{"id":"skb","n":"SmithKline Beecham","c":"UK","t":"1989 年成立。 2000 年与 Glaxo Wellcome 合并为 GlaxoSmithKline。","lin":1},{"id":"bristolmyers","n":"Bristol-Myers","c":"US","t":"1989 年与 Squibb 合并为 Bristol-Myers Squibb。","lin":1},{"id":"squibb","n":"Squibb","c":"US","t":"1989 年与 Bristol-Myers 合并为 Bristol-Myers Squibb。","lin":1},{"id":"sanofiold","n":"Sanofi (1973)","c":"FR","t":"1999 年与 Synthélabo 合并为 Sanofi-Synthélabo。","lin":1},{"id":"synthelabo","n":"Synthélabo","c":"FR","t":"1999 年与 Sanofi (1973) 合并为 Sanofi-Synthélabo。","lin":1},{"id":"sanofisynthelabo","n":"Sanofi-Synthélabo","c":"FR","t":"1999 年成立。 2004 年与 Aventis 合并为 Sanofi-Aventis。","lin":1},{"id":"hoechst","n":"Hoechst","c":"DE","t":"1999 年与 Rhône-Poulenc Rorer 合并为 Aventis。","lin":1},{"id":"rhonepoulenc","n":"Rhône-Poulenc","c":"FR","t":"1990 年与 Rorer 合并为 Rhône-Poulenc Rorer。","lin":1},{"id":"rorer","n":"Rorer","c":"US","t":"1990 年与 Rhône-Poulenc 合并为 Rhône-Poulenc Rorer。","lin":1},{"id":"rpr","n":"Rhône-Poulenc Rorer","c":"FR","t":"1990 年成立。 1999 年与 Hoechst 合并为 Aventis。","lin":1},{"id":"cibageigy","n":"Ciba-Geigy","c":"CH","t":"1996 年与 Sandoz AG 合并为 Novartis。","lin":1},{"id":"sandozag","n":"Sandoz AG","c":"CH","t":"1996 年与 Ciba-Geigy 合并为 Novartis。","lin":1},{"id":"daiichipharma","n":"Daiichi Pharmaceutical","c":"JP","t":"2005 年与 Sankyo 合并为 Daiichi Sankyo。","lin":1},{"id":"sankyo","n":"Sankyo","c":"JP","t":"2005 年与 Daiichi Pharmaceutical 合并为 Daiichi Sankyo。","lin":1},{"id":"yamanouchi","n":"Yamanouchi Pharmaceutical","c":"JP","t":"2005 年与 Fujisawa Pharmaceutical 合并为 Astellas Pharma。","lin":1},{"id":"fujisawa","n":"Fujisawa Pharmaceutical","c":"JP","t":"2005 年与 Yamanouchi Pharmaceutical 合并为 Astellas Pharma。","lin":1},{"id":"novoindustri","n":"Novo","c":"DK","t":"1989 年与 Nordisk 合并为 Novo Nordisk。","lin":1},{"id":"nordisk","n":"Nordisk","c":"DK","t":"1989 年与 Novo 合并为 Novo Nordisk。","lin":1},{"id":"kyowahakko","n":"Kyowa Hakko Kogyo","c":"JP","t":"2008 年与 Kirin Pharma 合并为 Kyowa Hakko Kirin。","lin":1},{"id":"kirinpharma","n":"Kirin Pharma","c":"JP","t":"2007 年成立。 2008 年与 Kyowa Hakko Kogyo 合并为 Kyowa Hakko Kirin。","lin":1},{"id":"biovitrum","n":"Biovitrum","c":"SE","t":"2001 年成立。 2010 年与 Swedish Orphan International 合并为 Swedish Orphan Biovitrum。","lin":1},{"id":"swedishorphan","n":"Swedish Orphan International","c":"SE","t":"2010 年与 Biovitrum 合并为 Swedish Orphan Biovitrum。","lin":1},{"id":"mitsubishipharma","n":"Mitsubishi Pharma","c":"JP","t":"2001 年成立。 2007 年与 Tanabe Seiyaku 合并为 Mitsubishi Tanabe Pharma。","lin":1},{"id":"tanabeseiyaku","n":"Tanabe Seiyaku","c":"JP","t":"2007 年与 Mitsubishi Pharma 合并为 Mitsubishi Tanabe Pharma。","lin":1},{"id":"dainippon","n":"Dainippon Pharmaceutical","c":"JP","t":"2005 年与 Sumitomo Pharmaceuticals 合并为 Sumitomo Dainippon Pharma。","lin":1},{"id":"sumitomopharmaold","n":"Sumitomo Pharmaceuticals","c":"JP","t":"1984 年成立。 2005 年与 Dainippon Pharmaceutical 合并为 Sumitomo Dainippon Pharma。","lin":1},{"id":"biogenold","n":"Biogen (1978)","c":"US","t":"1978 年成立。 2003 年与 IDEC Pharmaceuticals 合并为 Biogen Idec。","lin":1},{"id":"pharmaciaab","n":"Pharmacia AB","c":"SE","t":"1995 年与 Upjohn 合并为 Pharmacia & Upjohn。","lin":1},{"id":"upjohn","n":"Upjohn","c":"US","t":"1995 年与 Pharmacia AB 合并为 Pharmacia & Upjohn。","lin":1},{"id":"searle","n":"G. D. Searle","c":"US","t":"2000 年被 Pharmacia 收购。","lin":1},{"id":"mylan","n":"Mylan","c":"US","t":"2020 年并入 Viatris。","lin":1},{"id":"organonold","n":"Organon (Akzo Nobel)","c":"NL","t":"2007 年被 Schering-Plough 收购。","lin":1},{"id":"celgene","n":"Celgene","c":"US","t":"1986 年成立。 2019 年被 Bristol Myers Squibb 收购。","lin":1},{"id":"allergan","n":"Allergan","c":"IE","t":"2013 年成立。 2020 年被 AbbVie 收购。","lin":1},{"id":"shire","n":"Shire","c":"UK","t":"1986 年成立。 2019 年被 Takeda 收购。","lin":1},{"id":"alexion","n":"Alexion","c":"US","t":"1992 年成立。 2021 年被 AstraZeneca 收购。","lin":1},{"id":"genzyme","n":"Genzyme","c":"US","t":"1981 年成立。 2011 年被 Sanofi 收购。","lin":1},{"id":"serono","n":"Serono","c":"CH","t":"2007 年被 Merck KGaA 收购。","lin":1},{"id":"scheringag","n":"Schering AG","c":"DE","t":"2006 年被 Bayer 收购。","lin":1},{"id":"kite","n":"Kite Pharma","c":"US","t":"2009 年成立。 2017 年被 Gilead Sciences 收购。","lin":1},{"id":"medimmune","n":"MedImmune","c":"US","t":"1988 年成立。 2007 年被 AstraZeneca 收购。","lin":1},{"id":"syntex","n":"Syntex","c":"US","t":"1994 年被 Roche 收购。","lin":1}]);
+OWN.push(...[{"c":"smithkline","p":"skb","y":1989,"k":"merger"},{"c":"beecham","p":"skb","y":1989,"k":"merger"},{"c":"bristolmyers","p":"bms","y":1989,"k":"merger"},{"c":"squibb","p":"bms","y":1989,"k":"merger"},{"c":"novoindustri","p":"novo","y":1989,"k":"merger"},{"c":"nordisk","p":"novo","y":1989,"k":"merger"},{"c":"rhonepoulenc","p":"rpr","y":1990,"k":"merger"},{"c":"rorer","p":"rpr","y":1990,"k":"merger"},{"c":"syntex","p":"roche","y":1994,"k":"acq"},{"c":"glaxo","p":"glaxowellcome","y":1995,"k":"merger"},{"c":"wellcome","p":"glaxowellcome","y":1995,"k":"merger"},{"c":"pharmaciaab","p":"pharmacia","y":1995,"k":"merger"},{"c":"upjohn","p":"pharmacia","y":1995,"k":"merger"},{"c":"cibageigy","p":"novartis","y":1996,"k":"merger"},{"c":"sandozag","p":"novartis","y":1996,"k":"merger"},{"c":"zeneca","p":"az","y":1999,"k":"merger"},{"c":"sanofiold","p":"sanofisynthelabo","y":1999,"k":"merger"},{"c":"synthelabo","p":"sanofisynthelabo","y":1999,"k":"merger"},{"c":"hoechst","p":"aventis","y":1999,"k":"merger"},{"c":"rpr","p":"aventis","y":1999,"k":"merger"},{"c":"searle","p":"pharmacia","y":2000,"k":"acq"},{"c":"glaxowellcome","p":"gsk","y":2000,"k":"merger"},{"c":"skb","p":"gsk","y":2000,"k":"merger"},{"c":"biogenold","p":"biogen","y":2003,"k":"merger"},{"c":"sanofisynthelabo","p":"sanofi","y":2004,"k":"merger"},{"c":"daiichipharma","p":"daiichi","y":2005,"k":"merger"},{"c":"sankyo","p":"daiichi","y":2005,"k":"merger"},{"c":"yamanouchi","p":"astellas","y":2005,"k":"merger"},{"c":"fujisawa","p":"astellas","y":2005,"k":"merger"},{"c":"dainippon","p":"sumitomo","y":2005,"k":"merger"},{"c":"sumitomopharmaold","p":"sumitomo","y":2005,"k":"merger"},{"c":"scheringag","p":"bayer","y":2006,"k":"acq"},{"c":"serono","p":"merckkgaa","y":2007,"k":"acq"},{"c":"medimmune","p":"az","y":2007,"k":"acq"},{"c":"organonold","p":"schering","y":2007,"k":"acq"},{"c":"mitsubishipharma","p":"tanabe","y":2007,"k":"merger"},{"c":"tanabeseiyaku","p":"tanabe","y":2007,"k":"merger"},{"c":"kyowahakko","p":"kyowakirin","y":2008,"k":"merger"},{"c":"kirinpharma","p":"kyowakirin","y":2008,"k":"merger"},{"c":"biovitrum","p":"sobi","y":2010,"k":"merger"},{"c":"swedishorphan","p":"sobi","y":2010,"k":"merger"},{"c":"genzyme","p":"sanofi","y":2011,"k":"acq"},{"c":"kite","p":"gilead","y":2017,"k":"acq"},{"c":"shire","p":"takeda","y":2019,"k":"acq"},{"c":"celgene","p":"bms","y":2019,"k":"acq"},{"c":"allergan","p":"abbvie","y":2020,"k":"acq"},{"c":"mylan","p":"viatris","y":2020,"k":"merger"},{"c":"alexion","p":"az","y":2021,"k":"acq"}]);
+const LIN={"ent":[{"id":"zeneca","start":1993},{"id":"glaxo","start":1977},{"id":"wellcome","start":1977},{"id":"glaxowellcome","start":1995},{"id":"smithkline","start":1977},{"id":"beecham","start":1977},{"id":"skb","start":1989},{"id":"bristolmyers","start":1977},{"id":"squibb","start":1977},{"id":"sanofiold","start":1973},{"id":"synthelabo","start":1970},{"id":"sanofisynthelabo","start":1999},{"id":"hoechst","start":1977},{"id":"rhonepoulenc","start":1977},{"id":"rorer","start":1977},{"id":"rpr","start":1990},{"id":"cibageigy","start":1970},{"id":"sandozag","start":1977},{"id":"daiichipharma","start":1977},{"id":"sankyo","start":1977},{"id":"yamanouchi","start":1977},{"id":"fujisawa","start":1977},{"id":"novoindustri","start":1977},{"id":"nordisk","start":1977},{"id":"kyowahakko","start":1977},{"id":"kirinpharma","start":2007},{"id":"biovitrum","start":2001},{"id":"swedishorphan","start":null},{"id":"mitsubishipharma","start":2001},{"id":"tanabeseiyaku","start":1977},{"id":"dainippon","start":1977},{"id":"sumitomopharmaold","start":1984},{"id":"biogenold","start":1978},{"id":"pharmaciaab","start":1977},{"id":"upjohn","start":1977},{"id":"searle","start":1977},{"id":"mylan","start":1977},{"id":"organonold","start":1977},{"id":"celgene","start":1986},{"id":"allergan","start":2013},{"id":"shire","start":1986},{"id":"alexion","start":1992},{"id":"genzyme","start":1981},{"id":"serono","start":1977},{"id":"scheringag","start":1977},{"id":"kite","start":2009},{"id":"medimmune","start":1988},{"id":"syntex","start":1977}],"ev":[{"y":1982,"k":"rename","from":["smithkline"],"to":"smithkline","name":"SmithKline Beckman","old":"SmithKline Corporation"},{"y":1989,"k":"merge","from":["smithkline","beecham"],"to":"skb","name":"SmithKline Beecham"},{"y":1989,"k":"merge","from":["bristolmyers","squibb"],"to":"bms","name":"Bristol-Myers Squibb"},{"y":1989,"k":"merge","from":["novoindustri","nordisk"],"to":"novo","name":"Novo Nordisk"},{"y":1990,"k":"merge","from":["rhonepoulenc","rorer"],"to":"rpr","name":"Rhône-Poulenc Rorer"},{"y":1994,"k":"acq","from":["syntex"],"to":"roche"},{"y":1995,"k":"merge","from":["glaxo","wellcome"],"to":"glaxowellcome","name":"Glaxo Wellcome"},{"y":1995,"k":"merge","from":["pharmaciaab","upjohn"],"to":"pharmacia","name":"Pharmacia & Upjohn"},{"y":1996,"k":"merge","from":["cibageigy","sandozag"],"to":"novartis","name":"Novartis"},{"y":1999,"k":"merge","from":["astra","zeneca"],"to":"az","name":"AstraZeneca"},{"y":1999,"k":"merge","from":["sanofiold","synthelabo"],"to":"sanofisynthelabo","name":"Sanofi-Synthélabo"},{"y":1999,"k":"merge","from":["hoechst","rpr"],"to":"aventis","name":"Aventis"},{"y":2000,"k":"acq","from":["searle"],"to":"pharmacia"},{"y":2000,"k":"rename","from":["pharmacia"],"to":"pharmacia","name":"Pharmacia","old":"Pharmacia & Upjohn"},{"y":2000,"k":"merge","from":["glaxowellcome","skb"],"to":"gsk","name":"GlaxoSmithKline"},{"y":2003,"k":"merge","from":["biogenold","idec"],"to":"biogen","name":"Biogen Idec"},{"y":2003,"k":"rename","from":["bausch"],"to":"bausch","name":"Valeant Pharmaceuticals International","old":"ICN Pharmaceuticals"},{"y":2004,"k":"merge","from":["sanofisynthelabo","aventis"],"to":"sanofi","name":"Sanofi-Aventis"},{"y":2005,"k":"merge","from":["daiichipharma","sankyo"],"to":"daiichi","name":"Daiichi Sankyo"},{"y":2005,"k":"merge","from":["yamanouchi","fujisawa"],"to":"astellas","name":"Astellas Pharma"},{"y":2005,"k":"merge","from":["dainippon","sumitomopharmaold"],"to":"sumitomo","name":"Sumitomo Dainippon Pharma"},{"y":2006,"k":"acq","from":["scheringag"],"to":"bayer"},{"y":2007,"k":"acq","from":["serono"],"to":"merckkgaa"},{"y":2007,"k":"acq","from":["medimmune"],"to":"az"},{"y":2007,"k":"acq","from":["organonold"],"to":"schering"},{"y":2007,"k":"merge","from":["mitsubishipharma","tanabeseiyaku"],"to":"tanabe","name":"Mitsubishi Tanabe Pharma"},{"y":2008,"k":"merge","from":["kyowahakko","kirinpharma"],"to":"kyowakirin","name":"Kyowa Hakko Kirin"},{"y":2010,"k":"merge","from":["biovitrum","swedishorphan"],"to":"sobi","name":"Swedish Orphan Biovitrum"},{"y":2011,"k":"acq","from":["genzyme"],"to":"sanofi"},{"y":2011,"k":"rename","from":["sanofi"],"to":"sanofi","name":"Sanofi","old":"Sanofi-Aventis"},{"y":2014,"k":"acq","from":["forest"],"to":"allergan"},{"y":2015,"k":"rename","from":["allergan"],"to":"allergan","name":"Allergan plc","old":"Actavis plc"},{"y":2015,"k":"rename","from":["biogen"],"to":"biogen","name":"Biogen","old":"Biogen Idec"},{"y":2017,"k":"acq","from":["kite"],"to":"gilead"},{"y":2018,"k":"rename","from":["bausch"],"to":"bausch","name":"Bausch Health Companies","old":"Valeant Pharmaceuticals International"},{"y":2018,"k":"rename","from":["hypera"],"to":"hypera","name":"Hypera Pharma","old":"Hypermarcas"},{"y":2019,"k":"acq","from":["shire"],"to":"takeda"},{"y":2019,"k":"acq","from":["celgene"],"to":"bms"},{"y":2019,"k":"rename","from":["kyowakirin"],"to":"kyowakirin","name":"Kyowa Kirin","old":"Kyowa Hakko Kirin"},{"y":2020,"k":"acq","from":["allergan"],"to":"abbvie"},{"y":2020,"k":"merge","from":["mylan"],"to":"viatris","name":"Viatris"},{"y":2021,"k":"acq","from":["alexion"],"to":"az"},{"y":2022,"k":"rename","from":["sumitomo"],"to":"sumitomo","name":"Sumitomo Pharma","old":"Sumitomo Dainippon Pharma"},{"y":2022,"k":"rename","from":["zydus"],"to":"zydus","name":"Zydus Lifesciences","old":"Cadila Healthcare"},{"y":2022,"k":"rename","from":["gsk"],"to":"gsk","name":"GSK","old":"GlaxoSmithKline"},{"y":2025,"k":"rename","from":["beone"],"to":"beone","name":"BeOne Medicines","old":"BeiGene"},{"y":2025,"k":"rename","from":["tanabe"],"to":"tanabe","name":"Tanabe Pharma","old":"Mitsubishi Tanabe Pharma"}]};
+// LIN-END
 D.forEach(d=>{d.reg=REG_OF[d.o||d.c];d.key=(d.n+" "+(d.al||"")+" "+d.id).toLowerCase();});
 D.forEach(d=>{if(["daiichi","bi","takeda","bayer","astellas","vertex","biogen","teva","chugai","ucb","otsuka","merckkgaa","csl","sandoz","viatris","grifols","bausch","servier","sun","abbott","menarini","beone","eisai","incyte","stada","sinobio","hengrui","ipsen","jazz","octapharma","argenx","fosun","chiesi","drreddys","pierrefabre","lundbeck","genmab","alnylam","cspc","aurobindo","shanghaipharma","hikma","kyowakirin","biontech","organon","biomarin","unither","cipla","ono","sobi","recordati","tanabe","ferring","amneal","celltrion","neurocrine","shionogi","kelun","zydus","richter","lupin","sumitomo","aspen","exelixis","orion","krka","sarepta","hansoh","grunenthal","moderna","kedrion","santen","leo","biocon","innovent","glenmark","alkem","alkermes","yuhan","mankind","hypera","torrent","almirall","nipponshinyaku","hanmi","eurofarma","intas"].includes(d.id))d.p=1;});
 D.sort((a,b)=>b.v-a.v).forEach((d,i)=>{d.r=i+1;});
@@ -2722,11 +2728,54 @@ tabs.forEach(t=>t.addEventListener("click",()=>show(t.dataset.view)));
 /* ---------- state ---------- */
 let histMem=new Map(),histSnap=null;
 let showAll=false,rollup=false,showOwn=true,showComp=false,histMode=false,yearMax=2026,taFilter=null,query="";
-let yearMode="deal"; // what the time slider filters: "deal" = signing year, "founded" = company founding year, "root" = oldest predecessor
-const FOUND={},ROOTY={};
-D.forEach(d=>{const ys=String((PROF[d.id]&&PROF[d.id].f)||"").match(/\d{4}/g);if(ys){FOUND[d.id]=+ys[0];ROOTY[d.id]=Math.min(...ys.map(Number));}});
-const dealMax=()=>yearMode==="deal"?yearMax:Infinity;
-function inYear(id){if(yearMode==="deal")return true;const x=byId[id];if(!x||x.sup)return true;const y=(yearMode==="root"?ROOTY:FOUND)[id];return y==null||y<=yearMax;}
+let yearMode="deal"; // what the time slider means: "deal" = collaborations signed by the year; "lineage" = companies as they existed that year
+const FOUND={};D.forEach(d=>{const ys=String((PROF[d.id]&&PROF[d.id].f)||"").match(/\d{4}/g);if(ys)FOUND[d.id]=+ys[0];});
+// Lineage: events from LIN (verified mergers, acquisitions, spin-offs, renames) plus the OWN records not already covered.
+const LEV=[...LIN.ev];
+OWN.forEach(o=>{if(o.k==="stake")return;const k=o.k==="spin"?"spin":"acq";
+  if(LEV.some(e=>(k==="spin"?e.to===o.c:e.from.includes(o.c))&&(e.k===k||(k==="acq"&&e.k==="merge"))))return;
+  LEV.push(k==="spin"?{y:o.y,k,from:[o.p],to:o.c}:{y:o.y,k,from:[o.c],to:o.p});});
+const L_START={},L_END={},L_SUCC={},L_REN={};
+LEV.forEach(e=>{if(e.k==="merge"||e.k==="acq"){e.from.forEach(f=>{L_END[f]=e.y;L_SUCC[f]=e.to;});if(e.k==="merge")L_START[e.to]=e.y;}
+  else if(e.k==="spin")L_START[e.to]=e.y;else if(e.k==="rename")(L_REN[e.to]=L_REN[e.to]||[]).push(e);});
+Object.values(L_REN).forEach(l=>l.sort((a,b)=>a.y-b.y));
+LIN.ent.forEach(x=>{if(L_START[x.id]==null&&x.start!=null)L_START[x.id]=x.start;});
+const startOf=id=>L_START[id]!=null?L_START[id]:(FOUND[id]!=null?FOUND[id]:-Infinity);
+const alive=(id,Y)=>startOf(id)<=Y&&!(L_END[id]<=Y);
+function linAt(id,Y){let x=id,g=0;while(x&&!alive(x,Y)&&L_END[x]<=Y&&g++<10)x=L_SUCC[x];return x&&alive(x,Y)?x:null;}
+function nameAt(id,Y){const b=byId[id],l=L_REN[id];if(!l)return b?b.n:id;let n=l[0].old||(b?b.n:id);for(const e of l)if(e.y<=Y)n=e.name;return n;}
+const lin=()=>yearMode==="lineage"&&!histMode;
+const dealMax=()=>yearMax;
+let prevYear=null,ghosts=[],ghostTimer=null;
+function lineageMotion(prevPos,Y){ // place appearing nodes where their predecessors were and queue merge/rename animations
+  if(prevYear==null||prevYear===Y||reduce)return;
+  const fwd=Y>prevYear,lo=Math.min(prevYear,Y),hi=Math.max(prevYear,Y),now=performance.now();
+  const evs=LEV.filter(e=>e.y>lo&&e.y<=hi).sort((a,b)=>fwd?a.y-b.y:b.y-a.y);
+  const place=(id,p)=>{if(!p)return;const n=pos.get(id)||{id,d:byId[id]};n.x=p.x+(Math.random()-.5)*6;n.y=p.y+(Math.random()-.5)*6;n.vx=n.vy=0;pos.set(id,n);};
+  const cen=ids=>{const ps=ids.map(i=>prevPos.get(i)).filter(Boolean);if(!ps.length)return null;return{x:ps.reduce((s,p)=>s+p.x,0)/ps.length,y:ps.reduce((s,p)=>s+p.y,0)/ps.length};};
+  for(const e of evs){
+    const nm=i=>nameAt(i,e.y-1),label=(e.k==="rename"?(e.old||nm(e.to))+" → "+e.name:e.k==="spin"?nameAt(e.from[0],e.y)+" → "+nameAt(e.to,e.y):e.from.map(nm).join(" + ")+" → "+nameAt(e.to,e.y))+" · "+e.y;
+    if(fwd){
+      if(e.k==="merge"){place(e.to,cen(e.from));e.from.forEach(f=>{const p=prevPos.get(f);if(p)ghosts.push({...p,to:e.to,t0:now});});}
+      else if(e.k==="acq"){e.from.forEach(f=>{const p=prevPos.get(f);if(p)ghosts.push({...p,to:e.to,t0:now});});}
+      else if(e.k==="spin")place(e.to,prevPos.get(e.from[0]));
+      else if(e.k==="rename"){const p=prevPos.get(e.to);if(p)ghosts.push({...p,to:e.to,t0:now,textOnly:1});}
+    }else{
+      if(e.k==="merge"||e.k==="acq")e.from.forEach(f=>place(f,prevPos.get(e.to)));
+      else if(e.k==="spin"){const p=prevPos.get(e.to);if(p)ghosts.push({...p,to:e.from[0],t0:now});}
+    }
+    if(prevPos.has(e.to)||e.from.some(f=>prevPos.has(f)))ghosts.push({ban:label,to:fwd?e.to:(e.k==="spin"?e.from[0]:e.to),t0:now});
+  }
+  if(ghosts.length&&!ghostTimer){ghostTimer=d3.timer(()=>{const t=performance.now();ghosts=ghosts.filter(g=>t-g.t0<(g.ban?2600:900));draw();if(!ghosts.length){ghostTimer.stop();ghostTimer=null;}});}
+}
+function drawGhosts(iz){const t=performance.now();
+  for(const g of ghosts){const tgt=nodeMap[g.to];if(!tgt)continue;
+    if(g.ban){const a=Math.min(1,(2600-(t-g.t0))/600);ctx.globalAlpha=Math.max(0,a);ctx.font='600 '+(12*iz)+'px "Instrument Sans", sans-serif';ctx.textBaseline="bottom";
+      ctx.lineWidth=4*iz;ctx.strokeStyle=COL.bg;ctx.strokeText(g.ban,tgt.x,tgt.y-tgt.rad-6*iz);ctx.fillStyle=COL.ink;ctx.fillText(g.ban,tgt.x,tgt.y-tgt.rad-6*iz);continue;}
+    const u=Math.min(1,(t-g.t0)/900),e=u*u*(3-2*u),x=g.x+(tgt.x-g.x)*e,y=g.y+(tgt.y-g.y)*e;ctx.globalAlpha=1-u;
+    if(!g.textOnly){ctx.beginPath();ctx.arc(x,y,Math.max(1,g.rad*(1-.6*e)),0,Math.PI*2);ctx.fillStyle=COL[g.reg]||COL.muted;ctx.fill();}
+    ctx.font='italic 500 '+(10.5*iz)+'px "Instrument Sans", sans-serif';ctx.textBaseline="top";ctx.fillStyle=COL.muted;ctx.fillText(g.lab||"",x,y+(g.rad||4)+3*iz);}
+  ctx.globalAlpha=1;}
 const hiddenRegions=new Set();
 let hover=null,selected=null; // {t:"n",id} or {t:"e",k}
 const matches=x=>!query||x.key.includes(query);
@@ -2769,8 +2818,8 @@ function openSnap(){const s=histSnap;if(!s)return;selected=null;
    s.list.map((r,i)=>'<tr><td>'+(i+1)+'</td><td><button class="linkish" data-node="'+r[0]+'">'+esc(nameOf(r[0]))+'</button>'+(byId[r[0]]&&byId[r[0]].sup?' <span class="muted">后来被收购</span>':'')+'</td><td>$'+r[1].toFixed(1)+'B</td></tr>').join("")+
    '</tbody></table></div><p class="src">Source: '+esc(s.src)+(s.url?' <a href="'+s.url+'" target="_blank" rel="noopener">Open ↗</a>':'')+'</p>',openSnap);}
 function build(){
-  const m=new Map();
-  for(const d of DEALS){if(d.y>dealMax())continue;const a=ep(d.a),b=ep(d.b);if(a===b||!inYear(a)||!inYear(b))continue;const k=pairKey(a,b);
+  const m=new Map(),L=lin(),Y=yearMax;const prevPos=new Map(nodes.map(n=>[n.id,{x:n.x,y:n.y,rad:n.rad,reg:n.reg,lab:n.lab||n.d.n}]));
+  for(const d of DEALS){if(d.y>Y)continue;let a,b;if(L){a=linAt(d.a,Y);b=linAt(d.b,Y);if(!a||!b)continue;}else{a=ep(d.a);b=ep(d.b);}if(a===b)continue;const k=pairKey(a,b);
     if(!m.has(k)){const [p,q]=a<b?[a,b]:[b,a];m.set(k,{k,a:p,b:q,deals:[]});}m.get(k).deals.push(d);}
   edges=[...m.values()];edges.forEach(e=>{e.deals.sort((x,y)=>x.y-y.y);e.active=e.deals.some(d=>d.st==="active");});
   if(histMode){histSnap=snapFor(yearMax);histMem=new Map(histSnap.list);edges=edges.filter(e=>histMem.has(e.a)&&histMem.has(e.b));}else{histSnap=null;histMem=new Map();}
@@ -2779,13 +2828,15 @@ function build(){
   const ids=new Set();
   if(histMode){histMem.forEach((v,id)=>{if(byId[id])ids.add(id);});}
   else{
-  D.forEach(d=>{if(showAll||yearMode!=="deal"||deg[d.id]||d.p)ids.add(d.id);});
+  if(L){D.forEach(d=>{if(alive(d.id,Y))ids.add(d.id);});SUP.forEach(s=>{if(alive(s.id,Y)&&(s.lin||deg[s.id]))ids.add(s.id);});}else{
+  D.forEach(d=>{if(showAll||deg[d.id]||d.p)ids.add(d.id);});
   SUP.forEach(s=>{if(deg[s.id]&&(!rollup||!parentOf[s.id]))ids.add(s.id);});
   if(showOwn&&!rollup)SUP.forEach(s=>{if(ids.has(s.id)&&parentOf[s.id])ids.add(parentOf[s.id].p);});
-  if(yearMode!=="deal")[...ids].forEach(id=>{if(!inYear(id))ids.delete(id);});}
+  }}
   updateSnapNote();
-  owns=showOwn?OWN.filter(o=>ids.has(o.c)&&ids.has(o.p)):[];
-  nodes=[...ids].map(nodeObj);nodes.forEach(n=>n.deg=deg[n.id]||0);
+  owns=showOwn?OWN.filter(o=>ids.has(o.c)&&ids.has(o.p)&&(!L||(o.k==="stake"&&o.y<=Y))):[];
+  if(L)lineageMotion(prevPos,Y);prevYear=L?Y:null;
+  nodes=[...ids].map(nodeObj);nodes.forEach(n=>{n.deg=deg[n.id]||0;n.lab=L?nameAt(n.id,Y):n.d.n;});
   nodeMap=Object.fromEntries(nodes.map(n=>[n.id,n]));
   compEdges=[];if(showComp){const cm=new Map();COMP.forEach(c=>{const a=ep(c.a),b=ep(c.b);if(a===b||!nodeMap[a]||!nodeMap[b])return;const k=pairKey(a,b);if(!cm.has(k))cm.set(k,{k,a:a<b?a:b,b:a<b?b:a,list:[]});cm.get(k).list.push(c);});compEdges=[...cm.values()];}
   const links=[...edges.map(e=>({source:e.a,target:e.b,e})),...owns.map(o=>({source:o.c,target:o.p,o}))];
@@ -2862,14 +2913,15 @@ function draw(){
     const isSel=selected&&selected.t==="n"&&selected.id===n.id,isHov=hover&&hover.t==="n"&&hover.id===n.id;
     const inEdge=(selected&&selected.t==="e"&&edgeMap[selected.k]&&(edgeMap[selected.k].a===n.id||edgeMap[selected.k].b===n.id))||(selected&&selected.t==="c"&&selected.k.split("|").includes(n.id));
     const nbShow=nb&&nb.has(n.id);
-    const base=n.hv!=null?true:(n.d.sup?k>1.7:(!showAll||n.d.p||n.deg>=3||k>1.4||n.d.r<=24));
+    const base=n.hv!=null?true:(n.d.sup?(k>1.7||(n.d.lin&&lin())):(!showAll||n.d.p||n.deg>=3||k>1.4||n.d.r<=24));
     const qShow=query&&matches(n.d);
     if(!(isSel||isHov||inEdge||nbShow||qShow||(base&&!nb&&!(selected&&selected.t==="e"))))continue;
     if(nodeDim(n,nb)<.2&&!(isSel||isHov||qShow||nbShow||inEdge))continue;
     const big=isSel||isHov||inEdge;
     ctx.font=(big?"600 "+(13*iz)+"px ":(n.d.sup?"italic 500 "+(10.5*iz)+"px ":(n.d.p?"600 ":"500 ")+(11*iz)+"px "))+'"Instrument Sans", sans-serif';
     ctx.globalAlpha=1;ctx.lineWidth=3*iz;ctx.strokeStyle=COL.bg;ctx.lineJoin="round";
-    ctx.strokeText(n.d.n,n.x,n.y+n.rad+3*iz);ctx.fillStyle=(big||n.d.p)?COL.ink:COL.muted;ctx.fillText(n.d.n,n.x,n.y+n.rad+3*iz);}
+    ctx.strokeText(n.lab||n.d.n,n.x,n.y+n.rad+3*iz);ctx.fillStyle=(big||n.d.p)?COL.ink:COL.muted;ctx.fillText(n.lab||n.d.n,n.x,n.y+n.rad+3*iz);}
+  if(ghosts.length)drawGhosts(iz);
   ctx.restore();ctx.globalAlpha=1;
 }
 const zoom=d3.zoom().scaleExtent([.3,5]).clickDistance(4).on("zoom",e=>{transform=e.transform;if(e.sourceEvent)userZoomed=true;draw();});
@@ -2895,12 +2947,16 @@ bindToggle("t-roll",()=>rollup,v=>{rollup=v;if(selected&&selected.t==="n"&&v&&by
 bindToggle("t-own",()=>showOwn,v=>showOwn=v);
 const yr=document.getElementById("year"),yrOut=document.getElementById("year-out");
 const yMode=document.getElementById("year-mode");
-const AXIS={deal:{min:+yr.min,aria:"显示截至该年签约的合作"},founded:{min:Math.min(...Object.values(FOUND)),aria:"显示截至该年成立的公司"},root:{min:Math.min(...Object.values(ROOTY)),aria:"显示最早前身截至该年成立的公司"}};
-function showYear(){yrOut.textContent=yr.value+(yearMode==="deal"?"":" · "+nodes.filter(n=>!n.d.sup).length+" 家");}
+const AXIS={deal:{min:+yr.min,aria:"显示截至该年签约的合作"},lineage:{min:1977,aria:"显示该年存在的公司"}};
+function showYear(){yrOut.textContent=yr.value+(yearMode==="deal"?"":" · "+nodes.length+" 家");}
 function setYear(v){yearMax=v;yr.value=v;build();showYear();if(panel.classList.contains("open")&&lastPanel)lastPanel();}
 function setYearMode(m){yearMode=m;yMode.value=m;yr.min=AXIS[m].min;yr.setAttribute("aria-label",AXIS[m].aria);}
-yr.addEventListener("input",()=>setYear(+yr.value));
-yMode.addEventListener("change",()=>{if(yMode.value!=="deal"&&histMode){histMode=false;const th=document.getElementById("t-hist");if(th)th.setAttribute("aria-pressed","false");}setYearMode(yMode.value);setYear(+yr.max);});
+yr.addEventListener("input",()=>{stopPlay();setYear(+yr.value);});
+const playBtn=document.getElementById("year-play");let playT=null;
+function stopPlay(){if(playT){clearInterval(playT);playT=null;playBtn.textContent="▶";playBtn.setAttribute("aria-label","播放时间轴");}}
+playBtn.addEventListener("click",()=>{if(playT){stopPlay();return;}if(+yr.value>=+yr.max)setYear(+yr.min);playBtn.textContent="❚❚";playBtn.setAttribute("aria-label","暂停");
+  playT=setInterval(()=>{if(+yr.value>=+yr.max){stopPlay();return;}setYear(+yr.value+1);},yearMode==="lineage"?900:450);});
+yMode.addEventListener("change",()=>{stopPlay();prevYear=null;if(yMode.value!=="deal"&&histMode){histMode=false;const th=document.getElementById("t-hist");if(th)th.setAttribute("aria-pressed","false");}setYearMode(yMode.value);setYear(+yr.max);});
 const taPill=document.getElementById("ta-pill");
 function setTA(t){taFilter=t;taPill.hidden=!t;document.getElementById("ta-name").textContent=t?"Therapeutic area: "+t:"";draw();}
 document.getElementById("ta-clear").addEventListener("click",()=>setTA(null));
@@ -3072,7 +3128,7 @@ function openNode(id){
     h+='<p class="rank">Supporting node</p><h2>'+esc(x.n)+'</h2><dl class="info">'+
       '<dt>Country</dt><dd>'+esc(COUNTRY[x.c])+(x.o?' <span style="color:var(--muted)">(origin '+esc(COUNTRY[x.o])+')</span>':'')+'</dd>'+
       '<dt>Region</dt><dd><span class="ring" style="color:var('+REG_VAR[x.reg]+')"></span>'+region+'</dd>'+
-      '<dt>Today</dt><dd>'+(po?(po.k==="stake"?"Controlled by ":"Part of ")+'<button class="linkish" data-node="'+po.p+'">'+esc(nameOf(po.p))+'</button>'+(po.k==="stake"?"":" since "+po.y):"Independent")+'</dd></dl>'+
+      '<dt>Today</dt><dd>'+(po?(po.k==="stake"?"Controlled by ":"Part of ")+'<button class="linkish" data-node="'+root(po.p)+'">'+esc(nameOf(root(po.p)))+'</button>'+(po.k==="stake"?"":" since "+po.y)+(root(po.p)!==po.p?" (via "+esc(nameOf(po.p))+")":""):"Independent")+'</dd></dl>'+
       '<p class="note">'+esc(x.t)+'</p>';
   }else{
     h+='<p class="rank">#'+x.r+' by FY2025 Rx revenue</p><h2>'+esc(x.n)+'</h2><dl class="info">'+
@@ -3134,7 +3190,7 @@ function renderResults(){
   res.innerHTML=h;res.hidden=false;resIdx=-1;}
 function chooseResult(i){const it=resItems[i];if(!it)return;res.hidden=true;q.value="";query="";renderRows();q.blur();show("graph");
   if(it.k==="c"){ensureVisible(it.id);openNode(it.id);}
-  else if(it.k==="d"){const d=DEALS.find(x=>x.id===it.id);if(d.y>dealMax()||!inYear(ep(d.a))||!inYear(ep(d.b)))setYear(+yr.max);openDeal(it.id);}
+  else if(it.k==="d"){const d=DEALS.find(x=>x.id===it.id);if(d.y>yearMax||(lin()&&(!linAt(d.a,yearMax)||!linAt(d.b,yearMax))))setYear(+yr.max);openDeal(it.id);}
   else if(it.k==="p"){ensureVisible(it.id);openNode(it.id);const el=document.getElementById("prod-"+it.id+"-"+it.i);if(el){panel.scrollTop=el.offsetTop-12;el.classList.add("flash");}}
   else setTA(it.id);}
 q.addEventListener("input",()=>{query=q.value.trim().toLowerCase();renderResults();renderRows();draw();});

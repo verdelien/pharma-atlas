@@ -13,6 +13,7 @@ make serve      # preview at http://localhost:8000 (index.html = English, zh.htm
 |---|---|---|---|
 | R&D pipelines, "What to watch" | `research/data/<id>.json` (one per company) | `pipeline.js` | `research/build.py` |
 | Verified product revenue / LOE, products for companies that had none | `research/prod/<id>.json` | `prodfix.js` | `research/build_prod.py` |
+| Corporate lineage (mergers, acquisitions, spin-offs, renames since 1977) for the Company lineage time axis | `research/lineage.json` | injected into `index.html` and `zh.html` between `// LIN-BEGIN` and `// LIN-END` | `research/build_lineage.py` |
 | Primer tab text | `primer.js` (hand-written, `en` and `zh` in one file) | — | — |
 | Companies, ranking, deals, ownership, profiles, top products, events, competitors, stock series, historical rankings | inline in `index.html` **and** `zh.html` (`const D`, `SUP`, `OWN`, `DEALS`, `PROF`, `PROD`, `EVENTS`, `COMP`, ...) | — | — |
 
