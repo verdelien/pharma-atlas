@@ -1,0 +1,1192 @@
+{
+ "entities": [
+  {
+   "id": "zeneca",
+   "n": "Zeneca",
+   "c": "UK",
+   "start": 1993,
+   "start_note": "demerged from ICI 1993",
+   "src": "https://en.wikipedia.org/wiki/AstraZeneca"
+  },
+  {
+   "id": "glaxo",
+   "n": "Glaxo",
+   "c": "UK",
+   "start": 1977,
+   "start_note": "existed before 1977 (Joseph Nathan & Co. 1873; Glaxo brand early 1900s)",
+   "src": "https://en.wikipedia.org/wiki/GSK_plc"
+  },
+  {
+   "id": "wellcome",
+   "n": "Wellcome",
+   "c": "UK",
+   "start": 1977,
+   "start_note": "Burroughs Wellcome & Co. founded 1880; Wellcome Foundation from 1924",
+   "src": "https://en.wikipedia.org/wiki/GSK_plc"
+  },
+  {
+   "id": "glaxowellcome",
+   "n": "Glaxo Wellcome",
+   "c": "UK",
+   "start": 1995,
+   "start_note": "formed by Glaxo + Wellcome merger",
+   "src": "https://en.wikipedia.org/wiki/Glaxo_Wellcome"
+  },
+  {
+   "id": "smithkline",
+   "n": "SmithKline Beckman",
+   "c": "US",
+   "start": 1977,
+   "start_note": "Smith, Kline & French founded 1830; named SmithKline Beckman from 1982",
+   "src": "https://en.wikipedia.org/wiki/SmithKline_Beckman"
+  },
+  {
+   "id": "beecham",
+   "n": "Beecham Group",
+   "c": "UK",
+   "start": 1977,
+   "start_note": "founded 1859",
+   "src": "https://en.wikipedia.org/wiki/Beecham_(pharmaceutical_company)"
+  },
+  {
+   "id": "skb",
+   "n": "SmithKline Beecham",
+   "c": "UK",
+   "start": 1989,
+   "start_note": "formed by SmithKline Beckman + Beecham merger",
+   "src": "https://en.wikipedia.org/wiki/SmithKline_Beecham"
+  },
+  {
+   "id": "bristolmyers",
+   "n": "Bristol-Myers",
+   "c": "US",
+   "start": 1977,
+   "start_note": "founded 1887",
+   "src": "https://en.wikipedia.org/wiki/Bristol_Myers_Squibb"
+  },
+  {
+   "id": "squibb",
+   "n": "Squibb",
+   "c": "US",
+   "start": 1977,
+   "start_note": "Squibb Corporation founded 1858",
+   "src": "https://en.wikipedia.org/wiki/Bristol_Myers_Squibb"
+  },
+  {
+   "id": "sanofiold",
+   "n": "Sanofi (1973)",
+   "c": "FR",
+   "start": 1973,
+   "start_note": "founded 15 Feb 1973 (pre-1999 Sanofi)",
+   "src": "https://en.wikipedia.org/wiki/Sanofi"
+  },
+  {
+   "id": "synthelabo",
+   "n": "Synthélabo",
+   "c": "FR",
+   "start": 1970,
+   "start_note": "formed 1970 (Laboratoires Dausse + Robert & Carrière)",
+   "src": "https://en.wikipedia.org/wiki/Synth%C3%A9labo"
+  },
+  {
+   "id": "sanofisynthelabo",
+   "n": "Sanofi-Synthélabo",
+   "c": "FR",
+   "start": 1999,
+   "start_note": "formed by Sanofi + Synthélabo merger",
+   "src": "https://en.wikipedia.org/wiki/Sanofi"
+  },
+  {
+   "id": "hoechst",
+   "n": "Hoechst",
+   "c": "DE",
+   "start": 1977,
+   "start_note": "founded 1863",
+   "src": "https://en.wikipedia.org/wiki/Hoechst_AG"
+  },
+  {
+   "id": "rhonepoulenc",
+   "n": "Rhône-Poulenc",
+   "c": "FR",
+   "start": 1977,
+   "start_note": "founded 1928",
+   "src": "https://en.wikipedia.org/wiki/Rh%C3%B4ne-Poulenc"
+  },
+  {
+   "id": "rorer",
+   "n": "Rorer",
+   "c": "US",
+   "start": 1977,
+   "start_note": "William H. Rorer, Inc. founded 1910 (Rorer Group)",
+   "src": "https://en.wikipedia.org/wiki/William_H._Rorer,_Inc."
+  },
+  {
+   "id": "rpr",
+   "n": "Rhône-Poulenc Rorer",
+   "c": "FR",
+   "start": 1990,
+   "start_note": "formed 1990 by Rhône-Poulenc + Rorer",
+   "src": "https://en.wikipedia.org/wiki/Rh%C3%B4ne-Poulenc"
+  },
+  {
+   "id": "cibageigy",
+   "n": "Ciba-Geigy",
+   "c": "CH",
+   "start": 1970,
+   "start_note": "formed 1970 (CIBA + J. R. Geigy)",
+   "src": "https://en.wikipedia.org/wiki/Novartis"
+  },
+  {
+   "id": "sandozag",
+   "n": "Sandoz AG",
+   "c": "CH",
+   "start": 1977,
+   "start_note": "founded 1886 (Kern & Sandoz)",
+   "src": "https://en.wikipedia.org/wiki/Novartis"
+  },
+  {
+   "id": "daiichipharma",
+   "n": "Daiichi Pharmaceutical",
+   "c": "JP",
+   "start": 1977,
+   "start_note": "founded 1915",
+   "src": "https://daiichisankyo.com/about_us/mission-strength/history"
+  },
+  {
+   "id": "sankyo",
+   "n": "Sankyo",
+   "c": "JP",
+   "start": 1977,
+   "start_note": "founded 1899",
+   "src": "https://daiichisankyo.com/about_us/mission-strength/history"
+  },
+  {
+   "id": "yamanouchi",
+   "n": "Yamanouchi Pharmaceutical",
+   "c": "JP",
+   "start": 1977,
+   "start_note": "founded 1923",
+   "src": "https://astellas.com/en/about/our-history"
+  },
+  {
+   "id": "fujisawa",
+   "n": "Fujisawa Pharmaceutical",
+   "c": "JP",
+   "start": 1977,
+   "start_note": "founded 1894",
+   "src": "https://astellas.com/en/about/our-history"
+  },
+  {
+   "id": "novoindustri",
+   "n": "Novo",
+   "c": "DK",
+   "start": 1977,
+   "start_note": "Novo Terapeutisk Laboratorium, founded 1920s",
+   "src": "https://en.wikipedia.org/wiki/Novo_Nordisk"
+  },
+  {
+   "id": "nordisk",
+   "n": "Nordisk",
+   "c": "DK",
+   "start": 1977,
+   "start_note": "Nordisk Insulin Laboratorium, founded 1924",
+   "src": "https://en.wikipedia.org/wiki/Novo_Nordisk"
+  },
+  {
+   "id": "kyowahakko",
+   "n": "Kyowa Hakko Kogyo",
+   "c": "JP",
+   "start": 1977,
+   "start_note": "established 1 July 1949",
+   "src": "https://kyowakirin.com/overview"
+  },
+  {
+   "id": "kirinpharma",
+   "n": "Kirin Pharma",
+   "c": "JP",
+   "start": 2007,
+   "start_note": "launched July 2007 when Kirin Brewery's pharma division became Kirin Pharma",
+   "src": "https://www.kyowakirin.com/history/index.html"
+  },
+  {
+   "id": "biovitrum",
+   "n": "Biovitrum",
+   "c": "SE",
+   "start": 2001,
+   "start_note": "established 2001 from Pharmacia units",
+   "src": "https://en.wikipedia.org/wiki/Sobi"
+  },
+  {
+   "id": "swedishorphan",
+   "n": "Swedish Orphan International",
+   "c": "SE",
+   "start": null,
+   "start_note": "founding year not sourced; existed by 2004",
+   "src": "https://sobi.com/en/history"
+  },
+  {
+   "id": "mitsubishipharma",
+   "n": "Mitsubishi Pharma",
+   "c": "JP",
+   "start": 2001,
+   "start_note": "formed 2001 (Mitsubishi-Tokyo Pharmaceuticals + Welfide); earlier predecessors not modelled",
+   "src": "https://en.wikipedia.org/wiki/Mitsubishi_Tanabe_Pharma"
+  },
+  {
+   "id": "tanabeseiyaku",
+   "n": "Tanabe Seiyaku",
+   "c": "JP",
+   "start": 1977,
+   "start_note": "founded 1678",
+   "src": "https://en.wikipedia.org/wiki/Mitsubishi_Tanabe_Pharma"
+  },
+  {
+   "id": "dainippon",
+   "n": "Dainippon Pharmaceutical",
+   "c": "JP",
+   "start": 1977,
+   "start_note": "established 1885 per Wikipedia",
+   "src": "https://en.wikipedia.org/wiki/Sumitomo_Pharma"
+  },
+  {
+   "id": "sumitomopharmaold",
+   "n": "Sumitomo Pharmaceuticals",
+   "c": "JP",
+   "start": 1984,
+   "start_note": "incorporated 1984 as Sumitomo Chemical subsidiary",
+   "src": "https://en.wikipedia.org/wiki/Sumitomo_Pharma"
+  },
+  {
+   "id": "biogenold",
+   "n": "Biogen (1978)",
+   "c": "US",
+   "start": 1978,
+   "start_note": "founded 1978 in Geneva",
+   "src": "https://en.wikipedia.org/wiki/Biogen"
+  },
+  {
+   "id": "pharmaciaab",
+   "n": "Pharmacia AB",
+   "c": "SE",
+   "start": 1977,
+   "start_note": "founded 1911",
+   "src": "https://en.wikipedia.org/wiki/Pharmacia"
+  },
+  {
+   "id": "upjohn",
+   "n": "Upjohn",
+   "c": "US",
+   "start": 1977,
+   "start_note": "founded 1886",
+   "src": "https://en.wikipedia.org/wiki/Upjohn"
+  },
+  {
+   "id": "searle",
+   "n": "G. D. Searle",
+   "c": "US",
+   "start": 1977,
+   "start_note": "founded 1888; owned by Monsanto from 1985",
+   "src": "https://en.wikipedia.org/wiki/G._D._Searle_%26_Company"
+  },
+  {
+   "id": "mylan",
+   "n": "Mylan",
+   "c": "US",
+   "start": 1977,
+   "start_note": "founded 1961",
+   "src": "https://en.wikipedia.org/wiki/Viatris"
+  },
+  {
+   "id": "organonold",
+   "n": "Organon (Akzo Nobel)",
+   "c": "NL",
+   "start": 1977,
+   "start_note": "founded 1923",
+   "src": "https://en.wikipedia.org/wiki/Organon_International"
+  },
+  {
+   "id": "celgene",
+   "n": "Celgene",
+   "c": "US",
+   "start": 1986,
+   "start_note": "founded 1986",
+   "src": "https://en.wikipedia.org/wiki/Celgene"
+  },
+  {
+   "id": "allergan",
+   "n": "Allergan",
+   "c": "IE",
+   "start": 2013,
+   "start_note": "formed 16 May 2013 as Actavis plc; renamed Allergan plc 2015",
+   "src": "https://en.wikipedia.org/wiki/Allergan"
+  },
+  {
+   "id": "shire",
+   "n": "Shire",
+   "c": "UK",
+   "start": 1986,
+   "start_note": "founded 1986",
+   "src": "https://en.wikipedia.org/wiki/Shire_plc"
+  },
+  {
+   "id": "alexion",
+   "n": "Alexion",
+   "c": "US",
+   "start": 1992,
+   "start_note": "founded 1992",
+   "src": "https://en.wikipedia.org/wiki/Alexion_Pharmaceuticals"
+  },
+  {
+   "id": "genzyme",
+   "n": "Genzyme",
+   "c": "US",
+   "start": 1981,
+   "start_note": "founded 1981",
+   "src": "https://en.wikipedia.org/wiki/Genzyme"
+  },
+  {
+   "id": "serono",
+   "n": "Serono",
+   "c": "CH",
+   "start": 1977,
+   "start_note": "founded 1906",
+   "src": "https://en.wikipedia.org/wiki/Serono"
+  },
+  {
+   "id": "scheringag",
+   "n": "Schering AG",
+   "c": "DE",
+   "start": 1977,
+   "start_note": "founded 1851",
+   "src": "https://en.wikipedia.org/wiki/Schering_AG"
+  },
+  {
+   "id": "kite",
+   "n": "Kite Pharma",
+   "c": "US",
+   "start": 2009,
+   "start_note": "founded 2009",
+   "src": "https://en.wikipedia.org/wiki/Kite_Pharma"
+  },
+  {
+   "id": "medimmune",
+   "n": "MedImmune",
+   "c": "US",
+   "start": 1988,
+   "start_note": "founded 1988 as Molecular Vaccines",
+   "src": "https://en.wikipedia.org/wiki/MedImmune"
+  },
+  {
+   "id": "syntex",
+   "n": "Syntex",
+   "c": "US",
+   "start": 1977,
+   "start_note": "founded 1944",
+   "src": "https://en.wikipedia.org/wiki/Syntex"
+  }
+ ],
+ "events": [
+  {
+   "y": 1982,
+   "k": "rename",
+   "from": [
+    "smithkline"
+   ],
+   "to": "smithkline",
+   "name": "SmithKline Beckman",
+   "old": "SmithKline Corporation",
+   "src": "https://en.wikipedia.org/wiki/SmithKline_Beckman",
+   "note": "Wikipedia used (company page not reachable/located). Merged with Beckman Instruments and renamed. Pre-1982 name: SmithKline Corporation (renamed from Smith Kline & French in 1973)."
+  },
+  {
+   "y": 1989,
+   "k": "merge",
+   "from": [
+    "smithkline",
+    "beecham"
+   ],
+   "to": "skb",
+   "name": "SmithKline Beecham",
+   "src": "https://en.wikipedia.org/wiki/SmithKline_Beecham",
+   "note": "Wikipedia used (company page not reachable/located)."
+  },
+  {
+   "y": 1989,
+   "k": "merge",
+   "from": [
+    "bristolmyers",
+    "squibb"
+   ],
+   "to": "bms",
+   "name": "Bristol-Myers Squibb",
+   "src": "https://en.wikipedia.org/wiki/Bristol_Myers_Squibb",
+   "note": "Wikipedia used (company page not reachable/located)."
+  },
+  {
+   "y": 1989,
+   "k": "merge",
+   "from": [
+    "novoindustri",
+    "nordisk"
+   ],
+   "to": "novo",
+   "name": "Novo Nordisk",
+   "src": "https://en.wikipedia.org/wiki/Novo_Nordisk",
+   "note": "Wikipedia used (company page not reachable/located)."
+  },
+  {
+   "y": 1990,
+   "k": "merge",
+   "from": [
+    "rhonepoulenc",
+    "rorer"
+   ],
+   "to": "rpr",
+   "name": "Rhône-Poulenc Rorer",
+   "src": "https://en.wikipedia.org/wiki/Rh%C3%B4ne-Poulenc",
+   "note": "Wikipedia used (company page not reachable/located). Rhône-Poulenc SA remained parent of RPR."
+  },
+  {
+   "y": 1994,
+   "k": "acq",
+   "from": [
+    "syntex"
+   ],
+   "to": "roche",
+   "src": "https://en.wikipedia.org/wiki/Syntex",
+   "note": "Wikipedia used (company page not reachable/located). Agreed May 1994."
+  },
+  {
+   "y": 1995,
+   "k": "merge",
+   "from": [
+    "glaxo",
+    "wellcome"
+   ],
+   "to": "glaxowellcome",
+   "name": "Glaxo Wellcome",
+   "src": "https://en.wikipedia.org/wiki/Glaxo_Wellcome",
+   "note": "Wikipedia used (company page not reachable/located)."
+  },
+  {
+   "y": 1995,
+   "k": "merge",
+   "from": [
+    "pharmaciaab",
+    "upjohn"
+   ],
+   "to": "pharmacia",
+   "name": "Pharmacia & Upjohn",
+   "src": "https://en.wikipedia.org/wiki/Pharmacia",
+   "note": "Wikipedia used (company page not reachable/located)."
+  },
+  {
+   "y": 1996,
+   "k": "merge",
+   "from": [
+    "cibageigy",
+    "sandozag"
+   ],
+   "to": "novartis",
+   "name": "Novartis",
+   "src": "https://en.wikipedia.org/wiki/Novartis",
+   "note": "Wikipedia used (company page not reachable/located). Founded 20 Dec 1996."
+  },
+  {
+   "y": 1999,
+   "k": "merge",
+   "from": [
+    "astra",
+    "zeneca"
+   ],
+   "to": "az",
+   "name": "AstraZeneca",
+   "src": "https://en.wikipedia.org/wiki/AstraZeneca",
+   "note": "Wikipedia used (company page not reachable/located). 6 April 1999."
+  },
+  {
+   "y": 1999,
+   "k": "merge",
+   "from": [
+    "sanofiold",
+    "synthelabo"
+   ],
+   "to": "sanofisynthelabo",
+   "name": "Sanofi-Synthélabo",
+   "src": "https://en.wikipedia.org/wiki/Sanofi",
+   "note": "Wikipedia used (company page not reachable/located)."
+  },
+  {
+   "y": 1999,
+   "k": "merge",
+   "from": [
+    "hoechst",
+    "rpr"
+   ],
+   "to": "aventis",
+   "name": "Aventis",
+   "src": "https://en.wikipedia.org/wiki/Rh%C3%B4ne-Poulenc",
+   "note": "Wikipedia used (company page not reachable/located)."
+  },
+  {
+   "y": 2000,
+   "k": "acq",
+   "from": [
+    "searle"
+   ],
+   "to": "pharmacia",
+   "src": "https://en.wikipedia.org/wiki/Pharmacia_%26_Upjohn",
+   "note": "Wikipedia used (company page not reachable/located). Pharmacia & Upjohn merged with Monsanto (Searle's parent since 1985) and kept the pharma division Searle."
+  },
+  {
+   "y": 2000,
+   "k": "rename",
+   "from": [
+    "pharmacia"
+   ],
+   "to": "pharmacia",
+   "name": "Pharmacia",
+   "old": "Pharmacia & Upjohn",
+   "src": "https://en.wikipedia.org/wiki/Pharmacia_%26_Upjohn",
+   "note": "Wikipedia used (company page not reachable/located). Renamed after the Monsanto merger."
+  },
+  {
+   "y": 2000,
+   "k": "merge",
+   "from": [
+    "glaxowellcome",
+    "skb"
+   ],
+   "to": "gsk",
+   "name": "GlaxoSmithKline",
+   "src": "https://en.wikipedia.org/wiki/GSK_plc",
+   "note": "Wikipedia used (company page not reachable/located). Founded 27 Dec 2000."
+  },
+  {
+   "y": 2003,
+   "k": "merge",
+   "from": [
+    "biogenold",
+    "idec"
+   ],
+   "to": "biogen",
+   "name": "Biogen Idec",
+   "src": "https://en.wikipedia.org/wiki/Biogen",
+   "note": "Wikipedia used (company page not reachable/located)."
+  },
+  {
+   "y": 2003,
+   "k": "rename",
+   "from": [
+    "bausch"
+   ],
+   "to": "bausch",
+   "name": "Valeant Pharmaceuticals International",
+   "old": "ICN Pharmaceuticals",
+   "src": "https://www.latimes.com/archives/la-xpm-2003-nov-12-fi-icn12-story.html",
+   "note": "Name unveiled Nov 2003. Legal continuity caveat: in 2010 Valeant merged with Biovail (Biovail the legal survivor, renamed Valeant)."
+  },
+  {
+   "y": 2004,
+   "k": "merge",
+   "from": [
+    "sanofisynthelabo",
+    "aventis"
+   ],
+   "to": "sanofi",
+   "name": "Sanofi-Aventis",
+   "src": "https://en.wikipedia.org/wiki/Sanofi",
+   "note": "Wikipedia used (company page not reachable/located)."
+  },
+  {
+   "y": 2005,
+   "k": "merge",
+   "from": [
+    "daiichipharma",
+    "sankyo"
+   ],
+   "to": "daiichi",
+   "name": "Daiichi Sankyo",
+   "src": "https://daiichisankyo.com/about_us/mission-strength/history",
+   "note": "Established Sept 2005 as joint holding company of Sankyo and Daiichi Pharmaceutical."
+  },
+  {
+   "y": 2005,
+   "k": "merge",
+   "from": [
+    "yamanouchi",
+    "fujisawa"
+   ],
+   "to": "astellas",
+   "name": "Astellas Pharma",
+   "src": "https://astellas.com/en/about/our-history",
+   "note": "April 2005."
+  },
+  {
+   "y": 2005,
+   "k": "merge",
+   "from": [
+    "dainippon",
+    "sumitomopharmaold"
+   ],
+   "to": "sumitomo",
+   "name": "Sumitomo Dainippon Pharma",
+   "src": "https://www.sumitomo-pharma.com/profile/history",
+   "note": "1 Oct 2005. Company history uses 'Sumitomo Dainippon Pharma'; Wikipedia gives the 2005 name as 'Dainippon Sumitomo Pharma'."
+  },
+  {
+   "y": 2006,
+   "k": "acq",
+   "from": [
+    "scheringag"
+   ],
+   "to": "bayer",
+   "src": "https://thepharmaletter.com/bayer-completes-schering-ag-takeover",
+   "note": "Takeover completed July 2006."
+  },
+  {
+   "y": 2007,
+   "k": "acq",
+   "from": [
+    "serono"
+   ],
+   "to": "merckkgaa",
+   "src": "https://pharmtech.com/view/merck-kgaa-launches-merck-serono-sa-and-plans-divest-generics-business",
+   "note": "Majority stake deal closed Jan 2007 (agreed 2006)."
+  },
+  {
+   "y": 2007,
+   "k": "acq",
+   "from": [
+    "medimmune"
+   ],
+   "to": "az",
+   "src": "https://en.wikipedia.org/wiki/MedImmune",
+   "note": "Wikipedia used (company page not reachable/located)."
+  },
+  {
+   "y": 2007,
+   "k": "acq",
+   "from": [
+    "organonold"
+   ],
+   "to": "schering",
+   "src": "https://en.wikipedia.org/wiki/Schering-Plough",
+   "note": "Wikipedia used (company page not reachable/located). Organon BioSciences bought from Akzo Nobel (agreed March 2007, completed Nov 2007)."
+  },
+  {
+   "y": 2007,
+   "k": "merge",
+   "from": [
+    "mitsubishipharma",
+    "tanabeseiyaku"
+   ],
+   "to": "tanabe",
+   "name": "Mitsubishi Tanabe Pharma",
+   "src": "https://en.wikipedia.org/wiki/Mitsubishi_Tanabe_Pharma",
+   "note": "Wikipedia used (company page not reachable/located). 1 Oct 2007."
+  },
+  {
+   "y": 2008,
+   "k": "merge",
+   "from": [
+    "kyowahakko",
+    "kirinpharma"
+   ],
+   "to": "kyowakirin",
+   "name": "Kyowa Hakko Kirin",
+   "src": "https://www.kyowakirin.com/history/index.html",
+   "note": "1 Oct 2008; legally Kyowa Hakko Kogyo was renamed after merging Kirin Pharma (kyowakirin.com/overview)."
+  },
+  {
+   "y": 2010,
+   "k": "merge",
+   "from": [
+    "biovitrum",
+    "swedishorphan"
+   ],
+   "to": "sobi",
+   "name": "Swedish Orphan Biovitrum",
+   "src": "https://sobi.com/en/history",
+   "note": "Biovitrum acquired Swedish Orphan International (completed 14 Jan 2010), forming Swedish Orphan Biovitrum."
+  },
+  {
+   "y": 2011,
+   "k": "acq",
+   "from": [
+    "genzyme"
+   ],
+   "to": "sanofi",
+   "src": "https://news.bloomberglaw.com/pharma-and-life-sciences/sanofi-aventis-completes-acquisition-of-genzyme",
+   "note": "Completed 8 April 2011."
+  },
+  {
+   "y": 2011,
+   "k": "rename",
+   "from": [
+    "sanofi"
+   ],
+   "to": "sanofi",
+   "name": "Sanofi",
+   "old": "Sanofi-Aventis",
+   "src": "https://filecache.mediaroom.com/mr5mr_sanofi/170574/download/Name%20change_External%20Q%20and%20A%20FINAL%206%209%2011.pdf",
+   "note": "6 May 2011."
+  },
+  {
+   "y": 2014,
+   "k": "acq",
+   "from": [
+    "forest"
+   ],
+   "to": "allergan",
+   "src": "https://en.wikipedia.org/wiki/Forest_Laboratories",
+   "note": "Wikipedia used (company page not reachable/located). Acquired by Actavis plc on 1 July 2014."
+  },
+  {
+   "y": 2015,
+   "k": "rename",
+   "from": [
+    "allergan"
+   ],
+   "to": "allergan",
+   "name": "Allergan plc",
+   "old": "Actavis plc",
+   "src": "https://en.wikipedia.org/wiki/Allergan",
+   "note": "Wikipedia used (company page not reachable/located). Actavis acquired Allergan, Inc. and took the Allergan name (2015)."
+  },
+  {
+   "y": 2015,
+   "k": "rename",
+   "from": [
+    "biogen"
+   ],
+   "to": "biogen",
+   "name": "Biogen",
+   "old": "Biogen Idec",
+   "src": "https://en.wikipedia.org/wiki/Biogen",
+   "note": "Wikipedia used (company page not reachable/located). 'Formerly Biogen Idec Inc. (2003–2015)'; Biogen IR release returned 403."
+  },
+  {
+   "y": 2017,
+   "k": "acq",
+   "from": [
+    "kite"
+   ],
+   "to": "gilead",
+   "src": "https://www.gilead.com/news/news-details/2017/gilead-sciences-completes-acquisition-of-kite-pharma-inc",
+   "note": "Completed 3 Oct 2017."
+  },
+  {
+   "y": 2018,
+   "k": "rename",
+   "from": [
+    "bausch"
+   ],
+   "to": "bausch",
+   "name": "Bausch Health Companies",
+   "old": "Valeant Pharmaceuticals International",
+   "src": "https://ir.bauschhealth.com/news-releases/archive/2018/07-13-2018",
+   "note": "13 July 2018."
+  },
+  {
+   "y": 2018,
+   "k": "rename",
+   "from": [
+    "hypera"
+   ],
+   "to": "hypera",
+   "name": "Hypera Pharma",
+   "old": "Hypermarcas",
+   "src": "https://g1.globo.com/economia/midia-e-marketing/noticia/hypermarcas-passa-a-se-chamar-hypera-pharma.ghtml",
+   "note": "Shareholders approved Feb 2018 (legal name Hypera S.A.)."
+  },
+  {
+   "y": 2019,
+   "k": "acq",
+   "from": [
+    "shire"
+   ],
+   "to": "takeda",
+   "src": "https://takeda.com/newsroom/newsreleases/2019/takeda-completes-acquisition-of-shire-becoming-a-global-values-based-rd-driven-biopharmaceutical-leader",
+   "note": "Completed 8 Jan 2019."
+  },
+  {
+   "y": 2019,
+   "k": "acq",
+   "from": [
+    "celgene"
+   ],
+   "to": "bms",
+   "src": "https://en.wikipedia.org/wiki/Celgene",
+   "note": "Wikipedia used (company page not reachable/located). Completed Nov 2019."
+  },
+  {
+   "y": 2019,
+   "k": "rename",
+   "from": [
+    "kyowakirin"
+   ],
+   "to": "kyowakirin",
+   "name": "Kyowa Kirin",
+   "old": "Kyowa Hakko Kirin",
+   "src": "https://kyowakirin.com/overview",
+   "note": "1 July 2019."
+  },
+  {
+   "y": 2020,
+   "k": "acq",
+   "from": [
+    "allergan"
+   ],
+   "to": "abbvie",
+   "src": "https://en.wikipedia.org/wiki/Allergan",
+   "note": "Wikipedia used (company page not reachable/located). Completed 8 May 2020."
+  },
+  {
+   "y": 2020,
+   "k": "merge",
+   "from": [
+    "mylan"
+   ],
+   "to": "viatris",
+   "name": "Viatris",
+   "src": "https://en.wikipedia.org/wiki/Viatris",
+   "note": "Wikipedia used (company page not reachable/located). Mylan combined with Pfizer's Upjohn division (Pfizer continues), 16 Nov 2020."
+  },
+  {
+   "y": 2021,
+   "k": "acq",
+   "from": [
+    "alexion"
+   ],
+   "to": "az",
+   "src": "https://en.wikipedia.org/wiki/Alexion_Pharmaceuticals",
+   "note": "Wikipedia used (company page not reachable/located). July 2021; AZ release page blocked to bots."
+  },
+  {
+   "y": 2022,
+   "k": "rename",
+   "from": [
+    "sumitomo"
+   ],
+   "to": "sumitomo",
+   "name": "Sumitomo Pharma",
+   "old": "Sumitomo Dainippon Pharma",
+   "src": "https://www.sumitomo-pharma.com/news/20220401-1.html",
+   "note": "1 April 2022."
+  },
+  {
+   "y": 2022,
+   "k": "rename",
+   "from": [
+    "zydus"
+   ],
+   "to": "zydus",
+   "name": "Zydus Lifesciences",
+   "old": "Cadila Healthcare",
+   "src": "https://zyduslife.com/public/pdf/pressrelease/Cadila_Healthcare_Limited_is_now_Zydus_Lifesciences_Limited.pdf",
+   "note": "Announced 24 Feb 2022."
+  },
+  {
+   "y": 2022,
+   "k": "rename",
+   "from": [
+    "gsk"
+   ],
+   "to": "gsk",
+   "name": "GSK",
+   "old": "GlaxoSmithKline",
+   "src": "https://www.londonstockexchange.com/en/news/article/GSK/change-of-name-to-gsk-plc/15454280",
+   "note": "RNS 16 May 2022."
+  },
+  {
+   "y": 2025,
+   "k": "rename",
+   "from": [
+    "beone"
+   ],
+   "to": "beone",
+   "name": "BeOne Medicines",
+   "old": "BeiGene",
+   "src": "https://s-ge.com/invest/en/articles/news/beone-medicines-launches-following-redomiciliation-switzerland-marking-new-chapter",
+   "note": "Republished company release: name effective with Swiss redomiciliation (2025)."
+  },
+  {
+   "y": 2025,
+   "k": "rename",
+   "from": [
+    "tanabe"
+   ],
+   "to": "tanabe",
+   "name": "Tanabe Pharma",
+   "old": "Mitsubishi Tanabe Pharma",
+   "src": "https://us.tanabe-pharma.com/news-and-media/press-releases/2025/mitsubishi-tanabe-pharma-america-is-now-tanabe-pharma-america",
+   "note": "Effective 1 Dec 2025 after Bain Capital acquisition."
+  }
+ ],
+ "verified_existing": [
+  {
+   "c": "genentech",
+   "p": "roche",
+   "y": 2009,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Genentech",
+   "note": "Wikipedia: March 2009."
+  },
+  {
+   "c": "idec",
+   "p": "biogen",
+   "y": 2003,
+   "k": "merger",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Biogen",
+   "note": "Wikipedia; modelled as merge [biogenold, idec] -> biogen (Biogen Idec)."
+  },
+  {
+   "c": "immunex",
+   "p": "amgen",
+   "y": 2002,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://amgen.com/newsroom/press-releases/2002/07/amgen-completes-acquisition-of-immunex",
+   "note": "Completed 16 July 2002."
+  },
+  {
+   "c": "wyeth",
+   "p": "pfizer",
+   "y": 2009,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Pfizer",
+   "note": "Wikipedia: 15 Oct 2009."
+  },
+  {
+   "c": "warnerlambert",
+   "p": "pfizer",
+   "y": 2000,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Pfizer",
+   "note": "Wikipedia: June 2000."
+  },
+  {
+   "c": "pharmacia",
+   "p": "pfizer",
+   "y": 2003,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Pharmacia_%26_Upjohn",
+   "note": "Wikipedia: agreed July 2002, finalized April 2003."
+  },
+  {
+   "c": "schering",
+   "p": "merck",
+   "y": 2009,
+   "k": "merger",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Merck_%26_Co.",
+   "note": "Wikipedia: Nov 2009, structured as reverse merger."
+  },
+  {
+   "c": "centocor",
+   "p": "jnj",
+   "y": 1999,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Centocor",
+   "note": "Wikipedia."
+  },
+  {
+   "c": "astra",
+   "p": "az",
+   "y": 1999,
+   "k": "merger",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/AstraZeneca",
+   "note": "Wikipedia."
+  },
+  {
+   "c": "medarex",
+   "p": "bms",
+   "y": 2009,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Bristol_Myers_Squibb",
+   "note": "Wikipedia: Aug 2009."
+  },
+  {
+   "c": "amylin",
+   "p": "az",
+   "y": 2014,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Amylin_Pharmaceuticals",
+   "note": "Wikipedia: Amylin bought by BMS 2012 (diabetes JV with AZ); AZ bought BMS's share (announced Dec 2013), Amylin defunct 2014. AZ completion release (3 Feb 2014) blocked to bots."
+  },
+  {
+   "c": "pharmacyclics",
+   "p": "abbvie",
+   "y": 2015,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/AbbVie",
+   "note": "Wikipedia: May 2015."
+  },
+  {
+   "c": "forest",
+   "p": "abbvie",
+   "y": 2020,
+   "k": "acq",
+   "ok": false,
+   "correct_y": 2014,
+   "src": "https://en.wikipedia.org/wiki/Forest_Laboratories",
+   "note": "Wrong parent/year: Forest was acquired by Actavis plc on 1 July 2014; Actavis renamed Allergan plc 2015; AbbVie acquired Allergan 2020. See events forest->allergan 2014 and allergan->abbvie 2020."
+  },
+  {
+   "c": "millennium",
+   "p": "takeda",
+   "y": 2008,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Takeda_Pharmaceutical",
+   "note": "Wikipedia: April 2008."
+  },
+  {
+   "c": "medivation",
+   "p": "pfizer",
+   "y": 2016,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Pfizer",
+   "note": "Wikipedia: Sept 2016."
+  },
+  {
+   "c": "seagen",
+   "p": "pfizer",
+   "y": 2023,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Pfizer",
+   "note": "Wikipedia: Dec 2023."
+  },
+  {
+   "c": "tmc",
+   "p": "novartis",
+   "y": 2020,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://www.novartis.com/news/media-releases/novartis-successfully-completes-acquisition-medicines-company-adding-potentially-first-class-investigational-cholesterol-lowering-therapy-inclisiran",
+   "note": "Completed 6 Jan 2020."
+  },
+  {
+   "c": "onyx",
+   "p": "amgen",
+   "y": 2013,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Onyx_Pharmaceuticals",
+   "note": "Wikipedia: defunct 1 Oct 2013."
+  },
+  {
+   "c": "emisphere",
+   "p": "novo",
+   "y": 2020,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Novo_Nordisk",
+   "note": "Wikipedia cites BioSpace 'Novo Nordisk Completes Acquisition of Emisphere' 8 Dec 2020."
+  },
+  {
+   "c": "imclone",
+   "p": "lilly",
+   "y": 2008,
+   "k": "acq",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/ImClone_Systems",
+   "note": "Wikipedia: 24 Nov 2008."
+  },
+  {
+   "c": "aventis",
+   "p": "sanofi",
+   "y": 2004,
+   "k": "merger",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Sanofi",
+   "note": "Wikipedia."
+  },
+  {
+   "c": "sandoz",
+   "p": "novartis",
+   "y": 2023,
+   "k": "spin",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://www.novartis.com/news/media-releases/novartis-executes-sandoz-spin-completing-strategic-transformation-leading-focused-innovative-medicines-company",
+   "note": "4 Oct 2023."
+  },
+  {
+   "c": "organon",
+   "p": "merck",
+   "y": 2021,
+   "k": "spin",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Merck_%26_Co.",
+   "note": "Wikipedia: completed June 2021 (Organon public 3 June 2021)."
+  },
+  {
+   "c": "abbvie",
+   "p": "abbott",
+   "y": 2013,
+   "k": "spin",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/AbbVie",
+   "note": "Wikipedia: formed 2012, public company Jan 2013."
+  },
+  {
+   "c": "viatris",
+   "p": "pfizer",
+   "y": 2020,
+   "k": "merge",
+   "ok": true,
+   "correct_y": null,
+   "src": "https://en.wikipedia.org/wiki/Viatris",
+   "note": "Wikipedia: Mylan + Pfizer's Upjohn, 16 Nov 2020."
+  }
+ ],
+ "gaps": [
+  "Otsuka: Otsuka Holdings was established 8 July 2008 as a new holding company over Otsuka Pharmaceutical (otsuka.com) - not a rename, so skipped.",
+  "Swedish Orphan International founding year not sourced (start=null).",
+  "Mitsubishi Pharma predecessors before 2001 (Mitsubishi-Tokyo Pharmaceuticals, Welfide/Yoshitomi/Green Cross) not modelled.",
+  "Novo/Nordisk, Glaxo, SmithKline etc. given start=1977 (existed earlier); exact founding years only in start_note.",
+  "Wikipedia used for many dates (flagged in note): company pages for AZ, GSK, Sanofi, Merck, Pfizer, Biogen, Viatris, BMS history blocked (403/404/bot wall).",
+  "Valeant/Bausch legal continuity: 2010 Biovail-Valeant merger (Biovail legal survivor) not modelled; treated as rename chain ICN->Valeant->Bausch.",
+  "Hoechst/Rhône-Poulenc earlier pharma mergers (e.g., Marion Merrell Dow into Hoechst 1995) and Monsanto's 1985 Searle purchase not modelled.",
+  "Organon & Co.: Wikipedia infobox mentions a 2026 Sun Pharma purchase (US$11.75bn) - not verified, not included.",
+  "Upjohn 2020 (Pfizer division) not a separate node; Viatris event lists only Mylan in 'from'.",
+  "SmithKline 1977 name (SmithKline Corporation) not sourced; old name given per Wikipedia text as 'Smith Kline & French'."
+ ],
+ "sources_note": "Company history pages first; Wikipedia used where company pages were unavailable (see each event's src)."
+}

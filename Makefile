@@ -5,9 +5,10 @@
 
 all: build check audit
 
-build:            ## research/data -> pipeline.js, research/prod -> prodfix.js
+build:            ## research/data -> pipeline.js, research/prod -> prodfix.js, research/lineage.json -> both pages
 	python3 research/build.py
 	python3 research/build_prod.py
+	python3 research/build_lineage.py
 
 check:            ## schema check of research/data/*.json (no network)
 	python3 research/check.py --offline > /dev/null
