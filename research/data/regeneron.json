@@ -66,7 +66,11 @@
       "phase": "3",
       "ta": "Cardiovascular",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 ROXI-INCLINE AF stroke-prevention trial NCT07430956 (ClinicalTrials.gov estimate)",
+        "zh": null,
+        "when": "2029-03"
+      },
       "src": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/regn-20260930.htm"
     },
     {
@@ -84,7 +88,11 @@
       "phase": "3",
       "ta": "Immunology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 cat-allergy conjunctivitis trial NCT07675811 (ClinicalTrials.gov estimate)",
+        "zh": null,
+        "when": "2029-05"
+      },
       "src": "https://www.regeneron.com/science/investigational-pipeline"
     },
     {
@@ -102,7 +110,11 @@
       "phase": "3",
       "ta": "Rare disease",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Intellia's Phase 3 MAGNITUDE ATTR-CM trial NCT06128629 (ClinicalTrials.gov estimate)",
+        "zh": null,
+        "when": "2027-12"
+      },
       "src": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/regn-20260930.htm"
     },
     {
@@ -120,7 +132,11 @@
       "phase": "3",
       "ta": "Metabolic",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 RISE-1 obesity trial NCT07896265 (ClinicalTrials.gov estimate)",
+        "zh": null,
+        "when": "2028-12"
+      },
       "src": "https://clinicaltrials.gov/study/NCT07896265"
     },
     {
@@ -138,7 +154,11 @@
       "phase": "3",
       "ta": "Metabolic",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 MASLD trial NCT07854782 (ClinicalTrials.gov estimate)",
+        "zh": null,
+        "when": "2029-03"
+      },
       "src": "https://clinicaltrials.gov/study/NCT07854782"
     },
     {
@@ -270,6 +290,26 @@
     [
       "Circulation abstract (Regeneron): REGN7544 developed using VelocImmune",
       "https://doi.org/10.1161/circ.152.suppl_3.4365558"
+    ],
+    [
+      "ClinicalTrials.gov NCT07430956 (amrecibart: primary completion estimate 2029-03)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07430956"
+    ],
+    [
+      "ClinicalTrials.gov NCT07675811 (freneslerbart / mevonlerbart: primary completion estimate 2029-05)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07675811"
+    ],
+    [
+      "ClinicalTrials.gov NCT06128629 (nexiguran ziclumeran: primary completion estimate 2027-12)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06128629"
+    ],
+    [
+      "ClinicalTrials.gov NCT07896265 (olatorepatide: primary completion estimate 2028-12)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07896265"
+    ],
+    [
+      "ClinicalTrials.gov NCT07854782 (ALN-CIDEB: primary completion estimate 2029-03)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07854782"
     ]
   ],
   "gaps": [

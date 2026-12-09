@@ -81,7 +81,11 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of US Phase 1/2 DSP-1083 Parkinson's trial NCT06753331 (ClinicalTrials.gov estimate)",
+        "zh": null,
+        "when": "2030-12"
+      },
       "src": "https://www.sumitomo-pharma.com/rd/pipeline_new-medicine/pipeline.html"
     },
     {
@@ -117,7 +121,11 @@
       "phase": "2",
       "ta": "Ophthalmology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 1/2 DSP-3077 retinitis pigmentosa trial NCT06891885 (ClinicalTrials.gov estimate)",
+        "zh": null,
+        "when": "2028-10"
+      },
       "src": "https://www.sumitomo-pharma.com/rd/pipeline_new-medicine/pipeline.html"
     },
     {
@@ -243,6 +251,14 @@
     [
       "FY2013 supplementary data: lurasidone origin in-house, May 8, 2014",
       "https://www.sumitomo-pharma.com/ir/library/financial_results_summary/assets/pdf/ebr20140508_4.pdf"
+    ],
+    [
+      "ClinicalTrials.gov NCT06753331 (raguneprocel (US): primary completion estimate 2030-12)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06753331"
+    ],
+    [
+      "ClinicalTrials.gov NCT06891885 (DSP-3077: primary completion estimate 2028-10)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06891885"
     ]
   ],
   "gaps": [

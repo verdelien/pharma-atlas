@@ -40,7 +40,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of HLX22 Phase 3 gastric/GEJ cancer trial NCT06532006 (ClinicalTrials.gov estimate)",
+        "zh": null,
+        "when": "2027-06"
+      },
       "src": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505529.PDF"
     },
     {
@@ -76,7 +80,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of global HLX43 Phase 2/3 squamous NSCLC trial NCT07459751 (ClinicalTrials.gov estimate)",
+        "zh": null,
+        "when": "2030-01"
+      },
       "src": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505529.PDF"
     },
     {
@@ -94,7 +102,11 @@
       "phase": "2",
       "ta": "Immunology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of FXS6837 Phase 2 IgA nephropathy trial NCT07502638 (ClinicalTrials.gov estimate)",
+        "zh": null,
+        "when": "2027-09"
+      },
       "src": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505529.PDF"
     },
     {
@@ -112,7 +124,11 @@
       "phase": "2",
       "ta": "Respiratory",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of XH-S004 Phase 2 bronchiectasis trial NCT06981091 (ClinicalTrials.gov estimate)",
+        "zh": null,
+        "when": "2027-01"
+      },
       "src": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505529.PDF"
     },
     {
@@ -214,6 +230,22 @@
     [
       "XH-S003 independently developed, March 13, 2025",
       "https://fosunpharma.com/en/content/details37_16143.html"
+    ],
+    [
+      "ClinicalTrials.gov NCT06532006 (HLX22: primary completion estimate 2027-06)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06532006"
+    ],
+    [
+      "ClinicalTrials.gov NCT07459751 (HLX43: primary completion estimate 2030-01)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07459751"
+    ],
+    [
+      "ClinicalTrials.gov NCT07502638 (FXS6837: primary completion estimate 2027-09)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07502638"
+    ],
+    [
+      "ClinicalTrials.gov NCT06981091 (FXS7553: primary completion estimate 2027-01)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06981091"
     ]
   ],
   "gaps": [

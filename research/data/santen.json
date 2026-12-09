@@ -188,7 +188,11 @@
       "phase": "2",
       "ta": "Ophthalmology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Cloudbreak (licensor) Phase 3 CBT-001 pterygium trial NCT05456425 (ClinicalTrials.gov estimate)",
+        "zh": null,
+        "when": "2026-12"
+      },
       "src": "https://www.santen.com/content/dam/santen/global/pdf/en/business/pipeline.pdf"
     }
   ],
@@ -224,6 +228,10 @@
     [
       "Diquafosol target, historical company R&D presentation November 2005",
       "https://www.santen.com/content/dam/santen/global/pdf/en/ir/document/200603/mtg2006_2q_03.pdf"
+    ],
+    [
+      "ClinicalTrials.gov NCT05456425 (nintedanib: primary completion estimate 2026-12)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05456425"
     ]
   ],
   "gaps": [
