@@ -18,7 +18,7 @@
       },
       "phase": "reg",
       "ta": "Respiratory",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "FDA decision, April 26",
         "zh": "FDA决定,4月26日",
@@ -62,7 +62,7 @@
       },
       "phase": null,
       "ta": "Other",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm"
     },
@@ -80,7 +80,7 @@
       },
       "phase": null,
       "ta": "Other",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/press-releases/2026/uthymokidney-extend-study-press-release-20-nov-2026.pdf"
     },
@@ -98,7 +98,7 @@
       },
       "phase": null,
       "ta": "Cardiovascular",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.sec.gov/Archives/edgar/data/1082554/000108255426000035/uthr-20260930.htm"
     }
@@ -145,6 +145,18 @@
     [
       "United Therapeutics EXTEND first-transplant release, Nov 20, 2026",
       "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/press-releases/2026/uthymokidney-extend-study-press-release-20-nov-2026.pdf"
+    ],
+    [
+      "United Therapeutics Aug 2023 corporate presentation (TETON studies from UT-sponsored work)",
+      "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/events-and-presentations/2023-08-UTHR-corporate-presentation.pdf"
+    ],
+    [
+      "United Therapeutics Dec 2024 release: 10-gene-edit pig developed by subsidiary Revivicor",
+      "https://ir.unither.com/press-releases/2024/12-17-2024-120130031"
+    ],
+    [
+      "United Therapeutics Apr 2024 release: GalSafe pig developed by subsidiary Revivicor",
+      "https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/press-releases/2024/24-04-2024-bleecker.pdf"
     ]
   ],
   "gaps": [
@@ -152,7 +164,8 @@
     "Xenografts use modality other and functional organ-replacement descriptions for target; conventional numeric phases are not applicable or not established.",
     "UKidney has an ongoing combined Phase 1/2/3, described as phaseless; its phase is null to avoid implying conventional late-stage maturity.",
     "UThymoKidney's first clinical transplant in the EXTEND study took place on Nov 20, 2026; UHeart has IND clearance, current enrollment not verified. Numeric stages are not stated for either.",
-    "Several discovery origins and treprostinil receptor details were not verified.",
-    "Treprostinil delivery variants are consolidated into one asset; proposed new clinical formulations are not counted separately."
+    "Treprostinil receptor details were not verified.",
+    "Treprostinil delivery variants are consolidated into one asset; proposed new clinical formulations are not counted separately.",
+    "Origins: xenograft organs are set to internal because UT says Revivicor, a UT subsidiary, developed the source pigs (the 10-gene-edit pig for UKidney/UHeart, the single-edit GalSafe pig for UThymoKidney). Tyvaso IPF is internal based on UT's 2023 statement that the TETON studies grew out of UT-sponsored work; treprostinil's original molecule licensing history was not reviewed."
   ]
 }

@@ -65,7 +65,7 @@
       },
       "phase": "3",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "acquired",
       "next": {
         "en": "Primary completion of exPDite-2 (ClinicalTrials.gov estimate)",
         "zh": "exPDite-2主要完成(ClinicalTrials.gov预估)",
@@ -105,7 +105,7 @@
       },
       "phase": "2",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "acquired",
       "next": {
         "en": "Primary completion of REGENERATE-PD (ClinicalTrials.gov estimate)",
         "zh": "REGENERATE-PD主要完成(ClinicalTrials.gov预估)",
@@ -127,7 +127,7 @@
       },
       "phase": "2",
       "ta": "Cardiovascular",
-      "origin": null,
+      "origin": "acquired",
       "next": {
         "en": "Primary completion of GenePHIT (ClinicalTrials.gov estimate)",
         "zh": "GenePHIT主要完成(ClinicalTrials.gov预估)",
@@ -312,6 +312,22 @@
     [
       "Hansoh HS-20122 licence, November 25, 2026",
       "https://www.bayer.com/media/en-us/bayer-strengthens-next-generation-oncology-pipeline-through-global-licensing-agreement-with-hansoh-pharma/"
+    ],
+    [
+      "BlueRock acquisition with lead Parkinson's program, August 8, 2019",
+      "https://www.bayer.com/media/en-us/bayer-acquires-bluerock-therapeutics-to-build-leading-position-in-cell-therapy"
+    ],
+    [
+      "Bemdaneprocel developed by BlueRock, Bayer subsidiary, September 27, 2024",
+      "https://www.bayer.com/en-us/united-states/news-and-stories/2024/cell-therapy-bemdaneprocel"
+    ],
+    [
+      "AskBio acquisition with Parkinson's and heart failure programs, 2020",
+      "https://www.askbio.com/bayer-acquires-askbio-to-broaden-innovation-base-in-cell-and-gene-therapy/"
+    ],
+    [
+      "AskBio's AB-1005 and AB-1002, December 9, 2025",
+      "https://www.bayer.com/media/en-us/askbios-ab-1005-and-ab-1002-receive-pioneering-regenerative-medical-product-designation-in-japan/"
     ]
   ],
   "gaps": [
@@ -320,7 +336,7 @@
     "Asundexian's November U.S. approval and sevabertinib's recent approvals supersede the October submission snapshot; approved uses and regional-only submissions were excluded. Finerenone and elinzanetant are retained only for filed major new indications.",
     "The January 2026 Attralus and September 2024 BlueRock sources predate 2026-06 and support provenance/mechanism only; development phases come from October 2026 materials.",
     "The overview contains an inconsistent GIRK4 development code compared with the detailed package; that asset is not selected.",
-    "Origins remain null for bemdaneprocel, AB-1005 and AB-1002; subsidiary ownership alone is not assigned an asset origin. Finerenone, inclocibart and nurandociguat origins come from the December 2022 compound-origin table; elinzanetant came through KaNDy. These provenance sources and the December 2025 gene-therapy mechanism release predate 2026-06.",
+    "Bemdaneprocel origin = acquired: BlueRock (whose lead Parkinson's cell-therapy program was heading to clinic) was acquired in 2019 and develops bemdaneprocel. AB-1005/AB-1002 origin = acquired: Bayer acquired AskBio in 2020 with its clinical-stage Parkinson's and congestive heart failure programs; Bayer calls them AskBio's assets. These provenance sources predate 2026-06. Finerenone, inclocibart and nurandociguat origins come from the December 2022 compound-origin table; elinzanetant came through KaNDy.",
     "The German company pipeline identifies BAY 3401016 as a monoclonal antibody from Bayer/Evotec research collaboration; modality is antibody and origin co-developed. AT-01 remains other because it is a PET diagnostic tracer.",
     "The October pipeline package reproduces ClinicalTrials.gov estimated primary-completion dates; these are labeled estimates, not data-release guidance. Completed SIRIUS and ALPINE-1 trials are not future milestones. No future date was verified for inclocibart, nurandociguat, edonentan or AT-01.",
     "No separate development codes for finerenone/elinzanetant were added in this fill pass.",

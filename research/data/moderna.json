@@ -181,7 +181,7 @@
       },
       "phase": "2",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/exhibit9912026q3pressrelea.htm"
     },
@@ -248,11 +248,15 @@
     [
       "Oncology mechanisms, June 2026",
       "https://www.modernatx.com/media-center/all-media/blogs/building-the-future-of-oncology"
+    ],
+    [
+      "Moderna FY2025 Form 10-K",
+      "https://sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm"
     ]
   ],
   "gaps": [
     "The pipeline page is labelled May 28, 2026, before June 2026; November results take precedence.",
-    "No company-published phase counts or explicit discovery origins for unpartnered selected assets were verified; null.",
+    "No company-published phase counts. Origin set only for mRNA-4359 (10-K: \"wholly-owned\"); other selected Moderna programs remain null because no source explicitly states in-house discovery; mRNA-3927 is under a January 2026 collaboration with Recordati (Moderna leads development, Recordati commercialization).",
     "No dated next milestone verified for mRNA-1083, mRNA-1018, mRNA-1189 or mRNA-1647. Other undated company plans retain null timing.",
     "Propionic acidemia remains Phase 2 despite a registrational study; no Phase 3 designation verified.",
     "Norovirus development path is under review; no additional seasonal cohort is planned. Phase 3 is retained pending a company discontinuation decision.",

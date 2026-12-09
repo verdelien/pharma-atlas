@@ -458,9 +458,9 @@ dialog#howto .x{float:right}
         <p>补全了主要在本土交易所上市的公司的股价图:印度(NSE)、日本(TSE)、香港(HKEX)、上海与深圳、韩国(KRX)、欧洲各交易所(Euronext、Nasdaq Nordic、Borsa Italiana、BME、Budapest)、伦敦与约翰内斯堡。数据来自 Digrin 的月度调整收盘价(近似总回报),取季末,价格一律用当地货币,图表标题下的 Series 行会写明币种。印度药企原来只有年度快照的,已改为季度序列;UCB 与 Ipsen 的汇总回报也换成了季度序列。个别来源有重复月份、疑似错误点或缺月(如 Mankind 缺 2025Q4、Fosun 缺 2026-09、Biocon 数据到 2026-07),相应图表的说明里已逐一标出。Krka 使用华沙二级上市报价(PLN)。仍没有图表的只有 Kelun:来源只有已过期的序列,没有找到可核对的替代。</p>
 
         <h2>LOE 核实(Phase 10)</h2>
-        <p>经过 2026 年 11 月的两轮核实,379 条产品行中只剩 13 条在至少一个地区仍显示「待核实」,主要是非上市公司或不披露产品层面日期的公司的业务板块行。已核实的数据来自公司自己披露的文件:Lilly、Amgen、Gilead、Regeneron、Biogen、Vertex、BMS、Teva、Incyte、Alnylam、Neurocrine、Jazz、United Therapeutics、Alkermes、BeOne、BioMarin、argenx、Bausch、Sarepta、Organon 的 10-K / 20-F(以及 Takeda 20-F 中的 Entyvio),以及 J&J 公开的美国专利表。注意:Orencia、Xywav、Epidiolex、Vyvgart 等只给出了监管独占期或「预计」年份,不等于专利到期;只有在有明确美国年份(含和解后的仿制药最早进入日)时才填 us 字段(它决定时间线)。</p>
+        <p>经过 2026 年 11 月和 12 月的核实,379 条产品行中只剩 1 条(Jazz 的 Rylaze / Enrylaze)在某个地区仍显示「待核实」。已核实的数据来自公司自己披露的文件:Lilly、Amgen、Gilead、Regeneron、Biogen、Vertex、BMS、Teva、Incyte、Alnylam、Neurocrine、Jazz、United Therapeutics、Alkermes、BeOne、BioMarin、argenx、Bausch、Sarepta、Organon 的 10-K / 20-F(以及 Takeda 20-F 中的 Entyvio),以及 J&J 公开的美国专利表。注意:Orencia、Xywav、Epidiolex、Vyvgart 等只给出了监管独占期或「预计」年份,不等于专利到期;只有在有明确美国年份(含和解后的仿制药最早进入日)时才填 us 字段(它决定时间线)。</p>
         <p><b>2026 年 11 月核实</b>:对照公司年报和业绩公告,核实了 55 个此前未核实的 FY2025 产品收入和 8 个 LOE 日期(现均附来源链接 ↗),并为原先没有产品数据的 14 家公司补充了主要产品(多为印度仿制药企业,通常只按地区披露收入,因此产品收入留空)。第二轮核实(专利和解、已上市仿制药、FDA 橙皮书/紫皮书、合作方披露及日本再审查期)为仍未核实的 91 条中的 75 条补充了日期;每条说明都注明日期类型(专利到期、独占期结束或仿制药实际上市),三者并不相同。仍有 16 条未核实,主要是不披露产品层面数据的非上市公司。2026 年 11 月 18 日,所有在研项目的阶段和下一里程碑均已对照公司最新管线页面复核,有来源的空白字段已补充,已获批或已终止的项目已移除。这些更新保存在 <code>prodfix.js</code> 中,由 <code>research/prod/</code> 生成。</p>
-        <p>仍未核实(截至 2026 年 12 月,用 <code>node research/page_audit.js</code> 统计):J&amp;J 的 Tremfya 与 Erleada(EU)、Daiichi Sankyo 的 Lixiana / Savaysa、Ono 的 Qinlock 与 Romvimza、Jazz 的 Rylaze / Enrylaze、Sun 的 Ilumya、Eurofarma 的 semaglutide,以及 CSL(Kcentra)、Shionogi(海外子公司)、Servier(肿瘤)、Chiesi(罕见病)、LEO(战略皮肤科品牌)、Menarini(肿瘤)的分部级条目。这些公司不按产品披露日期,或只按分部报告;在找到一手来源之前保持“待核实”,不用第三方估算代替。</p>
+        <p><b>2026 年 12 月 LOE 核实</b>:剩下的 13 条中解决了 12 条。J&amp;J 的 Tremfya 与 Erleada(EU)、Ono 的 Qinlock / Romvimza、Sun 的 Ilumya 现在显示补充保护证书(SPC)、Orange Book 或日本再审查期的日期,并注明是哪种日期,不是仿制药上市日。Daiichi Sankyo 的 Lixiana 日本日期(2028-12)来自第三方整理的 J-PlatPat 专利登记数据;Daiichi 确认了专利延长,但没有给出日期。Eurofarma 的 semaglutide:巴西专利已于 2026-03-20 到期(Anvisa)。分部级条目(CSL 围手术期出血、Shionogi 海外子公司、Servier 与 Menarini 肿瘤、Chiesi 罕见病、LEO 战略品牌)现在注明它们由多个各有专利的产品组成,不存在单一日期。仍未核实:Jazz 的 Rylaze / Enrylaze(FDA 列出的孤儿药独占期结束日期为“TBD”;欧盟未核实)。在找到一手来源之前保持“待核实”,不用第三方估算代替。</p>
 
         <h2>Re-screen (Phase 10)</h2>
         <p>对 Top 100 做了一次复查,补入两家被遗漏、收入明确高于榜单末位的公司:Eurofarma(2025 年 US$2.24B,B 级)与 Intas Pharmaceuticals(FY2025 ₹20,855.5 crore,约 $2.45B,B 级)。两家都是私营公司,已加入 profile、收入、少量产品行(无分产品收入)与近期事件,暂无合作记录。因此排名表现在含 102 家公司;第 101、102 名(Hanmi、Nippon Shinyaku,约 $1.0–1.1B)接近榜单边界,仍保留。复查并非穷尽:Zentiva、EMS、Qilu、Taisho、Hetero 等可能达到该规模的公司没有找到可核实的最新收入,因此没有加入。Sinopharm 与 Jointown 等分销型集团、以及 Siemens Healthineers、Kenvue、Haleon 等非处方药或器械公司按口径不计入。</p>
@@ -522,7 +522,7 @@ dialog#howto .x{float:right}
           <li><b>撤回</b>:Trulicity 的"约 2027"和 Dupixent 的"约 2031"未能用一手来源确认,改回"待核实"。</li>
           <li><b>签约年份</b>:Enbrel 北美共同推广协议为 1997 年 9 月;Aricept 战略联盟为 1994 年 10 月。Effient 与 Vaxelis 的签约年份仍未确认,继续按获批年份排序。</li>
         </ul>
-        <p>仍待核实的主要字段(2026 年 12 月):上文“LOE 核实”列出的 13 条 LOE,以及两项合作的签约年份。Gilead Descovy 与 Daiichi Sankyo 的分产品收入已在 2026 年 11 月核实。</p>
+        <p>仍待核实的主要字段(2026 年 12 月):上文“LOE 核实”列出的 Jazz Rylaze / Enrylaze 那一条 LOE,以及两项合作的签约年份。Gilead Descovy 与 Daiichi Sankyo 的分产品收入已在 2026 年 11 月核实。</p>
 
         <h2>Build plan</h2>
         <ol class="phases">
@@ -532,8 +532,8 @@ dialog#howto .x{float:right}
           <li class="done"><div><b>Test pass</b><br><span>核对 LOE 与签约年份,补充来源链接,检查连线、产品页、搜索、roll-up 与时间滑块在桌面和手机上的行为。</span></div></li>
           <li class="done"><div><b>Recent events and stock snapshots</b><br><span>16 家原型公司的精选近期事件,以及季度收盘价构成的 5 年走势与回报。</span></div></li>
           <li class="done"><div><b>Compare view and competitor layer</b><br><span>两家公司对比页;29 组基于具体产品的竞争关系,作为可开关的图层。</span></div></li>
-          <li class="done"><div><b>Expand to 100</b><br><span>102 家公司的 profile 与产品数据均已覆盖。其中 16 家(多为印度仿制药企业、血浆制品公司、Tanabe 与 Hypera)不披露分产品 FY2025 收入,产品收入留空。股价覆盖 87 家:所有上市公司中只有科伦没有可核对的历史序列。3 家 C 级排名收入仍待重新核实。</span></div></li>
-          <li><div><b>Pipeline and modality layer</b><br><span>研发管线已完成(2026 年 12 月更新后为 101 家公司、635 个资产,每季度复查;每条附来源;见公司面板)。待做:用同一份数据做 modality 视图(例如哪些公司持有或买入 bispecific、ADC),需要先清理 modality 和 origin 字段。</span></div></li>
+          <li class="done"><div><b>Expand to 100</b><br><span>102 家公司的 profile 与产品数据均已覆盖。其中 16 家(多为印度仿制药企业、血浆制品公司、Tanabe 与 Hypera)不披露分产品 FY2025 收入,产品收入留空。股价覆盖 87 家:所有上市公司中只有科伦没有可核对的历史序列。3 家 C 级排名收入(复星、田边、Hypera)已于 2026 年 12 月按公司披露数重新核实,现为 A 级。</span></div></li>
+          <li class="done"><div><b>Pipeline and modality layer</b><br><span>研发管线已完成(截至 2026 年 12 月共 102 家公司、640 个资产,每条附来源;见公司面板;每季度复查)。Modality 视图已完成:图上方的 Modality 菜单显示哪些公司持有某类 modality,以及其中多少资产是买入、引进或合作开发的。仍有 65 个资产的来源(origin)和 8 个资产的 modality 未知。</span></div></li>
           <li class="done"><div><b>Historical Top 100 on the timeline</b><br><span>按每 5 年一个快照(2000、2005、2010、2015、2020、2025)重建当年的 Top 100。拖动时间滑块时,只显示当年在榜的公司;跌出榜单的公司从图中消失,已被收购的历史公司(如 Wyeth、Schering-Plough、Genentech)在当年在榜时作为正常节点出现。</span></div></li>
         </ol>
       </article>
@@ -736,7 +736,7 @@ const D=[
 {r:45,id:"jazz",n:"Jazz Pharmaceuticals",c:"IE",o:"US",v:4.27,g:"A",s:"Public",l:"Nasdaq: JAZZ",t:"总部 Dublin,创立于美国"},
 {r:46,id:"octapharma",n:"Octapharma",c:"CH",v:3.75,g:"B",s:"Private (family)",l:"",t:"家族私营;血浆制品;最新可查为 2024 年收入 €3.47B,2025 年待核实;排名未重新排序"},
 {r:47,id:"argenx",n:"argenx",c:"NL",v:4.25,g:"B",s:"Public",l:"Euronext Brussels / Nasdaq: ARGX",t:"总部 Amsterdam,研发基地在 Belgium Ghent"},
-{r:48,id:"fosun",n:"Fosun Pharma",c:"CN",v:4.18,a:1,g:"C",s:"Public",l:"SSE: 600196 / HKEX: 02196",t:"复星医药;2025 年集团总收入 RMB 41.66B。制药收入约 RMB 29.8B 是由创新药收入 RMB 9.893B 占制药收入 33.16% 反推的数字(非公告值),按约 7.14 RMB/美元折算"},
+{r:48,id:"fosun",n:"Fosun Pharma",c:"CN",v:4.185,g:"A",s:"Public",l:"SSE: 600196 / HKEX: 02196",t:"复星医药;2025 年制药业务收入 RMB 29.833B(同比 +3.14%;2025 年年报分部表,含创新药 RMB 9.893B),按 IRS 2025 年平均汇率 7.129 RMB/美元折算。2026 年 12 月重新核实"},
 {r:49,id:"chiesi",n:"Chiesi",c:"IT",v:4.09,g:"A",s:"Private (family)",l:"",t:"家族私营;2025 年收入 €3,625M(+8.2% CER),已按公司公告核实"},
 {r:50,id:"drreddys",n:"Dr. Reddy's",c:"IN",v:3.87,g:"A",s:"Public",l:"NSE: DRREDDY / NYSE: RDY",t:"FY26 收入 ₹33,700 Cr(+3.2%)"},
 {r:51,id:"pierrefabre",n:"Pierre Fabre",c:"FR",v:1.58,g:"A",s:"Private (foundation)",l:"",t:"基金会控股;按处方药口径计 €1.4B(约 $1.58B),集团总收入 €3.2B 含 €1.7B 皮肤化妆品;排名未重新排序"},
@@ -755,7 +755,7 @@ const D=[
 {r:64,id:"ono",n:"Ono Pharmaceutical",c:"JP",v:3.12,g:"B",s:"Public",l:"TSE: 4528",t:""},
 {r:65,id:"sobi",n:"Sobi",c:"SE",v:2.85,a:1,g:"A",s:"Public",l:"Nasdaq Stockholm: SOBI",t:"Swedish Orphan Biovitrum;2025 年收入 SEK 282 亿元(+15% CER),按约 9.9 克朗/美元折算",al:"Swedish Orphan Biovitrum"},
 {r:66,id:"recordati",n:"Recordati",c:"IT",v:2.96,g:"A",s:"Public",l:"Borsa Italiana: REC",t:"2025 年收入 €2,618M(+11.8%),已按公司报告核实"},
-{r:67,id:"tanabe",n:"Tanabe Pharma",c:"JP",v:3.0,a:1,g:"C",s:"Private (Bain Capital)",l:"",t:"原 Mitsubishi Tanabe,2025 年由 Bain Capital 收购,2025-12 更名;数字为估算",al:"Mitsubishi Tanabe"},
+{r:67,id:"tanabe",n:"Tanabe Pharma",c:"JP",v:3.338,g:"A",s:"Private (Bain Capital)",l:"",t:"原 Mitsubishi Tanabe,2025 年由 Bain Capital 收购,2025-12 更名。截至 2026 年 3 月财年合并收入 ¥499.5B(公司概况页),按 IRS 2025 年平均汇率 149.632 日元/美元折算(财年为 4 月至次年 3 月,汇率为近似)。2026 年 12 月重新核实",al:"Mitsubishi Tanabe"},
 {r:68,id:"ferring",n:"Ferring",c:"CH",v:2.82,a:1,g:"A",s:"Private",l:"",t:"私营;2025 年收入超过 €2.5B(+10% CER),已按公司公告核实"},
 {r:69,id:"amneal",n:"Amneal",c:"US",v:3.02,g:"A",s:"Public",l:"Nasdaq: AMRX",t:"2025 年收入 $3.02B(+8%),已按公司公告核实"},
 {r:70,id:"celltrion",n:"Celltrion",c:"KR",v:2.93,g:"A",s:"Public",l:"KRX: 068270",t:"biosimilars 为主;2025 年收入 KRW 4.16 万亿(+17%),已按公司公告核实"},
@@ -784,7 +784,7 @@ const D=[
 {r:93,id:"alkermes",n:"Alkermes",c:"IE",o:"US",v:1.48,g:"A",s:"Public",l:"Nasdaq: ALKS",t:"总部 Dublin,创立于美国;2025 年收入 $1.48B,已按公司报告核实"},
 {r:94,id:"yuhan",n:"Yuhan",c:"KR",v:1.54,g:"A",s:"Public",l:"KRX: 000100",t:"2025 年收入 KRW 2.19 万亿(+5.7%),已按公司公告核实;lazertinib 已授权给 Janssen"},
 {r:95,id:"mankind",n:"Mankind Pharma",c:"IN",v:1.64,g:"A",s:"Public",l:"NSE: MANKIND",t:"财年截至 2026-03;合并收入 ₹14,278 crore(含消费保健),按约 87 卢比/美元折算"},
-{r:96,id:"hypera",n:"Hypera Pharma",c:"BR",v:1.34,a:1,g:"C",s:"Public",l:"B3: HYPE3",t:"处方药与 OTC 混合;估算值"},
+{r:96,id:"hypera",n:"Hypera Pharma",c:"BR",v:1.377,g:"A",s:"Public",l:"B3: HYPE3",t:"处方药、消费者健康与仿制药;2025 年净收入 R$7,699.2M(同比 +3.4%;2026 年 3 月发布的 2025 年第四季度业绩公告),按 IRS 2025 年平均汇率 5.593 雷亚尔/美元折算。2026 年 12 月重新核实"},
 {r:97,id:"torrent",n:"Torrent Pharma",c:"IN",v:1.61,g:"A",s:"Public",l:"NSE: TORNTPHARM",t:"财年截至 2026-03;合并收入 ₹13,980 crore,含 JB Chemicals 自 2026-01-21 起并表的 ₹773 crore,按约 87 卢比/美元折算"},
 {r:98,id:"almirall",n:"Almirall",c:"ES",v:1.24,a:1,g:"A",s:"Public",l:"BME: ALM",t:"皮肤科;2025 年净销售首次超过 €1.0B(+12.4%)"},
 {r:99,id:"nipponshinyaku",n:"Nippon Shinyaku",c:"JP",v:0.985,g:"B",s:"Public",l:"TSE: 4516",t:"财年截至 2026-03;制药板块 ¥148.5B(不含保健食品),按 150.78 JPY/USD 折算"},

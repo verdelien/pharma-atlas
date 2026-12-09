@@ -61,7 +61,7 @@
       },
       "phase": "3",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "acquired",
       "next": null,
       "src": "https://www.jazzpharma.com/science/pipeline"
     },
@@ -83,7 +83,7 @@
     {
       "name": "JZP3507",
       "code": "ONC206",
-      "modality": null,
+      "modality": "small molecule",
       "target": {
         "en": "ClpP agonist; DRD2 antagonist",
         "zh": "ClpP激动剂;DRD2拮抗剂"
@@ -119,7 +119,7 @@
     {
       "name": "JZP815",
       "code": null,
-      "modality": null,
+      "modality": "small molecule",
       "target": {
         "en": "Pan-RAF inhibitor",
         "zh": "泛RAF抑制剂"
@@ -181,7 +181,7 @@
       },
       "phase": "1",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.jazzpharma.com/science/pipeline"
     }
@@ -236,6 +236,22 @@
     [
       "JZP6979 preliminary KYRON data, December 4, 2026",
       "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy-302957932.html"
+    ],
+    [
+      "Jazz/Celator acquisition release (May 2016, adds Vyxeos)",
+      "https://sec.gov/Archives/edgar/data/1327467/000114420416105668/v441287_ex99-1.htm"
+    ],
+    [
+      "Jazz 2025 CSSI report (JZP047 first molecule discovered in-house)",
+      "http://www.jazzpharma.com/sites/jazzpharmaceuticals/files/2026-06/2025_Jazz_Pharmaceuticals_CSSI_Report_F.pdf"
+    ],
+    [
+      "Chimerix/Jazz SNO 2026 poster (ONC206 chemical derivative of small-molecule dordaviprone)",
+      "http://jazzmedical.com/sites/default/files/2025-11/sno_preclinical_03nov26_final.pdf"
+    ],
+    [
+      "Jazz/Redx JZP815 IND release (June 2022; medicinal-chemistry kinase inhibitor, Redx small-molecule discovery)",
+      "https://redxpharma.com/wp-content/uploads/2022/06/Redx-Pharma-Jazz-Pharmaceuticals-and-Redx-Announce-Pan-RAF-inhibitor-JZP815-to-Enter-Clinical-Development.pdf"
     ]
   ],
   "gaps": [
@@ -243,8 +259,8 @@
     "Zanidatamab is Phase 3 for HERIZON-BTC-302 and the post-T-DXd EmpowHER study in the November Q3 filing. The live webpage labels first-line BTC regulatory; no separate filing was established.",
     "First-line gastroesophageal zanidatamab is already approved and remains excluded. Cannabidiol’s existing-indication capsule filing is not substituted for its Phase 3 DEE programme.",
     "Vyxeos broader AML remains Phase 3 in the November pipeline. The Q3 filing does not include it in the selected development table; its current indication-level status is not reconciled across those two sources.",
-    "Origins remain unverified for Vyxeos and JZP047. JZP047 target is undisclosed; cannabidiol’s specific molecular target was not established.",
-    "Modalities remain unverified for JZP3507, JZP815, JZP269 and JZP047. Vyxeos is represented as other for its liposomal two-drug formulation.",
+    "JZP047 target is undisclosed; cannabidiol’s specific molecular target was not established. Vyxeos origin uses the 2016 Celator acquisition release and JZP047 internal origin the 2025 CSSI report (June 2026); both older provenance sources.",
+    "Modalities remain unverified for JZP269 and JZP047 (company sources say only \"agonist\"/\"molecule\"). JZP3507 small molecule rests on a company poster calling ONC206 a chemical derivative of small-molecule dordaviprone; JZP815 on its oral, medicinal-chemistry kinase-inhibitor description (2022). Vyxeos is represented as other for its liposomal two-drug formulation.",
     "JZP6979 is Phase 2 in the pipeline chart; the Q3 release describes KYRON as Phase 1b/2a.",
     "The May 2026 JZP898 asset-purchase agreement predates June 2026 and supports provenance; current phases use November 2026 materials.",
     "JZP6979 initial KYRON data were presented on 2026-12-04; Jazz gave no new dated milestone, so next is null."

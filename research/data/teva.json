@@ -43,7 +43,7 @@
       },
       "phase": "reg",
       "ta": "Respiratory",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.tevausa.com/news-and-media/press-releases/teva-gains-biosimilar-momentum-with-u.s.-fda-approval-of-ponlimsi-denosumab-adet-and-dual-filing-accep"
     },
@@ -208,11 +208,15 @@
     [
       "R&D Day 2026: 2027 development milestones",
       "https://www.tevapharm.com/globalassets/tevapharm-vision/rd-magazine/index.html"
+    ],
+    [
+      "ClinicalTrials.gov NCT04976192: Teva-sponsored TEV-45779 (omalizumab biosimilar) study",
+      "https://clinicaltrials.gov/study/NCT04976192"
     ]
   ],
   "gaps": [
     "Counts is null: no complete company-reported numerical phase-count series was verified. The six-item list reflects eligibility after approved-asset exclusions, not a manually counted full pipeline.",
-    "Omalizumab biosimilar origin and development code were not established, so they are null. A filing decision date was not verified for omalizumab or vedolizumab; next is null. A next asset-wide milestone for duvakitug was not selected because its indication timelines differ.",
+    "Omalizumab biosimilar origin is set to internal (Teva-sponsored TEV-45779 trials; no partner named in the March 2026 release); development code left null. A filing decision date was not verified for omalizumab or vedolizumab; next is null. A next asset-wide milestone for duvakitug was not selected because its indication timelines differ.",
     "AVT16/AVT80 presentations are consolidated as one vedolizumab asset. Teva has commercialization rights while Alvotech develops/manufactures; origin licensed describes the external rights arrangement.",
     "IGALMI at-home use was approved November 16, 2026 and is excluded despite the older pipeline page still showing review. WELTRUZA, denosumab and regional-only filings for already approved AVT05/AVT06 uses are also excluded.",
     "The March 30, 2026 omalizumab source predates 2026-06 and supports molecular target and filed indications only; November pipeline/10-Q confirms review status.",

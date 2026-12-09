@@ -21,7 +21,7 @@
       },
       "phase": "reg",
       "ta": "Metabolic",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "US obesity regulatory decision",
         "zh": "美国肥胖监管决定",
@@ -87,7 +87,7 @@
       },
       "phase": "3",
       "ta": "Metabolic",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "RENEW 1 and 2 phase 3 results",
         "zh": "RENEW 1和2 III期结果",
@@ -250,11 +250,15 @@
     [
       "Q3 2026 investor presentation: zenagamtide Phase 3 and 2028 readout",
       "https://www.novonordisk.com/content/dam/nncorp/global/en/investors/pdfs/financial-results/2026/Q3-2026-full-presentation.pdf"
+    ],
+    [
+      "Development of cagrilintide (J Med Chem 2021, Novo Nordisk scientists)",
+      "https://pubmed.ncbi.nlm.nih.gov/34288673"
     ]
   ],
   "gaps": [
     "No complete company-reported phase-count breakdown was verified; counts is null.",
-    "Origin remains unverified for CagriSema, denecimig, cagrilintide and zenagamtide. Unverified development codes remain null.",
+    "Cagrilintide and CagriSema origin set internal from the 2021 J Med Chem paper by Novo Nordisk scientists describing cagrilintide's development (CagriSema = cagrilintide + Novo's semaglutide). Origin remains unverified for denecimig and zenagamtide (no explicit discovery statement in the 2025 20-F/annual report). Unverified development codes remain null.",
     "Zenagamtide's 2028 guidance concerns the AMBITION diabetes programme; a precise next obesity readout date was not verified.",
     "Etavopivat's November 13 submission supersedes the Q3 Phase 3 listing. Coramitug's 2029 date is partner guidance for primary completion, not a promised data release.",
     "Historical sources before June 2026 establish mechanisms or provenance only, including the 2025 annual report, Akero acquisition announcement and March 2025 UBT251 licence."

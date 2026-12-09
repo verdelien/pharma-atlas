@@ -21,7 +21,7 @@
       },
       "phase": "reg",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "acquired",
       "next": null,
       "src": "https://lundbeck-prod.adobemsbasic.com/global/our-science/pipeline"
     },
@@ -83,7 +83,7 @@
       },
       "phase": "3",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "acquired",
       "next": {
         "en": "ESTABLISH Phase 3 headline results expected 2028",
         "zh": "ESTABLISH III 期主要结果预计于2028年公布",
@@ -123,7 +123,7 @@
       },
       "phase": "2",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://lundbeck-prod.adobemsbasic.com/global/our-science/pipeline"
     }
@@ -176,11 +176,23 @@
     [
       "Lundbeck migraine Capital Markets Event release, Dec 7, 2026",
       "https://news.cision.com/h--lundbeck-a-s/r/lundbeck-outlines-path-to-usd-2-3-billion-migraine-franchise-at-capital-markets-event,c4433951"
+    ],
+    [
+      "Alder acquisition completed (eptinezumab), October 2019",
+      "https://news.cision.com/h--lundbeck-a-s/r/lundbeck-completes-the-acquisition-of-alder-biopharmaceuticals---a-company-committed-to-transforming,c2937839"
+    ],
+    [
+      "2019 annual report: Lu AG09222 gained through Alder acquisition",
+      "https://lundbeck.com/content/dam/lundbeck-com/masters/global-site/global-site/investors/reports-and-presentations-/2019/annual-report-2019.pdf"
+    ],
+    [
+      "Lundbeck AD/PD 2026 release: Lu AF28996 discovered by Lundbeck, March 2026",
+      "https://www.morningstar.com/news/pr-newswire/20260316cg10623/lundbeck-advances-parkinsons-research-with-new-phase-1b-data-at-adpd-2026"
     ]
   ],
   "gaps": [
     "No explicit company totals by phase verified; counts is null.",
-    "Origins of eptinezumab, bocunebart, asedebart and Lu AF28996 were not established in the reviewed sources; null.",
+    "Origin of asedebart was not established in the reviewed sources; null. Eptinezumab and bocunebart (Lu AG09222) came with the 2019 Alder acquisition; those 2019 sources predate 2026-06 and are used for origin only. Lu AF28996 is internal per Lundbeck's March 2026 release (predates 2026-06).",
     "No stated next milestone verified for eptinezumab's China registration, asedebart or Lu AF28996.",
     "China registration is a geographic expansion of an approved medicine.",
     "The December 2024 Longboard acquisition release predates June 2026 and is used only for bexicaserin's historical origin."

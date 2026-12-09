@@ -83,7 +83,7 @@
       },
       "phase": "2",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Phase 2 readout",
         "zh": "II期读出",
@@ -127,7 +127,7 @@
       },
       "phase": "1",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://glenmark.b-cdn.net/gpl_pdfs/Financials/Quarterly/MDA_Q2FY27.pdf"
     }
@@ -168,6 +168,10 @@
     [
       "IGI ISB 2001 ASH 2026 release via NSE, November 4, 2026",
       "https://nsearchives.nseindia.com/corporate/GLENMARK_04112026193501_SEPressRelease04112026.pdf"
+    ],
+    [
+      "IGI partnerships page: two autoimmune assets developed by IGI and out-licensed",
+      "https://iginnovate.com/partnerships/"
     ]
   ],
   "gaps": [
@@ -176,6 +180,7 @@
     "Trastuzumab rezetecan's filed indications are not specified; ovarian cancer is a separate Phase 3 program.",
     "STAR-0310 rights returned November 4; development path is under evaluation.",
     "ISB-2001 monotherapy is phase 1; a separate combination phase 1/2 study is also active.",
-    "Envafolimab PD-L1 mechanism uses the January 2024 company license announcement, older than June 2026. Lead filed regional indication remains unverified. Launch expectations retain Indian company fiscal years without conversion to calendar dates. ISB-880 and STAR-0310 origins remain unverified; no dated next event was established for trastuzumab rezetecan or STAR-0310."
+    "Envafolimab PD-L1 mechanism uses the January 2024 company license announcement, older than June 2026. Lead filed regional indication remains unverified. Launch expectations retain Indian company fiscal years without conversion to calendar dates. No dated next event was established for trastuzumab rezetecan or STAR-0310.",
+    "ISB-880 and STAR-0310 are set to internal: Glenmark's Q2 FY27 MD&A and IGI describe them as assets of Ichnos Glenmark Innovation (Glenmark's innovation arm) that were out-licensed to Almirall and Astria; STAR-0310 rights return to IGI on 4 Nov 2026."
   ]
 }

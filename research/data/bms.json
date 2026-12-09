@@ -21,7 +21,7 @@
       },
       "phase": "reg",
       "ta": "Hematology",
-      "origin": null,
+      "origin": "acquired",
       "next": {
         "en": "FDA target action date: May 13, 2027",
         "zh": "FDA 目标审评日期：2027年5月13日",
@@ -43,7 +43,7 @@
       },
       "phase": "3",
       "ta": "Respiratory",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm"
     },
@@ -137,7 +137,7 @@
       },
       "phase": "3",
       "ta": "Hematology",
-      "origin": null,
+      "origin": "licensed",
       "next": null,
       "src": "https://www.bmsclinicaltrials.com/us/en/quintessential2mmtrial/arlo-cel-moa"
     },
@@ -155,7 +155,7 @@
       },
       "phase": "3",
       "ta": "Hematology",
-      "origin": null,
+      "origin": "acquired",
       "next": null,
       "src": "https://www.bms.com/research-and-development/pipeline.html"
     }
@@ -234,6 +234,18 @@
     [
       "RayzeBio acquisition completed, February 26, 2024",
       "https://news.bms.com/news/details/2024/Bristol-Myers-Squibb-Completes-Acquisition-of-RayzeBio-Adding-Differentiated-Actinium-Based-Radiopharmaceutical-Platform/default.aspx"
+    ],
+    [
+      "BioPharma Dive: CELMoD portfolio inherited via Celgene acquisition",
+      "https://www.biopharmadive.com/news/bristol-myers-zenbexus-fda-multiple-myeloma-celmod-celgene/827912/"
+    ],
+    [
+      "J Med Chem: discovery of BMS-986278 by BMS (PubMed)",
+      "https://pubmed.ncbi.nlm.nih.gov/34709814/"
+    ],
+    [
+      "Eureka: GPRC5D binder licensed to Juno/BMS (2022)",
+      "https://www.eurekatherapeutics.com/press-releases/2022/eureka-therapeutics-announces-new-england-journal-of-medicine-publication-of-clinical-study-demonstrating-gprc5d-as-an-active-target-for-the-treatment-of-multiple-myeloma/"
     ]
   ],
   "gaps": [
@@ -244,7 +256,7 @@
     "Iza-bren phase 3 data include partner-sponsored Chinese trials; a BMS-territory regulatory filing was not verified.",
     "Golcadomide mechanism source is ASCO 2026 (May/June conference material); stage is from the October pipeline. No clearly pre-2026-06 source is used for current status.",
     "The February 2024 RayzeBio acquisition release is older than 2026-06 and is used only for RYZ101 provenance; current status comes from October 2026 sources.",
-    "Origins remain null for mezigdomide, admilparant, arlo-cel and golcadomide. The Q3 2026 Form 10-Q explicitly describes iza-bren co-development with SystImmune; origin is co-developed. Unverified development codes remain null.",
+    "Mezigdomide/golcadomide origin (acquired, Celgene CELMoD portfolio) rests on BioPharma Dive, not a BMS statement; arlo-cel set licensed because its GPRC5D binder was licensed from Eureka/MSK to Juno (later part of BMS). The Q3 2026 Form 10-Q explicitly describes iza-bren co-development with SystImmune; origin is co-developed. Unverified development codes remain null.",
     "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved."
   ]
 }

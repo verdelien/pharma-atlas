@@ -21,7 +21,7 @@
       },
       "phase": "reg",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0929/2026092900476.pdf"
     },
@@ -61,7 +61,7 @@
       },
       "phase": "3",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Ovarian study readout supporting potential NDA",
         "zh": "卵巢癌研究读出,支持潜在NDA",
@@ -119,7 +119,7 @@
       },
       "phase": "3",
       "ta": "Ophthalmology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Planned NDA around year-end",
         "zh": "计划在年底前后提交NDA",
@@ -163,7 +163,7 @@
       },
       "phase": "2",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0929/2026092900476.pdf"
     },
@@ -199,7 +199,7 @@
       },
       "phase": "1",
       "ta": "Metabolic",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Further Phase 1 results to support Phase 2 development",
         "zh": "更多I期结果以支持II期开发",
@@ -252,11 +252,30 @@
     [
       "Innovent release on 2026 NRDL inclusion, 2026-11-14",
       "https://www.prnewswire.com/news-releases/innovent-announces-seven-innovative-products-including-mazdutide-and-pecondle-successfully-included-in-the-2026-national-reimbursement-drug-list-302939483.html"
+    ],
+    [
+      "Innovent press release: IBI343 Phase 3 (developed by Innovent)",
+      "https://en.innoventbio.com/InvestorsAndMedia/PressReleaseDetail?key=601"
+    ],
+    [
+      "Innovent press release: IBI354 ESMO 2026 (self-developed SoloTx ADC)",
+      "https://en.innoventbio.com/InvestorsAndMedia/PressReleaseDetail?key=620"
+    ],
+    [
+      "Innovent press release: efdamrofusp alfa STAR Phase 3 (self-developed)",
+      "https://en.innoventbio.com/InvestorsAndMedia/PressReleaseDetail?key=583"
+    ],
+    [
+      "Innovent press release: IBI3002 Phase 1 (discovered and developed by Innovent)",
+      "https://en.innoventbio.com/InvestorsAndMedia/PressReleaseDetail?key=433"
+    ],
+    [
+      "Innovent IBI3032 FDA IND release (discovered and developed by Innovent)",
+      "https://www.prnewswire.com/news-releases/innovent-receives-us-fda-approval-for-ind-application-of-oral-glp-1r-agonist-ibi3032-302520701.html"
     ]
   ],
   "gaps": [
     "The company combines Phase 1/2 and Phase 3/pivotal categories; separate numerical phase totals were not verified.",
-    "Origins remain unverified for arcotatug tavatecan, IBI354, efdamrofusp alfa, IBI3002 and IBI3032.",
     "No later NDA acceptance for IBI354 or IBI302 was verified. Their stated 2026 submission plans remain forward-looking.",
     "IBI324 Phase 3 recruitment is confirmed by the November 16 company announcement; the former planned-start milestone has been removed.",
     "No dated next milestone was verified for arcotatug tavatecan, IBI3003, tigulixostat, IBI3016, IBI3002, IBI324 or IBI3032. The IBI3016 Japan start and further IBI3032 data have no stated dates.",

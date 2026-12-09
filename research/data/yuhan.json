@@ -28,7 +28,7 @@
     {
       "name": "YH14618",
       "code": "YH14618",
-      "modality": null,
+      "modality": "peptide",
       "target": {
         "en": "TGF-beta inhibition",
         "zh": "TGF-β抑制"
@@ -39,7 +39,7 @@
       },
       "phase": "3",
       "ta": "Other",
-      "origin": null,
+      "origin": "licensed",
       "next": null,
       "src": "https://www.yuhan.co.kr/Mobile/Research/Pipeline/index.asp"
     },
@@ -93,7 +93,7 @@
       },
       "phase": "2",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "licensed",
       "next": null,
       "src": "https://eng.yuhan.co.kr/common/file/YUHAN%20Sustainability%20Report%202025-2026.pdf"
     },
@@ -111,7 +111,7 @@
       },
       "phase": "1",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "licensed",
       "next": null,
       "src": "https://www.yuhan.co.kr/Mobile/Research/Pipeline/index.asp"
     },
@@ -169,7 +169,7 @@
       },
       "phase": "1",
       "ta": "Rare disease",
-      "origin": null,
+      "origin": "licensed",
       "next": null,
       "src": "https://eng.yuhan.co.kr/common/file/YUHAN%20Sustainability%20Report%202025-2026.pdf"
     }
@@ -222,6 +222,22 @@
     [
       "GI-301/YH35324 partner license description, October 17, 2023",
       "https://www.gi-innovation.com/en/sub/pr/press/press.asp?bid=9&idx=638&mode=view"
+    ],
+    [
+      "Yuhan USA pipeline (originator / partner columns)",
+      "https://www.yuhan-usa.com/pipeline"
+    ],
+    [
+      "Spine BioPharma release via PR Newswire: SB-01 (YH14618) 7-amino-acid peptide, licensed by Yuhan from Ensol",
+      "https://prnewswire.com/news-releases/spine-biopharma-inc-announces-agreement-with-ensol-biosciences-inc-to-expand-indications-for-sb-01-for-injection-302192695.html"
+    ],
+    [
+      "Korea Biomedical Review: ABL Bio licenses ABL104/ABL105 to Yuhan (2018)",
+      "https://www.koreabiomed.com/news/articleView.html?idxno=4155"
+    ],
+    [
+      "Korea Biomedical Review: YH35995 obtained via 2018 joint research with GC Biopharma",
+      "http://www.koreabiomed.com/news/articleView.html?idxno=33630"
     ]
   ],
   "gaps": [
@@ -229,6 +245,7 @@
     "The mobile page contains inconsistent stage labels for YH35324 and YH34160. The report verifies YH35324 as Phase 2; YH34160 is omitted because its current clinical status was not resolved. YH25724 and YH35995 are not promoted beyond the verified Phase 1 descriptions.",
     "The sustainability report pipeline snapshot is May 2026, older than June 2026. YH32364 is Phase 1 on the current pipeline, which takes precedence over the older Phase 1/2 report. YH32367 remains a combined Phase 1/2 study represented as 2.",
     "YH25724 is Phase 1 on the current mobile pipeline despite Phase 2 in the May report; Phase 1 is retained conservatively. YH42946 remains Phase 1 because September guidance places dose expansion in early 2027.",
-    "Origins remain unverified for YH14618, YH12852, YH32367, YH32364 and YH35995; YH14618 modality and most next milestones remain null. The 2023 GI Innovation release establishes provenance only."
+    "YH12852 origin remains unverified: Yuhan USA pipeline leaves the originator blank and Processa's page only says it licensed the asset from Yuhan. YH14618/YH32367/YH32364/YH35995 origins (licensed from Ensol BioSciences, ABL Bio, ABL Bio, GC Biopharma) use the Yuhan USA pipeline plus partner/news sources; ABL Bio and GC Biopharma deals date from 2018.",
+    "Spine BioPharma has reported Phase 3 MODEL topline results for SB-01 (YH14618), which press coverage describes as missing the primary endpoint; YH14618's phase and next fields were not re-checked in this origin/modality pass."
   ]
 }

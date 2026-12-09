@@ -6,10 +6,10 @@
       "loe": [
         {
           "region": "All",
-          "value": null,
-          "note": "No single regional LOE date verified for this oncology portfolio. Company FY2024/25 results disclose oncology as a therapeutic-area revenue aggregate, with Voranigo among its growth drivers. Individual product patent or exclusivity dates cannot represent the whole Oncology row.",
+          "value": "Portfolio of several products; no single date",
+          "note": "Servier reports Oncology as a therapeutic-area revenue aggregate (FY2024/25 results) with Voranigo, Tibsovo, Onivyde (ex-US), Lonsurf (ex-Japan) and others; each has its own patents and exclusivities.",
           "src": "https://servier.com/en/newsroom/solid-performance-forecasts/",
-          "note_zh": "未核实该肿瘤组合存在单一的区域独占期结束日期。公司2024/25财年业绩将肿瘤披露为治疗领域收入汇总,Voranigo为其增长驱动因素之一。单个产品的专利或独占期日期不能代表整个肿瘤行。"
+          "note_zh": "Servier 把肿瘤作为治疗领域合计收入披露(FY2024/25 业绩),包括 Voranigo、Tibsovo、Onivyde(美国以外)、Lonsurf(日本以外)等;各产品有各自的专利和独占期。"
         }
       ]
     }

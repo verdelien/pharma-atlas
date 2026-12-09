@@ -6,10 +6,10 @@ Live page: https://verdelien.github.io/pharma-atlas/
 
 ## Notes
 - Static site: `index.html` (English) / `zh.html` (Chinese) plus three data files they load: `pipeline.js` (generated from `research/data/*.json` by `research/build.py`), `prodfix.js` (verified product revenue and LOE, generated from `research/prod/*.json` by `research/build_prod.py`) and `primer.js` (the Primer tab text). Loads d3 v7 from cdnjs.
-- Pipelines (as of December 2026, 101 companies, 635 assets; refreshed quarterly per `research/BRIEF_REFRESH.md`) come from company pipeline pages, results releases, exchange filings and clinicaltrials.gov; every item links to its source and unverifiable fields are left blank.
+- Pipelines (as of December 2026, 102 companies, 640 assets; refreshed quarterly per `research/BRIEF_REFRESH.md`) come from company pipeline pages, results releases, exchange filings and clinicaltrials.gov; every item links to its source and unverifiable fields are left blank.
 - Principle: missing is better than invented. Anything not verified from a primary source is marked 待核实 (to be verified) or left blank.
 - Sources include company 10-K / 20-F filings, company results releases and, for stock charts, Digrin monthly adjusted prices (local currency, quarter-end samples).
-- Open data gaps (December 2026): 13 of 379 product rows still have an unverified LOE region (mainly J&J Tremfya and Erleada in the EU, Daiichi Sankyo Lixiana, Sun Ilumya, and segment-level rows at private companies); 16 companies, mostly Indian generics makers, publish no product-level revenue; Eurofarma has no pipeline yet.
+- Open data gaps (December 2026): 1 of 379 product rows still has an unverified LOE region (Jazz Rylaze / Enrylaze); 16 companies, mostly Indian generics makers, publish no product-level revenue.
 
 ## Rebuilding and checking
 

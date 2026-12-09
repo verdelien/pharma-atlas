@@ -13,10 +13,10 @@
       "loe": [
         {
           "region": "All",
-          "value": null,
-          "note": "No single regional LOE date verified for this aggregate row. CSL 2025 Annual Report Note 3 reports Peri-Operative Bleeding as a revenue category, not standalone Kcentra sales; a Kcentra-only patent or orphan-exclusivity date cannot be assigned to the whole category.",
+          "value": "Plasma-derived product category; no single date",
+          "note": "CSL reports Peri-Operative Bleeding as a revenue category (Annual Report 2025, Note 3), not standalone Kcentra sales. The category spans several products; CSL gives no LOE date for it.",
           "src": "https://investors.csl.com/annualreport/2025/102/",
-          "note_zh": "未核实该汇总行存在单一的区域独占期结束日期。CSL 2025年年报附注3将围手术期出血列为收入类别,而非Kcentra单独销售额;仅针对Kcentra的专利或孤儿药独占期日期不能适用于整个类别。"
+          "note_zh": "CSL 把围手术期出血作为收入类别披露(2025 年年报附注 3),不是 Kcentra 单品销售。该类别包含多个产品,CSL 没有给出 LOE 日期。"
         }
       ]
     }

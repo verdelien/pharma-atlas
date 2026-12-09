@@ -71,7 +71,7 @@
       },
       "phase": "2",
       "ta": "Hematology",
-      "origin": null,
+      "origin": "acquired",
       "next": {
         "en": "PAXIS Phase 2 and PACIFICA Phase 3 results",
         "zh": "PAXIS II期和PACIFICA III期结果",
@@ -93,7 +93,7 @@
       },
       "phase": "3",
       "ta": "Hematology",
-      "origin": null,
+      "origin": "acquired",
       "next": {
         "en": "Phase 2/3 results",
         "zh": "II/III期结果",
@@ -134,7 +134,7 @@
       },
       "phase": null,
       "ta": "Immunology",
-      "origin": null,
+      "origin": "licensed",
       "next": {
         "en": "FDA resubmission",
         "zh": "FDA重新提交",
@@ -197,6 +197,22 @@
     [
       "Vonjo investor event: JAK2 and IRAK1 mechanism, 2023",
       "https://www.sobi.com/sites/sobi/files/pr/Vonjo_Investor_Event.pdf"
+    ],
+    [
+      "Sobi completes acquisition of CTI BioPharma (Vonjo), 2023",
+      "https://www.sobi.com/en/press-releases/sobi-completes-acquisition-cti-biopharma-corp-2139734"
+    ],
+    [
+      "Sobi completes acquisition of Dova Pharmaceuticals (Doptelet), 2019",
+      "https://www.sobi.com/en/press-releases/sobi-successfully-completes-acquisition-dova-pharmaceuticals-1744009"
+    ],
+    [
+      "Sobi/Selecta SEL-212 licensing agreement closing, 2020",
+      "https://sobi.com/en/press-releases/sobi-and-selecta-announce-closing-previously-announced-strategic-licensing-agreement"
+    ],
+    [
+      "Sobi: FDA accepts BLA for NASP (formerly SEL-212)",
+      "https://sobi.com/en/press-releases/fda-accepts-biologics-license-application-sobis-nasp-patients-uncontrolled-gout-2389168"
     ]
   ],
   "gaps": [
@@ -210,6 +226,6 @@
     "The February 2026 acquisition source is older than June 2026; current development is cross-checked against October materials.",
     "Olezarsen’s sHTG programme was removed following EU approval on November 17, 2026. The October phase counts remain a historical company snapshot.",
     "Pozdeutinurad’s REDUCE 1 topline readout is expected in Q1 2027 before the mid-2027 FDA filing. Lacutamab’s 2027 accelerated-approval filing plan does not establish that its confirmatory Phase 3 trial has begun.",
-    "Origins of pacritinib, avatrombopag and NASP, and NASP’s precise molecular mechanism remain unverified. Emapalumab origin and pacritinib mechanism use historical sources older than June 2026."
+    "NASP's precise molecular mechanism remains unverified; origins of pacritinib and avatrombopag (acquired with CTI, 2023, and Dova, 2019) and NASP (licensed from Selecta, 2020) come from deal releases older than June 2026. Emapalumab origin and pacritinib mechanism use historical sources older than June 2026."
   ]
 }

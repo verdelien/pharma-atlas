@@ -181,7 +181,7 @@
     {
       "name": "NS-229",
       "code": "NS-229",
-      "modality": null,
+      "modality": "small molecule",
       "target": {
         "en": "JAK1 inhibition",
         "zh": "JAK1抑制"
@@ -309,12 +309,16 @@
     [
       "MCO-010 Japan commercialization agreement, November 24, 2026",
       "https://www.nippon-shinyaku.co.jp/english/ir/ir_news.php?id=3855"
+    ],
+    [
+      "NS-229 chemical structure (small-molecule JAK1 inhibitor), 2026 paper",
+      "https://pubmed.ncbi.nlm.nih.gov/41633022"
     ]
   ],
   "gaps": [
     "No company-wide phase totals were verified; counts is null.",
     "RGX-121 Phase 3 represents the pivotal part of the combined Phase I/II/III CAMPSIITE study, identified in the May 2026 company deck before June 2026. The November filing confirms the programme remains on clinical hold; no dated resolution or BLA resubmission was verified.",
-    "Deramiocel has no verified single molecular target; NS-229 modality remains unverified. Most selected assets have no verified dated next milestone.",
+    "Deramiocel has no verified single molecular target. NS-229 is a small molecule per its published chemical name (PubMed 41633022). Most selected assets have no verified dated next milestone.",
     "Tadekinig phase 3 is supported by the September 2021 sponsor protocol; the November 2026 pipeline supplies its current BLA-preparation status.",
     "Historical sources before June 2026 establish mechanisms or provenance only: the 2024 deramiocel agreement, selexipag and NS-229 releases, and January 2026 Chugai pipeline.",
     "Fenfluramine retains the Japanese Phase 3 status in Nippon Shinyaku's November pipeline; UCB's filed CDKL5 programme and 2029 Rett readout concern the partner portfolio, without verified Japanese timing.",

@@ -126,7 +126,10 @@
         },
         {
           "region": "Japan",
-          "value": null
+          "value": "2028-12",
+          "note": "Compound patents JP 4128138 / 4109288 incl. 5-year extensions expire 2028-12-25 per J-PlatPat data compiled by Yakka Lab (third-party); re-examination period already ended. Daiichi Sankyo's own notice of 26 Aug 2026 (https://nk.jiho.jp/adtext/304703) confirms both patents carry 5-year extensions but gives no date; its 2026-2030 plan lists Lixiana patent expiry as a challenge. No generic launch date announced.",
+          "src": "https://yakkalab.jp/drug/3339002F3022",
+          "note_zh": "据 Yakka Lab(第三方)整理的 J-PlatPat 数据,化合物专利 JP 4128138 / 4109288 含 5 年延长后于 2028-12-25 到期;再审查期已结束。Daiichi Sankyo 2026 年 8 月 26 日的公告(https://nk.jiho.jp/adtext/304703)确认两项专利均有 5 年延长,但未给出日期;其 2026–2030 年计划把 Lixiana 专利到期列为挑战。尚未公布仿制药上市日期。"
         }
       ]
     }

@@ -21,7 +21,7 @@
       },
       "phase": "reg",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "US approval decision in Sjögren's disease expected (pending US approval)",
         "zh": "预计美国就干燥综合征(Sjögren's disease)作出审批决定(尚待美国批准)",
@@ -280,17 +280,21 @@
     [
       "Meet Novartis Management presentation, November 19, 2026",
       "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
+    ],
+    [
+      "Novartis ianalumab ITP Phase III release (origin: early MorphoSys collaboration)",
+      "https://www.novartis.com/news/media-releases/novartis-ianalumab-phase-iii-trial-meets-primary-endpoint-itp-demonstrating-statistically-significant-improvement-time-treatment-failure"
     ]
   ],
   "gaps": [
     "No complete company-reported phase-count breakdown was verified; counts is null, not a count of selected items.",
-    "Ianalumab discovery origin was not established precisely; origin remains null.",
     "Ganaplacide/lumefantrine review decision date not verified (next.when null); ianalumab, del-zota and pelabresib timing follows the November 19, 2026 Meet Novartis Management presentation, which gives quarters/years, not exact action dates.",
     "del-zota is an antibody–oligonucleotide conjugate, represented by the allowed modality 'other'; del-brax uses antibody-conjugated siRNA.",
     "Historical sources older than 2026-06 are used only for provenance: MorphoSys (2024) and Chinook (2023), not current stage or catalyst timing. Anthos (2025) supports abelacimab provenance/mechanism; the April 2026 PTC release supports votoplam mechanism.",
     "Approved remibrutinib and other marketed assets with only unfiled extensions are excluded under the brief. HARBOR and HORIZON setbacks remain in watch rather than being presented as upcoming successful catalysts.",
     "Abelacimab originated at Novartis, was licensed to Anthos, and returned through the Anthos acquisition. origin is 'internal' for discovery provenance; this does not imply uninterrupted internal ownership.",
     "The November 2022 ganaplacide/MMV release establishes joint research and development only; current registration status comes from Q3 2026.",
-    "December 2026 refresh: no approvals, discontinuations or phase changes found for the selected items between 2026-11-18 and 2026-12-08; farabursen Phase III start (planned by end-2026) not yet confirmed, so not added."
+    "December 2026 refresh: no approvals, discontinuations or phase changes found for the selected items between 2026-11-18 and 2026-12-08; farabursen Phase III start (planned by end-2026) not yet confirmed, so not added.",
+    "Ianalumab origin is set to internal: Novartis says it came from an early research collaboration with MorphoSys (platform-based discovery, not an in-licence of a finished asset); Novartis acquired MorphoSys in 2024."
   ]
 }

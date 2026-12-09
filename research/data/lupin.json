@@ -18,7 +18,7 @@
       },
       "phase": "reg",
       "ta": "Bone",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.lupin.com/integrated-report-2026/intellectual-capital.html"
     },
@@ -48,14 +48,14 @@
       },
       "phase": null,
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.lupin.com/integrated-report-2026/intellectual-capital.html"
     },
     {
       "name": "telacebec",
       "code": "Q203",
-      "modality": null,
+      "modality": "small molecule",
       "target": null,
       "ind": {
         "en": "Buruli ulcer; also tuberculosis and leprosy development",
@@ -63,7 +63,7 @@
       },
       "phase": "2",
       "ta": "Infectious disease",
-      "origin": null,
+      "origin": "co-developed",
       "next": null,
       "src": "https://www.tballiance.org/tb-alliance-and-lupin-announce-collaboration-to-advance-and-commercialize-telacebec-for-multiple-neglected-diseases/"
     }
@@ -122,13 +122,17 @@
     [
       "ET Pharma: CDSCO approval of Lupin nivolumab biosimilar, October 19, 2026",
       "https://pharma.economictimes.indiatimes.com/news/drug-approvals-and-launches/lupin-gets-cdsco-nod-for-nivolumab-biosimilar/135025868"
+    ],
+    [
+      "PubChem: telacebec small-molecule record",
+      "https://pubchem.ncbi.nlm.nih.gov/compound/Telacebec"
     ]
   ],
   "gaps": [
     "No complete current asset-by-phase pipeline or company phase totals verified.",
     "Numbered phase for pembrolizumab remains undisclosed in reviewed company materials; null.",
     "Denosumab registration reflects Japan submission; aflibercept registration reflects India submission. Later decisions in these markets were not verified.",
-    "Targets, asset-specific milestone dates and origins other than aflibercept were not established; null. Telacebec collaboration responsibilities do not establish discovery origin.",
+    "Targets and asset-specific milestone dates were not established; null. Denosumab and pembrolizumab biosimilars are recorded internal as Lupin's own biosimilar programs (FY2026 review names no partner). Telacebec is co-developed: TB Alliance (which in-licensed it from Qurient) leads development under a January 2026 global collaboration with Lupin; modality small molecule per PubChem.",
     "Ranibizumab and pegfilgrastim are already approved and excluded.",
     "The January 2026 TB Alliance release predates June 2026; its active Phase 2 Buruli ulcer study supplies telacebec's phase. The FY2026 review covers the year ending March 2026; November quarterly materials provide no newer numbered phases for these assets.",
     "approved 2026-10 (India, CDSCO; reported October 19, 2026): nivolumab biosimilar (oncology), removed. No Lupin press release on this approval was found, so the source is ET Pharma news. Lupin releases to 2026-12-08 otherwise cover generic approvals and the European ranibizumab launch only."

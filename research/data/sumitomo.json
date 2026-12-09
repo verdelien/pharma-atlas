@@ -18,7 +18,7 @@
       },
       "phase": "reg",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.sumitomo-pharma.com/rd/pipeline_new-medicine/pipeline.html"
     },
@@ -239,12 +239,17 @@
     [
       "Q2 FY2026 presentation: pipeline and milestone table, October 30, 2026",
       "https://www.sumitomo-pharma.com/ir/library/presentation/assets/pdf/eir20261030.pdf"
+    ],
+    [
+      "FY2013 supplementary data: lurasidone origin in-house, May 8, 2014",
+      "https://www.sumitomo-pharma.com/ir/library/financial_results_summary/assets/pdf/ebr20140508_4.pdf"
     ]
   ],
   "gaps": [
     "No reported phase counts located. Phase 1/2 is represented as Phase 2.",
     "US raguneprocel is a regional development program for a product conditionally approved in Japan; retained because regenerative development is a major company focus.",
     "Enzomenib and DSP-0038 are labelled in-house by the company despite joint research with Kyoto University and Recursion respectively. Nuvisertib is labelled in-house (former Tolero). Lurasidone’s origin and target remain unverified.",
-    "Fiscal Q1 FY2027 maps to calendar Q2 2027, Q4 FY2026 to calendar Q1 2027, and Q3 FY2026 to calendar Q4 2026. No next milestone was verified for the remaining seven programmes. Cell-therapy target fields describe the cell product rather than a molecular target."
+    "Fiscal Q1 FY2027 maps to calendar Q2 2027, Q4 FY2026 to calendar Q1 2027, and Q3 FY2026 to calendar Q4 2026. No next milestone was verified for the remaining seven programmes. Cell-therapy target fields describe the cell product rather than a molecular target.",
+    "Lurasidone origin set to internal from the company's FY2013 supplementary data (origin: in-house), a 2014 source."
   ]
 }

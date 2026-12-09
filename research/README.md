@@ -70,10 +70,9 @@ Run `make` before committing. When you change counts that the Method page quotes
 
 ## Known gaps (December 2026)
 
-- 13 product rows still have an unverified LOE region (listed by `page_audit.js` and on the Method page).
+- 1 product row still has an unverified LOE region (Jazz Rylaze / Enrylaze; listed by `page_audit.js` and on the Method page).
 - 16 companies disclose no product-level revenue (mostly Indian generics makers and plasma companies); left blank.
-- Eurofarma has no pipeline file.
-- Pipeline fields not yet filled: `next` milestone for 410 of 635 assets, `origin` for 201, `modality` for 24 (December 2026).
+- Pipeline fields not yet filled: `next` milestone for 410 of 640 assets, `origin` for 65, `modality` for 8 (December 2026).
 
 ## Quarterly refresh
 

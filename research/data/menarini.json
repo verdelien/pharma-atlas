@@ -10,7 +10,7 @@
     {
       "name": "bofanglutide",
       "code": "GZR18",
-      "modality": null,
+      "modality": "peptide",
       "target": {
         "en": "GLP-1 receptor agonist",
         "zh": "GLP-1受体激动剂"
@@ -216,11 +216,15 @@
     [
       "MEN1309 Oxford collaboration, November 2014",
       "https://www.menarini.com/en-us/news/news-detail/the-menarini-group-new-molecule-against-lymphomas-and-solid-tumors.html"
+    ],
+    [
+      "Gan & Lee pipeline: bofanglutide among peptide-based biologics",
+      "https://www.ganleepipeline.com/list/6"
     ]
   ],
   "gaps": [
     "No company-reported phase totals or current quarterly financial release verified for this private company.",
-    "Bofanglutide's precise modality was not established in reviewed company sources; null.",
+    "Bofanglutide modality (peptide) comes from licensor Gan & Lee's pipeline page, which lists it under peptide-based therapies.",
     "Bofanglutide Phase 3 refers to completed China pivotal development; a global program is planned with no stated start date.",
     "No next milestone verified for MEN1611, MEN1309, MEN2312, MEN2501 or the elacestrant Phase 3 expansions.",
     "MEN1611's Phase 2 breast cancer study is supported by a registry last updated March 2026, before June 2026; the company also lists earlier breast and colorectal studies.",

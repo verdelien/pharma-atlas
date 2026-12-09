@@ -27,7 +27,7 @@
       },
       "phase": "3",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
     },
@@ -67,7 +67,7 @@
       },
       "phase": "reg",
       "ta": "Ophthalmology",
-      "origin": null,
+      "origin": "acquired",
       "next": {
         "en": "US FDA decision expected by July 2027",
         "zh": "预计美国FDA于2027年7月前作出决定",
@@ -89,7 +89,7 @@
       },
       "phase": "3",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Potential US/EU approval, subject to filing and review",
         "zh": "潜在美国/欧盟批准，取决于申报和审评",
@@ -111,7 +111,7 @@
       },
       "phase": "3",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
     },
@@ -244,10 +244,30 @@
     [
       "FDA approval of Wilserdly for adjuvant early breast cancer, November 23, 2026",
       "https://www.roche.com/investors/updates/inv-update-2026-11-23"
+    ],
+    [
+      "Divarasib discovered by Roche and Genentech researchers, October 25, 2026",
+      "https://www.roche.com/investors/updates/inv-update-2026-10-25"
+    ],
+    [
+      "Giredestrant discovery paper by Genentech scientists (J Med Chem 2021)",
+      "https://pubmed.ncbi.nlm.nih.gov/34251202/"
+    ],
+    [
+      "Trontinemab uses Roche proprietary Brainshuttle technology, CTAD IR event October 2024",
+      "https://assets.roche.com/f/176343/x/30ffda4dd0/ctad-ir-event-oct-31-2024-finalfor-pdf.pdf"
+    ],
+    [
+      "Sesen Bio 8-K: Roche asset purchase of EBI-031 IP, July 2022",
+      "https://www.sec.gov/Archives/edgar/data/1485003/000148500322000092/sesn-20220718.htm"
+    ],
+    [
+      "Antibody Society database: vamikibart = RG6179 = EBI-031",
+      "https://db.antibodysociety.org/db0/1210/"
     ]
   ],
   "gaps": [
-    "Origins of giredestrant, fenebrutinib, vamikibart, divarasib and trontinemab were not explicitly established by the opened sources; origin is null.",
+    "Fenebrutinib origin remains null: no opened source states where it was discovered. Other origins come from sources before June 2026 except divarasib (October 2026 release): giredestrant from the 2021 Genentech discovery paper; trontinemab from Roche's proprietary Brainshuttle platform (2024 IR deck); vamikibart (EBI-031) was licensed from Eleven Bio in 2016, then its IP was bought outright from Sesen Bio in 2022, so it is classed as acquired.",
     "No dated next milestone was verified for trontinemab, enicepatide or petrelintide; next is null. Phase 3 status is from the October 2026 pipeline, not the older Phase 2 releases.",
     "The March 2026 petrelintide release and 2025 annual report published before 2026-06 are used only for mechanism and transaction history. Current stages and indications use October 2026 sources.",
     "Counts combine company-published NME and additional-indication components. Individual assets can occupy several stages; these counts are not directly comparable with companies reporting unique molecules.",

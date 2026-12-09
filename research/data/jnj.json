@@ -299,6 +299,7 @@
     "Ramantamig is represented as other for its trispecific format; JNJ-4804 is a co-formulated antibody pair.",
     "Talquetamab discovery provenance uses Genmab’s H1 2025 filing, before June 2026; its current filing status uses the October 2026 J&J pipeline.",
     "JNJ-7528 origin: J&J's release does not name it; 'acquired with Proteologix (PX128)' rests on trade press (BioPharma Dive).",
-    "Pasritamig: discovered by J&J using Zymeworks' licensed Azymetric platform (Zymeworks filings); recorded as internal. Ramantamig: J&J does not say whether a licensed platform was used."
+    "Pasritamig: discovered by J&J using Zymeworks' licensed Azymetric platform (Zymeworks filings); recorded as internal. Ramantamig: J&J does not say whether a licensed platform was used.",
+    "Origin remains null for bleximenib and JNJ-4804: the opened J&J releases describe them without stating discovery provenance (JNJ-4804 is a fixed-dose combination of guselkumab and golimumab)."
   ]
 }

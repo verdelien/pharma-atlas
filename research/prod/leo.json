@@ -10,10 +10,10 @@
       "loe": [
         {
           "region": "All",
-          "value": null,
-          "note": "No single regional LOE date verified for this portfolio. LEO 2025 Annual Report identifies three strategic brands, Adtralza/Adbry, Anzupgo and Spevigo, and reports revenue by portfolio (Note 2.1). Their individual patents or regulatory exclusivities cannot establish a common date for this row.",
+          "value": "Portfolio of several products; no single date",
+          "note": "LEO reports strategic brands as a portfolio (Annual Report 2025, Note 2.1): Adtralza/Adbry, Anzupgo and Spevigo; each has its own patents and exclusivities.",
           "src": "https://leo-pharma.com/wp-content/uploads/sites/8/2026/07/leo-pharma_ar-2025.pdf",
-          "note_zh": "未核实该组合存在单一的区域独占期结束日期。LEO 2025年年报确认三个战略品牌Adtralza/Adbry、Anzupgo和Spevigo,并按组合报告收入(附注2.1)。它们各自的专利或监管独占期不能确定该行的共同日期。"
+          "note_zh": "LEO 把战略品牌作为组合披露(2025 年年报附注 2.1):Adtralza/Adbry、Anzupgo 和 Spevigo;各产品有各自的专利和独占期。"
         }
       ]
     },

@@ -21,7 +21,7 @@
       },
       "phase": "reg",
       "ta": "Bone",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Health Canada and US FDA filings in the next company quarter (Q3 FY27)",
         "zh": "下一公司季度(FY27第三季度)向加拿大卫生部和美国FDA提交申报",
@@ -43,7 +43,7 @@
       },
       "phase": "reg",
       "ta": "Respiratory",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "US FDA filing during company FY27",
         "zh": "公司FY27期间向美国FDA提交申报",
@@ -65,7 +65,7 @@
       },
       "phase": "3",
       "ta": "Ophthalmology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.aurobindo.com/api/uploads/resultsannouncement/Earnings-Presentation_Q2FY27.pdf"
     },
@@ -83,7 +83,7 @@
       },
       "phase": null,
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Regulatory filing",
         "zh": "监管申报",
@@ -140,11 +140,15 @@
     [
       "Reference tocilizumab mechanism",
       "https://www.roche.com/solutions/pharma/productid-42bf9d08-8573-491a-944a-fdbc030ec44b"
+    ],
+    [
+      "CuraTeQ corporate presentation, Aug 2026 (in-house biosimilar development; pipeline)",
+      "https://www.cphi-online.com/brochure/curateq-corporate-presentation-2/file.pdf"
     ]
   ],
   "gaps": [
     "No conventional full-group innovative-drug pipeline or published phase totals verified.",
-    "Biosimilar targets follow company descriptions of the named reference molecules; candidate-specific binding data and discovery origins remain unverified. Detailed lead indications remain broad.",
+    "Biosimilar targets follow company descriptions of the named reference molecules; candidate-specific binding data remain unverified; origins are set to internal from CuraTeQ's August 2026 corporate presentation (in-house biosimilar development, no partner named). Detailed lead indications remain broad.",
     "BP08 has completed a pivotal study but its numeric phase is not explicit; phase is null.",
     "Preclinical trastuzumab SC and pertuzumab programs are excluded because clinical entry is still prospective.",
     "Already marketed biosimilars are excluded; the selection is therefore limited to four assets.",

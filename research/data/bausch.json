@@ -28,7 +28,7 @@
     {
       "name": "amiselimod",
       "code": "MT-1303",
-      "modality": null,
+      "modality": "small molecule",
       "target": {
         "en": "S1P modulation",
         "zh": "S1P 调节"
@@ -94,6 +94,10 @@
     [
       "Salix amiselimod license from Mitsubishi Tanabe, April 25, 2019",
       "https://ir.bauschhealth.com/news-releases/archive/2019/04-25-2019-120121409"
+    ],
+    [
+      "PubChem: amiselimod small-molecule record",
+      "https://pubchem.ncbi.nlm.nih.gov/compound/16129483"
     ]
   ],
   "gaps": [
@@ -102,6 +106,6 @@
     "Amiselimod is retained at Phase 2 based on its completed development bar and opportunity-review status, not treated as an initiated Phase 3 program. The illustrative bar is not milestone guidance.",
     "Counts is null: no company-published counts by phase were verified.",
     "Larsucosterol acquired origin is documented in the Q1 2026 filing, which is older than 2026-06; current Phase 3 status comes from October 2026.",
-    "No company-guided future drug milestone/date was verified. Amiselimod modality remains null; larsucosterol code remains unverified. The 2019 license and March 2025 DURECT filing predate 2026-06 and support provenance/mechanism only."
+    "No company-guided future drug milestone/date was verified. Amiselimod modality (small molecule) is from the PubChem record, not a company source; larsucosterol code remains unverified. The 2019 license and March 2025 DURECT filing predate 2026-06 and support provenance/mechanism only."
   ]
 }

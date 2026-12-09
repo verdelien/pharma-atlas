@@ -93,7 +93,7 @@
       },
       "phase": "1",
       "ta": "Infectious disease",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.grifols.com/en/view-news/-/news/gigagen-doses-first-patient-in-phase-1-trial-of-recombinant-polyclonal-drug-candidate-giga-2339-for-hepatitis-b-virus"
     }
@@ -156,6 +156,10 @@
     [
       "GigaGen acquisition closing including GIGA-564, March 2021",
       "https://www.grifols.com/en/view-news/-/news/grifols-reinforces-its-innovation-strategy-after-completing-the-acquisition-of-gigagen-to-boost-a-novel-method-to-generate-a-wide-range-of-immunoglobulins"
+    ],
+    [
+      "GIGA-2339 developed on GigaGen (Grifols subsidiary) platform, IND clearance",
+      "https://grifols.com/en/view-news/-/news/gigagen-receives-fda-clearance-of-ind-application-for-phase-1-trial-of-recombinant-polyclonal-for-hbv-treatment-giga-2339"
     ]
   ],
   "gaps": [
@@ -164,6 +168,7 @@
     "GRF312 phase and license provenance rely on May 21, 2025; GIGA-564 phase relies on April 17, 2026; GIGA-2339 phase relies on November 19, 2024. All are older than June 2026 and remain present in the current pipeline.",
     "No program-specific next milestone was verified for the five selected assets; next is null.",
     "SPARTA is a post-marketing efficacy program for marketed intravenous alpha-1, so it is a watch point rather than an investigational item. Unfiled expansions of approved Xembify/Gamunex and approved fibrinogen indications are excluded.",
-    "GIGA-564 was explicitly in GigaGen's portfolio at Grifols' March 2021 acquisition closing; this provenance source predates June 2026. GIGA-2339 and Alpha-1 SubQ origins remain unverified. The current pipeline chart was reopened; no new company-stated dates were established for the five selected assets."
+    "GIGA-564 was explicitly in GigaGen's portfolio at Grifols' March 2021 acquisition closing; this provenance source predates June 2026. The current pipeline chart was reopened; no new company-stated dates were established for the five selected assets.",
+    "GIGA-2339 origin set to internal: Grifols states it was developed using the platform of its subsidiary GigaGen (IND release, 2024). Alpha-1 SubQ origin remains null; the June 2026 SWIFT-SC release does not state provenance."
   ]
 }

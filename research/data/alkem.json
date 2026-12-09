@@ -18,7 +18,7 @@
       },
       "phase": null,
       "ta": "Respiratory",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.enzene.com/licensing/product-pipeline/"
     },
@@ -33,7 +33,7 @@
       },
       "phase": null,
       "ta": "Bone",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.enzene.com/licensing/product-pipeline/"
     },
@@ -136,6 +136,7 @@
     "No company phase-count breakdown, candidate codes, asset-specific origins or future milestone dates were verified. Targets and emicizumab bispecific modality follow company descriptions of the named reference molecules; Enzene does not disclose candidate-specific binding data.",
     "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
     "On 2026-12-08 the Enzene pipeline page no longer lists the dupilumab, ocrelizumab, risankizumab or emicizumab biosimilars, so they were removed. No reason was given. It now lists benralizumab and romosozumab as Priority I and evolocumab and dulaglutide as Priority II (standby).",
-    "Targets for the benralizumab and romosozumab biosimilars are left null because Enzene names only the therapy area."
+    "Targets for the benralizumab and romosozumab biosimilars are left null because Enzene names only the therapy area.",
+    "Origin: benralizumab and romosozumab biosimilars set internal (Enzene own Priority I development, no partner named). Nivolumab and pembrolizumab biosimilars stay null: Enzene lists them as CDMO projects signed with an unnamed India partner, which fits none of the origin categories cleanly."
   ]
 }

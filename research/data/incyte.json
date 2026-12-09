@@ -109,7 +109,7 @@
       },
       "phase": "3",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Initiate Phase 3 DAWN-302 in previously treated colorectal cancer",
         "zh": "启动既往接受过治疗的结直肠癌III期DAWN-302",
@@ -242,10 +242,14 @@
     [
       "Dermatology Times on povorcitinib STOP-PN Phase 3 results, 2026-12-03",
       "https://dermatologytimes.com/view/phase-3-povorcitinib-trials-meet-primary-endpoints-in-prurigo-nodularis"
+    ],
+    [
+      "Thoracic Cancer review: INCB161734 discovered by Incyte",
+      "https://onlinelibrary.wiley.com/doi/full/10.1111/1759-7714.70203"
     ]
   ],
   "gaps": [
-    "Origins remain unverified for INCB161734 and INCB123667. Additional unverified development codes remain null.",
+    "INCB161734 origin internal per a peer-reviewed review (\"discovered by Incyte Corporation\"). INCB123667 origin remains unverified (null). Additional unverified development codes remain null.",
     "Company categories are proof of concept and pivotal rather than complete numerical phase totals; counts remains null.",
     "INCB123667 retains its ongoing Phase 2 MAESTRA-1 status: enrollment in Phase 3 MAESTRA-2 was discontinued, while MAESTRA-3 initiation is planned for 2026Q4.",
     "Povorcitinib received EU approval in November 2026; registration status here refers to its pending US filing, with potential approval and launch in 2027Q1.",

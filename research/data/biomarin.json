@@ -21,7 +21,7 @@
       },
       "phase": "reg",
       "ta": "Rare disease",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "FDA decision, May 30",
         "zh": "FDA 决定,5 月 30 日",
@@ -65,7 +65,7 @@
       },
       "phase": "3",
       "ta": "Rare disease",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Dose-response data",
         "zh": "剂量反应数据",
@@ -87,7 +87,7 @@
       },
       "phase": "2",
       "ta": "Rare disease",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Program update",
         "zh": "项目更新",
@@ -176,6 +176,18 @@
     [
       "Company-hosted ESPE 2023 vosoritide mechanism presentation",
       "https://medical.biomarin.com/en-us/wp-content/uploads/sites/2/2023/09/ESPE-2023-vosoritide-208-study1.pdf?v=1.1"
+    ],
+    [
+      "BMN 111 (vosoritide) CNP variant developed by BioMarin scientists, JPET 2015",
+      "https://jpet.aspetjournals.org/article/S0022-3565(24)18987-2/abstract"
+    ],
+    [
+      "CEO at Jefferies, November 17, 2026: BMN 333 is an internal asset (Investing.com transcript)",
+      "https://www.investing.com/news/transcripts/biomarin-at-jefferies-global-healthcare-conference-growth-pipeline-and-scale-93CH-5032622"
+    ],
+    [
+      "BMN 351 discovery by BioMarin scientists, MDA March 2026 poster",
+      "https://medical.biomarin.com/en-us/wp-content/uploads/sites/2/2026/03/MDA_2026_BMN-351_Development_Story_poster_MED-BM-0236_MARCH-2026.pdf?v=1.27"
     ]
   ],
   "gaps": [
@@ -183,7 +195,7 @@
     "No complete phase totals verified.",
     "BMN 351 is an antisense oligonucleotide, mapped to permitted modality other; BMN 450 is an enzyme replacement biologic, also other.",
     "BMN 430 is preclinical and excluded.",
-    "Origins remain unverified for vosoritide, BMN 333 and BMN 351; next remains null for BMN 450. The company-hosted September 2023 vosoritide mechanism presentation predates 2026-06 and supports target only.",
+    "Next remains null for BMN 450. The company-hosted September 2023 vosoritide mechanism presentation predates 2026-06 and supports target only. Origins: vosoritide is internal per a 2015 BioMarin-authored JPET paper; BMN 351 per BioMarin's March 2026 discovery poster; BMN 333 per the CEO's November 2026 remarks, taken from a third-party (Investing.com) transcript.",
     "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
     "Phase 1/2 assets are represented as phase 2. BMN 333 is phase 3 as labeled on BioMarin’s medical pipeline; the study is Phase 2/3 and the November presentation expects Phase 2 dose-response data in 2027. This label does not establish that the trial’s Phase 3 component has begun."
   ]
