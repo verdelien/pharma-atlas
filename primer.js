@@ -51,7 +51,7 @@ sections:[
 "<table class='ptab'><thead><tr><th>Company</th><th>Known for</th><th>Examples</th></tr></thead><tbody>"+
 "<tr><td>Johnson &amp; Johnson</td><td>Multiple myeloma, including T-cell-engaging bispecifics; an EGFR×MET bispecific in lung cancer</td><td>teclistamab (Tecvayli), talquetamab (Talvey), daratumumab (Darzalex), amivantamab (Rybrevant)</td></tr>"+
 "<tr><td>Merck &amp; Co. (MSD)</td><td>PD-1 immunotherapy; now adding antibody–drug conjugates (ADCs)</td><td>pembrolizumab (Keytruda); sacituzumab tirumotecan, licensed from Kelun</td></tr>"+
-"<tr><td>AstraZeneca + Daiichi Sankyo</td><td>ADCs built on Daiichi's DXd payload; lung and breast cancer</td><td>trastuzumab deruxtecan (Enhertu), datopotamab deruxtecan (Datroway), osimertinib (Tagrisso)</td></tr>"+
+"<tr><td>AstraZeneca + Daiichi Sankyo</td><td>ADCs built on Daiichi's DXd payload; lung and breast cancer. AstraZeneca's lung franchise also includes the targeted pill osimertinib (Tagrisso), which is not an ADC</td><td>trastuzumab deruxtecan (Enhertu), datopotamab deruxtecan (Datroway)</td></tr>"+
 "<tr><td>Novartis</td><td>Radioligand therapy (a tumour-seeking molecule that carries a radioactive atom); also RNA-based and cell therapies</td><td>lutetium-177 vipivotide tetraxetan (Pluvicto), inclisiran (Leqvio)</td></tr>"+
 "<tr><td>Roche</td><td>Antibodies plus diagnostics; CD20×CD3 bispecifics in lymphoma</td><td>the HER2 franchise (Herceptin, Phesgo), glofitamab (Columvi), mosunetuzumab (Lunsumio), ocrelizumab (Ocrevus)</td></tr>"+
 "<tr><td>Pfizer</td><td>ADCs (from the Seagen acquisition) and vaccines</td><td>brentuximab vedotin (Adcetris), enfortumab vedotin (Padcev), Comirnaty</td></tr>"+
@@ -124,7 +124,7 @@ sections:[
 "<table class='ptab'><thead><tr><th>公司</th><th>主场</th><th>例子</th></tr></thead><tbody>"+
 "<tr><td>Johnson &amp; Johnson</td><td>Multiple myeloma,包括 T-cell engager 类 bispecific;肺癌里的 EGFR×MET bispecific</td><td>teclistamab (Tecvayli), talquetamab (Talvey), daratumumab (Darzalex), amivantamab (Rybrevant)</td></tr>"+
 "<tr><td>Merck &amp; Co. (MSD)</td><td>PD-1 免疫治疗;正在补充 ADC(抗体偶联药物)</td><td>pembrolizumab (Keytruda); sacituzumab tirumotecan, licensed from Kelun</td></tr>"+
-"<tr><td>AstraZeneca + Daiichi Sankyo</td><td>基于 Daiichi 的 DXd payload 的 ADC;肺癌和乳腺癌</td><td>trastuzumab deruxtecan (Enhertu), datopotamab deruxtecan (Datroway), osimertinib (Tagrisso)</td></tr>"+
+"<tr><td>AstraZeneca + Daiichi Sankyo</td><td>基于 Daiichi 的 DXd payload 的 ADC;肺癌和乳腺癌。AstraZeneca 的肺癌产品线还有靶向口服药 osimertinib (Tagrisso),它不是 ADC</td><td>trastuzumab deruxtecan (Enhertu), datopotamab deruxtecan (Datroway)</td></tr>"+
 "<tr><td>Novartis</td><td>Radioligand therapy(能找到肿瘤的分子携带放射性原子);也有 RNA 类和细胞治疗</td><td>lutetium-177 vipivotide tetraxetan (Pluvicto), inclisiran (Leqvio)</td></tr>"+
 "<tr><td>Roche</td><td>抗体加诊断;淋巴瘤里的 CD20×CD3 bispecific</td><td>the HER2 franchise (Herceptin, Phesgo), glofitamab (Columvi), mosunetuzumab (Lunsumio), ocrelizumab (Ocrevus)</td></tr>"+
 "<tr><td>Pfizer</td><td>ADC(来自收购 Seagen)和疫苗</td><td>brentuximab vedotin (Adcetris), enfortumab vedotin (Padcev), Comirnaty</td></tr>"+

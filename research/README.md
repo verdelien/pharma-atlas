@@ -73,4 +73,8 @@ Run `make` before committing. When you change counts that the Method page quotes
 - 13 product rows still have an unverified LOE region (listed by `page_audit.js` and on the Method page).
 - 16 companies disclose no product-level revenue (mostly Indian generics makers and plasma companies); left blank.
 - Eurofarma has no pipeline file.
-- Pipeline fields not yet filled: `next` milestone for ~410 of 641 assets, `origin` for ~200, `modality` for 24.
+- Pipeline fields not yet filled: `next` milestone for 410 of 635 assets, `origin` for 201, `modality` for 24 (December 2026).
+
+## Quarterly refresh
+
+On the 8th of March, June, September and December a scheduled job clones the repo, runs `BRIEF_REFRESH.md` over all companies with parallel agents (change logs in `research/refresh/<YYYY-MM>/`), runs the Chinese pass and `make`, and opens a PR for review. It never merges.
