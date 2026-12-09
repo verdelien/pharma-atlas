@@ -22,7 +22,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of EmpowHER-303 (NCT06435429; HERIZON-BTC-302, NCT06282575, estimated 2028-12) (ClinicalTrials.gov estimate)",
+        "zh": "EmpowHER-303(NCT06435429)主要完成日期;HERIZON-BTC-302(NCT06282575)预计 2028-12 完成(ClinicalTrials.gov 估计)",
+        "when": "2028-04"
+      },
       "src": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/jazz-20260930.htm"
     },
     {
@@ -62,7 +66,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of AMLSG 30-18 Phase 3 (NCT03897127) (ClinicalTrials.gov estimate)",
+        "zh": "AMLSG 30-18 III 期(NCT03897127)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-06"
+      },
       "src": "https://www.jazzpharma.com/science/pipeline"
     },
     {
@@ -77,7 +85,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 CBD-OS DEE study (NCT07723976) (ClinicalTrials.gov estimate)",
+        "zh": "CBD-OS 发育性癫痫性脑病(DEE)III 期研究(NCT07723976)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-09"
+      },
       "src": "https://www.jazzpharma.com/science/pipeline"
     },
     {
@@ -95,7 +107,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 meningioma study (NCT07533942) (ClinicalTrials.gov estimate)",
+        "zh": "脑膜瘤 II 期研究(NCT07533942)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-10"
+      },
       "src": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/jazz-20260930.htm"
     },
     {
@@ -113,7 +129,11 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of KYRON (NCT07600736) (ClinicalTrials.gov estimate)",
+        "zh": "KYRON(NCT07600736)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-01"
+      },
       "src": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-preliminary-data-and-profound-seizure-reductions-with-jzp6979-in-patients-with-kcnt1-related-epilepsy-302957932.html"
     },
     {
@@ -252,10 +272,34 @@
     [
       "Jazz/Redx JZP815 IND release (June 2022; medicinal-chemistry kinase inhibitor, Redx small-molecule discovery)",
       "https://redxpharma.com/wp-content/uploads/2022/06/Redx-Pharma-Jazz-Pharmaceuticals-and-Redx-Announce-Pan-RAF-inhibitor-JZP815-to-Enter-Clinical-Development.pdf"
+    ],
+    [
+      "ClinicalTrials.gov NCT06435429 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06435429"
+    ],
+    [
+      "ClinicalTrials.gov NCT06282575 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06282575"
+    ],
+    [
+      "ClinicalTrials.gov NCT03897127 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT03897127"
+    ],
+    [
+      "ClinicalTrials.gov NCT07723976 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07723976"
+    ],
+    [
+      "ClinicalTrials.gov NCT07533942 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07533942"
+    ],
+    [
+      "ClinicalTrials.gov NCT07600736 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07600736"
     ]
   ],
   "gaps": [
-    "Company-wide numerical phase totals were not verified. No next milestones were established beyond the ACTION and JZP6979 forecasts.",
+    "Company-wide numerical phase totals were not verified.",
     "Zanidatamab is Phase 3 for HERIZON-BTC-302 and the post-T-DXd EmpowHER study in the November Q3 filing. The live webpage labels first-line BTC regulatory; no separate filing was established.",
     "First-line gastroesophageal zanidatamab is already approved and remains excluded. Cannabidiol’s existing-indication capsule filing is not substituted for its Phase 3 DEE programme.",
     "Vyxeos broader AML remains Phase 3 in the November pipeline. The Q3 filing does not include it in the selected development table; its current indication-level status is not reconciled across those two sources.",
@@ -263,6 +307,7 @@
     "Modalities remain unverified for JZP269 and JZP047 (company sources say only \"agonist\"/\"molecule\"). JZP3507 small molecule rests on a company poster calling ONC206 a chemical derivative of small-molecule dordaviprone; JZP815 on its oral, medicinal-chemistry kinase-inhibitor description (2022). Vyxeos is represented as other for its liposomal two-drug formulation.",
     "JZP6979 is Phase 2 in the pipeline chart; the Q3 release describes KYRON as Phase 1b/2a.",
     "The May 2026 JZP898 asset-purchase agreement predates June 2026 and supports provenance; current phases use November 2026 materials.",
-    "JZP6979 initial KYRON data were presented on 2026-12-04; Jazz gave no new dated milestone, so next is null."
+    "JZP6979 initial KYRON data were presented on 2026-12-04 with no new dated company milestone; next uses the KYRON ClinicalTrials.gov primary-completion estimate.",
+    "December 2026 final pass: next for zanidatamab, Vyxeos, cannabidiol DEE, JZP3507 and JZP6979 are ClinicalTrials.gov primary-completion estimates, not company guidance. Next remains null for Phase 1 JZP815, JZP898, JZP269 and JZP047 (no stated milestone; CT.gov estimates not used for Phase 1). JZP269/JZP047 modality still unverified (November 2026 pipeline PDF describes JZP269 only as an OX2R agonist discovered with Evotec)."
   ]
 }

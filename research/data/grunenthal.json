@@ -38,7 +38,11 @@
       "phase": "3",
       "ta": "Other",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 MSB-DR004 (NCT06325566) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 MSB-DR004(NCT06325566)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-07"
+      },
       "src": "https://www.grunenthal.com/science/pipeline"
     },
     {
@@ -56,7 +60,11 @@
       "phase": "2",
       "ta": "Rare disease",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 tegacorat trial in boys aged 4 to <7 (NCT07911995) (ClinicalTrials.gov estimate)",
+        "zh": "tegacorat 在 4 岁至不满 7 岁男孩中的 II 期试验(NCT07911995)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2030-01"
+      },
       "src": "https://www.grunenthal.com/science/clinical-trial-transparency/data-clinical-trials"
     },
     {
@@ -144,12 +152,21 @@
     [
       "Grünenthal proprietary NaV1.8 inhibitor Phase I release (Feb 2026)",
       "https://prnewswire.com/news-releases/grunenthals-proprietary-nav-1-8-inhibitor-enters-clinical-development-302691460.html"
+    ],
+    [
+      "ClinicalTrials.gov record NCT06325566",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06325566"
+    ],
+    [
+      "ClinicalTrials.gov record NCT07911995",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07911995"
     ]
   ],
   "gaps": [
     "Latest financial release verified is March 2026, older than June 2026; no newer interim results verified.",
     "Counts by phase not published in reviewed sources.",
     "Pipeline narrative still describes planned Phase 2 starts; current company trial register establishes tegacorat and GRT7040 Phase 2 status.",
-    "Qutenza acquisition provenance uses a February 2025 company release, older than June 2026. Qutenza/rexlemestrocel-L molecular targets and the exact modalities of GRT7040/GRT7041 remain unverified (releases say only \"compound\"/\"orally administered\"). GRT7041 internal origin rests on Grünenthal’s February 2026 \"proprietary\" release, older than June 2026. GRT7040 timing is stated as early 2028; when retains the year without guessing a quarter. Other next dates remain unverified."
+    "Qutenza acquisition provenance uses a February 2025 company release, older than June 2026. Qutenza/rexlemestrocel-L molecular targets and the exact modalities of GRT7040/GRT7041 remain unverified (releases say only \"compound\"/\"orally administered\"). GRT7041 internal origin rests on Grünenthal’s February 2026 \"proprietary\" release, older than June 2026. GRT7040 timing is stated as early 2028; when retains the year without guessing a quarter.",
+    "Rexlemestrocel-L and tegacorat next dates are ClinicalTrials.gov estimates (tegacorat Phase 2 not yet recruiting). GRT7041 (Phase 1) has no stated milestone. GRT7040/GRT7041 modality still unverified: company pages say only \"molecule\"/\"compound\"."
   ]
 }

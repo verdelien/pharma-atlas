@@ -22,7 +22,11 @@
       "phase": "3",
       "ta": "Other",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 trial NCT07428538 (ClinicalTrials.gov estimate)",
+        "zh": "III 期试验 NCT07428538 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-11"
+      },
       "src": "https://www.bauschhealth.com/siteassets/pdf/bauschhealth-rd-pipeline-october-2026.pdf"
     },
     {
@@ -98,6 +102,10 @@
     [
       "PubChem: amiselimod small-molecule record",
       "https://pubchem.ncbi.nlm.nih.gov/compound/16129483"
+    ],
+    [
+      "ClinicalTrials.gov NCT07428538 (larsucosterol Phase 3)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07428538"
     ]
   ],
   "gaps": [
@@ -106,6 +114,7 @@
     "Amiselimod is retained at Phase 2 based on its completed development bar and opportunity-review status, not treated as an initiated Phase 3 program. The illustrative bar is not milestone guidance.",
     "Counts is null: no company-published counts by phase were verified.",
     "Larsucosterol acquired origin is documented in the Q1 2026 filing, which is older than 2026-06; current Phase 3 status comes from October 2026.",
-    "No company-guided future drug milestone/date was verified. Amiselimod modality (small molecule) is from the PubChem record, not a company source; larsucosterol code remains unverified. The 2019 license and March 2025 DURECT filing predate 2026-06 and support provenance/mechanism only."
+    "Amiselimod modality (small molecule) is from the PubChem record, not a company source; larsucosterol code remains unverified. The 2019 license and March 2025 DURECT filing predate 2026-06 and support provenance/mechanism only.",
+    "Larsucosterol next is a ClinicalTrials.gov primary-completion estimate (NCT07428538), not company guidance. next not filled for amiselimod: no stated milestone and no active registered trial (NCT04857112 completed 2024)."
   ]
 }

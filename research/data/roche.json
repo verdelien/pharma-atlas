@@ -28,7 +28,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of pionERA (NCT06065748) (ClinicalTrials.gov estimate)",
+        "zh": "pionERA(NCT06065748)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-04"
+      },
       "src": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
     },
     {
@@ -45,7 +49,7 @@
       },
       "phase": "reg",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Potential US approvals in RMS and PPMS",
         "zh": "RMS和PPMS潜在美国批准",
@@ -112,7 +116,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of TRONTIER 1 and 2 (NCT07169578, NCT07170150) (ClinicalTrials.gov estimate)",
+        "zh": "TRONTIER 1 和 2(NCT07169578、NCT07170150)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-02"
+      },
       "src": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
     },
     {
@@ -152,7 +160,11 @@
       "phase": "3",
       "ta": "Metabolic",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Enith1 (NCT07351045) (ClinicalTrials.gov estimate)",
+        "zh": "Enith1(NCT07351045)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-03"
+      },
       "src": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
     },
     {
@@ -170,7 +182,11 @@
       "phase": "3",
       "ta": "Metabolic",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of ZUPREME-4 (NCT07843485) (ClinicalTrials.gov estimate)",
+        "zh": "ZUPREME-4(NCT07843485)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-10"
+      },
       "src": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
     }
   ],
@@ -264,15 +280,39 @@
     [
       "Antibody Society database: vamikibart = RG6179 = EBI-031",
       "https://db.antibodysociety.org/db0/1210/"
+    ],
+    [
+      "ClinicalTrials.gov NCT06065748 (giredestrant pionERA)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06065748"
+    ],
+    [
+      "Genentech J Med Chem 2018: Discovery of GDC-0853 (fenebrutinib)",
+      "https://pubmed.ncbi.nlm.nih.gov/29457982"
+    ],
+    [
+      "ClinicalTrials.gov NCT07169578 (TRONTIER 1)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07169578"
+    ],
+    [
+      "ClinicalTrials.gov NCT07170150 (TRONTIER 2)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07170150"
+    ],
+    [
+      "ClinicalTrials.gov NCT07351045 (enicepatide Enith1)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07351045"
+    ],
+    [
+      "ClinicalTrials.gov NCT07843485 (petrelintide ZUPREME-4)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07843485"
     ]
   ],
   "gaps": [
-    "Fenebrutinib origin remains null: no opened source states where it was discovered. Other origins come from sources before June 2026 except divarasib (October 2026 release): giredestrant from the 2021 Genentech discovery paper; trontinemab from Roche's proprietary Brainshuttle platform (2024 IR deck); vamikibart (EBI-031) was licensed from Eleven Bio in 2016, then its IP was bought outright from Sesen Bio in 2022, so it is classed as acquired.",
-    "No dated next milestone was verified for trontinemab, enicepatide or petrelintide; next is null. Phase 3 status is from the October 2026 pipeline, not the older Phase 2 releases.",
     "The March 2026 petrelintide release and 2025 annual report published before 2026-06 are used only for mechanism and transaction history. Current stages and indications use October 2026 sources.",
     "Counts combine company-published NME and additional-indication components. Individual assets can occupy several stages; these counts are not directly comparable with companies reporting unique molecules.",
     "Divarasib remained Phase 3 at the pipeline cutoff despite positive results and a company-listed potential approval in 2027; no submitted application was verified.",
     "approved 2026-11-23: giredestrant/Wilserdly (adjuvant ER+/HER2- early breast cancer), removed; the item is kept as the remaining giredestrant Phase III programmes (pionERA, heredERA). The advanced-breast-cancer (ESR1m, with everolimus) indication was approved on 2026-11-16 and is also excluded.",
-    "Vamikibart guidance is by July 2027, without a verified exact decision date. No readout dates were verified for pionERA or heredERA."
+    "Vamikibart guidance is by July 2027, without a verified exact decision date. No readout dates were verified for pionERA or heredERA.",
+    "Origins: fenebrutinib internal per Genentech's 2018 J Med Chem discovery paper (pre-June 2026). Other origins come from sources before June 2026 except divarasib (October 2026 release): giredestrant from the 2021 Genentech discovery paper; trontinemab from Roche's proprietary Brainshuttle platform (2024 IR deck); vamikibart (EBI-031) was licensed from Eleven Bio in 2016, then its IP was bought outright from Sesen Bio in 2022, so it is classed as acquired.",
+    "No company-dated next milestone was verified for giredestrant (pionERA/heredERA), trontinemab, enicepatide or petrelintide; their next fields are ClinicalTrials.gov primary-completion estimates (earliest of the listed Phase 3 trials). Phase 3 status is from the October 2026 pipeline."
   ]
 }

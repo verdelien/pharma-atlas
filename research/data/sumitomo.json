@@ -81,7 +81,11 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of US Phase 1/2 DSP-1083 Parkinson's trial NCT06753331 (ClinicalTrials.gov estimate)",
+        "zh": "DSP-1083 美国帕金森病 I/II 期试验 NCT06753331 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2030-12"
+      },
       "src": "https://www.sumitomo-pharma.com/rd/pipeline_new-medicine/pipeline.html"
     },
     {
@@ -99,7 +103,11 @@
       "phase": "2",
       "ta": "Ophthalmology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Listed under FY2026 on the company's Product Launch Target slide (RACTHERA; Sumitomo FY2026 = April 2026–March 2027)",
+        "zh": "列于公司“产品上市目标”幻灯片的 2026 财年项下(RACTHERA;Sumitomo 2026 财年 = 2026 年 4 月至 2027 年 3 月)",
+        "when": "FY2026"
+      },
       "src": "https://www.sumitomo-pharma.com/rd/pipeline_new-medicine/pipeline.html"
     },
     {
@@ -117,7 +125,11 @@
       "phase": "2",
       "ta": "Ophthalmology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 1/2 DSP-3077 retinitis pigmentosa trial NCT06891885 (ClinicalTrials.gov estimate)",
+        "zh": "DSP-3077 视网膜色素变性 I/II 期试验 NCT06891885 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-10"
+      },
       "src": "https://www.sumitomo-pharma.com/rd/pipeline_new-medicine/pipeline.html"
     },
     {
@@ -243,13 +255,21 @@
     [
       "FY2013 supplementary data: lurasidone origin in-house, May 8, 2014",
       "https://www.sumitomo-pharma.com/ir/library/financial_results_summary/assets/pdf/ebr20140508_4.pdf"
+    ],
+    [
+      "ClinicalTrials.gov NCT06753331 (raguneprocel (US): primary completion estimate 2030-12)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06753331"
+    ],
+    [
+      "ClinicalTrials.gov NCT06891885 (DSP-3077: primary completion estimate 2028-10)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06891885"
     ]
   ],
   "gaps": [
     "No reported phase counts located. Phase 1/2 is represented as Phase 2.",
     "US raguneprocel is a regional development program for a product conditionally approved in Japan; retained because regenerative development is a major company focus.",
     "Enzomenib and DSP-0038 are labelled in-house by the company despite joint research with Kyoto University and Recursion respectively. Nuvisertib is labelled in-house (former Tolero). Lurasidone’s origin and target remain unverified.",
-    "Fiscal Q1 FY2027 maps to calendar Q2 2027, Q4 FY2026 to calendar Q1 2027, and Q3 FY2026 to calendar Q4 2026. No next milestone was verified for the remaining seven programmes. Cell-therapy target fields describe the cell product rather than a molecular target.",
+    "Fiscal Q1 FY2027 maps to calendar Q2 2027, Q4 FY2026 to calendar Q1 2027, and Q3 FY2026 to calendar Q4 2026. No next milestone was verified for lurasidone (filed March 2026, no decision date stated) or the Phase 1 programmes DSP-0187, DSP-3456 and DSP-0038. HLCR011 timing is read from the layout of the Q2 FY2026 Product Launch Target slide. Cell-therapy target fields describe the cell product rather than a molecular target.",
     "Lurasidone origin set to internal from the company's FY2013 supplementary data (origin: in-house), a 2014 source."
   ]
 }

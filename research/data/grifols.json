@@ -22,7 +22,11 @@
       "phase": "3",
       "ta": "Respiratory",
       "origin": null,
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 SWIFT-SC (NCT07555483) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 SWIFT-SC(NCT07555483)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-09"
+      },
       "src": "https://www.grifols.com/en/view-news/-/news/grifols-increases-revenue-by-8-4-to-eur-2040-million-and-grows-net-profit-by-28-to-eur-162m-in-q326"
     },
     {
@@ -40,7 +44,11 @@
       "phase": "3",
       "ta": "Infectious disease",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 ESsCAPE (NCT05722938) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 ESsCAPE(NCT05722938)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-07"
+      },
       "src": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926044901/grfs-20251231x20f.htm"
     },
     {
@@ -160,15 +168,23 @@
     [
       "GIGA-2339 developed on GigaGen (Grifols subsidiary) platform, IND clearance",
       "https://grifols.com/en/view-news/-/news/gigagen-receives-fda-clearance-of-ind-application-for-phase-1-trial-of-recombinant-polyclonal-for-hbv-treatment-giga-2339"
+    ],
+    [
+      "ClinicalTrials.gov record NCT07555483",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07555483"
+    ],
+    [
+      "ClinicalTrials.gov record NCT05722938",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05722938"
     ]
   ],
   "gaps": [
     "No verified aggregate Phase 1/2/3/registration counts were available; counts is null.",
     "Trimodulin's phase and Biotest acquisition provenance rely on the 2025 Form 20-F, published before June 2026; it remains listed in the current pipeline.",
     "GRF312 phase and license provenance rely on May 21, 2025; GIGA-564 phase relies on April 17, 2026; GIGA-2339 phase relies on November 19, 2024. All are older than June 2026 and remain present in the current pipeline.",
-    "No program-specific next milestone was verified for the five selected assets; next is null.",
     "SPARTA is a post-marketing efficacy program for marketed intravenous alpha-1, so it is a watch point rather than an investigational item. Unfiled expansions of approved Xembify/Gamunex and approved fibrinogen indications are excluded.",
     "GIGA-564 was explicitly in GigaGen's portfolio at Grifols' March 2021 acquisition closing; this provenance source predates June 2026. The current pipeline chart was reopened; no new company-stated dates were established for the five selected assets.",
-    "GIGA-2339 origin set to internal: Grifols states it was developed using the platform of its subsidiary GigaGen (IND release, 2024). Alpha-1 SubQ origin remains null; the June 2026 SWIFT-SC release does not state provenance."
+    "GIGA-2339 origin set to internal: Grifols states it was developed using the platform of its subsidiary GigaGen (IND release, 2024). Alpha-1 SubQ origin remains null; the June 2026 SWIFT-SC release does not state provenance.",
+    "No company-stated next milestone for any selected asset. Alpha-1 SubQ 15% and trimodulin next dates are ClinicalTrials.gov estimates. GRF312's Phase 2 (NCT07264517) completed in May 2026 with no stated next step; GIGA-564 and GIGA-2339 are Phase 1; next stays null for these three."
   ]
 }

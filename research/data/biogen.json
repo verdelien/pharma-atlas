@@ -88,7 +88,11 @@
       "phase": "3",
       "ta": "Immunology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 PHOENYCS FLY (NCT06617325) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 PHOENYCS FLY(NCT06617325)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-05"
+      },
       "src": "https://www.biogen.com/science-and-innovation/pipeline.html"
     },
     {
@@ -106,7 +110,11 @@
       "phase": "3",
       "ta": "Rare disease",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 SOLAR (NCT07444476), the earliest of three salanersen Phase 3 studies (ClinicalTrials.gov estimate)",
+        "zh": "III 期 SOLAR(NCT07444476)主要完成日期,为三项 salanersen III 期研究中最早的一项(ClinicalTrials.gov 估计)",
+        "when": "2028-06"
+      },
       "src": "https://www.biogen.com/science-and-innovation/pipeline.html"
     },
     {
@@ -222,6 +230,14 @@
     [
       "J Med Chem 2021 (Biogen R&D authors): discovery of BIIB091",
       "https://pubmed.ncbi.nlm.nih.gov/34734694/"
+    ],
+    [
+      "ClinicalTrials.gov record NCT06617325",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06617325"
+    ],
+    [
+      "ClinicalTrials.gov record NCT07444476",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07444476"
     ]
   ],
   "gaps": [
@@ -230,8 +246,9 @@
     "Antisense oligonucleotides salanersen, zorevunersen and diranersen map to other, not siRNA. Dapirolizumab is a PEG-conjugated antibody Fab fragment, represented as antibody.",
     "Diranersen remains Phase 2 with planned Phase 3 advancement; a planned confirmatory trial is not classified as already initiated.",
     "Approved therapies, including lecanemab, tofersen and omaveloxolone, are excluded absent a verified filed major new indication. Multiple felzartamab/litifilimab indications are consolidated into one asset each.",
-    "BIIB091 origin is internal per a 2021 Biogen-authored discovery paper. Q3 2026 Form 10-Q says next steps are being explored after Phase 2 proof of concept; no date or Phase 3 commitment is assigned. No forward milestone verified for dapirolizumab, salanersen or BIIB145. The September 2025 litifilimab discovery release predates 2026-06 and supports origin only.",
+    "BIIB091 origin is internal per a 2021 Biogen-authored discovery paper. Q3 2026 Form 10-Q says next steps are being explored after Phase 2 proof of concept; no date or Phase 3 commitment is assigned. The September 2025 litifilimab discovery release predates 2026-06 and supports origin only.",
     "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
-    "December 3, 2026: litifilimab TOPAZ-1/2 (SLE) failed primary endpoints; item refocused on CLE, where AMETHYST met its primary endpoint. The Biogen release page returns 403 to scripted access; its text was read via search extraction. No CLE filing date stated."
+    "December 3, 2026: litifilimab TOPAZ-1/2 (SLE) failed primary endpoints; item refocused on CLE, where AMETHYST met its primary endpoint. The Biogen release page returns 403 to scripted access; its text was read via search extraction. No CLE filing date stated.",
+    "Dapirolizumab pegol and salanersen next dates are ClinicalTrials.gov estimates, not company guidance. BIIB145 (Phase 1) has no stated milestone."
   ]
 }

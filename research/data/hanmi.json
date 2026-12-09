@@ -80,7 +80,11 @@
       "phase": "2",
       "ta": "Rare disease",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 SBS-IF trial NCT04775706 (ClinicalTrials.gov estimate)",
+        "zh": "短肠综合征相关肠衰竭(SBS-IF)II 期试验 NCT04775706 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-12"
+      },
       "src": "https://www.hanmipharm.com/about/investor-relations/press/detail-4324.hm"
     },
     {
@@ -266,6 +270,10 @@
     [
       "Hanmi HM16390 SITC release (Nov 2025; Hanmi R&D Center LAPS IL-2 analog)",
       "https://hanmipharm.com/about/investor-relations/press/detail-3162.hm"
+    ],
+    [
+      "ClinicalTrials.gov NCT04775706 (sonefpeglutide Phase 2)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT04775706"
     ]
   ],
   "gaps": [
@@ -274,6 +282,9 @@
     "The February 2026 investor presentation and zantrutide timing release predate June 2026. Efinopegdutide Phase 2b status is corroborated by Merck’s November 9, 2026 results.",
     "The BH3120 page header still says preclinical; its company-hosted Phase 1 trial poster establishes clinical development. That poster dates from 2025 and predates June 2026.",
     "Efpeglenatide obesity approval status and an ongoing major new-indication Phase 3 programme were not established. Current development status for poziotinib and Oraxol was not verified; these assets remain omitted.",
-    "HM16390 is represented as other because it is an IL-2/Fc construct. Additional unverified development codes remain null."
+    "HM16390 is represented as other because it is an IL-2/Fc construct. Additional unverified development codes remain null.",
+    "next not filled for efinopegdutide (Merck’s November 2026 Phase 2b release states no next step; all registered Phase 2 trials completed), efocipegtrutide (HM-TRIA-201 completed June 2026) and efpegerglucagon (NCT04732416 actual primary completion June 2026).",
+    "next not filled for Phase 1 assets HM97662, BH3120 and HM16390: no company-stated milestone (ClinicalTrials.gov estimates not used for Phase 1).",
+    "Sonefpeglutide next is a ClinicalTrials.gov primary-completion estimate (NCT04775706), not company guidance."
   ]
 }

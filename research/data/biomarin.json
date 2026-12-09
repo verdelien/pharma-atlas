@@ -110,7 +110,11 @@
       "phase": "2",
       "ta": "Rare disease",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 1/2 Fabry proof-of-concept study (NCT06858397) (ClinicalTrials.gov estimate)",
+        "zh": "法布雷病 I/II 期概念验证研究(NCT06858397)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-08"
+      },
       "src": "https://www.biomarin.com/news/press-releases/biomarin-reports-third-quarter-2026-financial-and-operating-results/"
     },
     {
@@ -188,6 +192,10 @@
     [
       "BMN 351 discovery by BioMarin scientists, MDA March 2026 poster",
       "https://medical.biomarin.com/en-us/wp-content/uploads/sites/2/2026/03/MDA_2026_BMN-351_Development_Story_poster_MED-BM-0236_MARCH-2026.pdf?v=1.27"
+    ],
+    [
+      "ClinicalTrials.gov NCT06858397",
+      "https://clinicaltrials.gov/study/NCT06858397"
     ]
   ],
   "gaps": [
@@ -195,7 +203,7 @@
     "No complete phase totals verified.",
     "BMN 351 is an antisense oligonucleotide, mapped to permitted modality other; BMN 450 is an enzyme replacement biologic, also other.",
     "BMN 430 is preclinical and excluded.",
-    "Next remains null for BMN 450. The company-hosted September 2023 vosoritide mechanism presentation predates 2026-06 and supports target only. Origins: vosoritide is internal per a 2015 BioMarin-authored JPET paper; BMN 351 per BioMarin's March 2026 discovery poster; BMN 333 per the CEO's November 2026 remarks, taken from a third-party (Investing.com) transcript.",
+    "BMN 450 next uses the ClinicalTrials.gov primary-completion estimate of the GC Biopharma-sponsored Phase 1/2 study (NCT06858397); no company date. The company-hosted September 2023 vosoritide mechanism presentation predates 2026-06 and supports target only. Origins: vosoritide is internal per a 2015 BioMarin-authored JPET paper; BMN 351 per BioMarin's March 2026 discovery poster; BMN 333 per the CEO's November 2026 remarks, taken from a third-party (Investing.com) transcript.",
     "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
     "Phase 1/2 assets are represented as phase 2. BMN 333 is phase 3 as labeled on BioMarin’s medical pipeline; the study is Phase 2/3 and the November presentation expects Phase 2 dose-response data in 2027. This label does not establish that the trial’s Phase 3 component has begun."
   ]

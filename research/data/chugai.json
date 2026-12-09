@@ -252,10 +252,10 @@
     "No verified current company-published aggregate phase counts were obtained; counts is null rather than counting this selection.",
     "Japan development/filing status is distinguished from overseas approvals. Satralizumab thyroid eye disease is excluded because U.S. approval was disclosed in October; the item instead concerns filed MOGAD.",
     "Orforglipron was discovered by Chugai and out-licensed to Lilly; it is included for filed diabetes and non-U.S. obesity applications, not approved U.S. obesity.",
-    "Specific next regulatory-decision dates were not disclosed for filed assets; next is null.",
     "Sparsentan is coded licensed because the pipeline identifies Travere as licensor; the corporate acquisition pathway is not represented separately.",
     "Unverified development codes are null. The 10-asset selection omits other Phase 3 assets and is not the full portfolio.",
     "Sefaxersen is an antisense oligonucleotide, mapped to other. Its stated submission horizon, 2029 and beyond, is preserved verbatim in next.when; this is not a specific-year commitment.",
-    "Satralizumab MOGAD decision timing comes from partner Genentech (Oct 15, 2026). PiaSky (crovalimab) was filed in Japan for aHUS on Nov 30, 2026 but not added (10-item limit; label expansion)."
+    "Satralizumab MOGAD decision timing comes from partner Genentech (Oct 15, 2026). PiaSky (crovalimab) was filed in Japan for aHUS on Nov 30, 2026 but not added (10-item limit; label expansion).",
+    "Specific regulatory-decision dates were not disclosed for the filed Japan assets (atezolizumab, giredestrant, obinutuzumab, sparsentan, vamikibart); next is null. Orforglipron: EU CHMP positive opinion for T2D and weight management on Oct 15, 2026 with Commission decision pending, and US T2D decision undated; next left null because no decision date is stated."
   ]
 }

@@ -112,7 +112,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 NCT06855069 in platinum-resistant ovarian cancer (ClinicalTrials.gov estimate)",
+        "zh": "铂耐药卵巢癌 III 期试验 NCT06855069 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-03"
+      },
       "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300685.pdf"
     },
     {
@@ -130,13 +134,17 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 NCT07754123 vs platinum doublet in C797S+ NSCLC (ClinicalTrials.gov estimate)",
+        "zh": "对比含铂双药治疗 C797S 突变阳性 NSCLC 的 III 期试验 NCT07754123 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-08"
+      },
       "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300685.pdf"
     },
     {
       "name": "HS-10506",
       "code": "HS-10506",
-      "modality": null,
+      "modality": "small molecule",
       "target": {
         "en": "Selective orexin-2 receptor antagonist",
         "zh": "选择性orexin-2受体拮抗剂"
@@ -148,7 +156,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 NCT07587385 in insomnia disorder (ClinicalTrials.gov estimate)",
+        "zh": "失眠障碍 III 期试验 NCT07587385 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-06"
+      },
       "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300685.pdf"
     },
     {
@@ -184,7 +196,11 @@
       "phase": "2",
       "ta": "Immunology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 NCT07474636 in IgA nephropathy (ClinicalTrials.gov estimate)",
+        "zh": "IgA 肾病 II 期试验 NCT07474636 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-12"
+      },
       "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0923/2026092300685.pdf"
     }
   ],
@@ -230,12 +246,33 @@
     [
       "Hansoh HKEX announcement: license agreement with Bayer, Nov 25, 2026",
       "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112501597.pdf"
+    ],
+    [
+      "ClinicalTrials.gov NCT06855069",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06855069"
+    ],
+    [
+      "ClinicalTrials.gov NCT07754123",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07754123"
+    ],
+    [
+      "ClinicalTrials.gov NCT07587385",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07587385"
+    ],
+    [
+      "ClinicalTrials.gov NCT07474636",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07474636"
+    ],
+    [
+      "Hansoh AAN 2026 HS-10506 release (selective OX2R antagonist, discovered by Hansoh)",
+      "https://www.hansoh.cn/en/news/news-detail-514016.htm"
     ]
   ],
   "gaps": [
     "Company-wide phase counts and dated future regulatory decisions or readouts were not verified.",
     "Stages reflect the September 2026 interim report; no subsequent stage change was verified.",
-    "Modalities for HS-10506 and HS-10568 are not explicitly stated in the reviewed company material and remain null.",
-    "December 2026 refresh: HKEX filings from 2026-11-18 to 2026-12-08 were reviewed; no approvals were announced for the filed items. HS-20122 (development stage not stated in the filing) is noted under watch rather than as an item."
+    "December 2026 refresh: HKEX filings from 2026-11-18 to 2026-12-08 were reviewed; no approvals were announced for the filed items. HS-20122 (development stage not stated in the filing) is noted under watch rather than as an item.",
+    "HS-10506 modality set to small molecule: Hansoh describes it as a selective OX2R antagonist dosed orally at 20–60 mg nightly (April 2026 release), but does not use the term 'small molecule'. HS-10568 modality stays null: the June 2026 HKEX filing calls it a CaSR allosteric modulator given by injection without saying whether it is a peptide or small molecule.",
+    "Next milestones for HS-20089, HS-10504, HS-10506 and HS-10542 are ClinicalTrials.gov primary-completion estimates, not company guidance. No NMPA decision dates are published for the six filed items (risvutatug rezetecan, dalmelitinib, HS-10365, olatorepatide, HS-10568, socrodeucitinib); next stays null for them."
   ]
 }

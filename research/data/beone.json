@@ -110,7 +110,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 KANDELA-302 (NCT07492641) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 KANDELA-302(NCT07492641)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-06"
+      },
       "src": "https://beonemedicines.com/wp-content/uploads/2026/11/BeOne-pipeline-4Nov26-Final-.pdf"
     },
     {
@@ -128,7 +132,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 Starstone-301 (NCT07811271) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 Starstone-301(NCT07811271)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-11"
+      },
       "src": "https://beonemedicines.com/wp-content/uploads/2026/11/BeOne-pipeline-4Nov26-Final-.pdf"
     },
     {
@@ -146,7 +154,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 GroundBBreaker-301 (NCT07836530) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 GroundBBreaker-301(NCT07836530)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-09"
+      },
       "src": "https://clinicaltrials.gov/study/NCT07836530"
     },
     {
@@ -244,14 +256,21 @@
     [
       "BeOne BG-C477 fact sheet, Oct 2026: first internally discovered ADC to reach PoC",
       "https://beonemedicines.com/wp-content/uploads/2026/10/CEA-ADC-Fact-Sheet_15Oct26.pdf"
+    ],
+    [
+      "ClinicalTrials.gov NCT07492641",
+      "https://clinicaltrials.gov/study/NCT07492641"
+    ],
+    [
+      "ClinicalTrials.gov NCT07811271",
+      "https://clinicaltrials.gov/study/NCT07811271"
     ]
   ],
   "gaps": [
     "Counts is null: company totals by numerical phase were not verified; the pipeline chart was not manually counted.",
-    "BGB-B2033 remains phase 2 here: the chart lists Phase 3 but flags the study as potentially not yet enrolling, and Q3 results still forecast its initiation in Q4.",
     "Sonrotoclax/BEQALZI is excluded: it is already marketed in MCL and the pending EU MCL application is a geographic filing, not a verified major new indication.",
     "Zanidatamab's next milestone and tacabrutideg's phase 3 are corroborated by the Q3 release and November pipeline, respectively. Tacabrutideg timing is mid-2027; when uses 2027 because no exact quarter or half-year was disclosed.",
-    "Readout dates for BGB-43395, BG-C9074 and BGB-58067 were not disclosed in the sources read; next is null. Development codes not explicitly verified are null.",
+    "BGB-43395 (KANDELA-302), BG-C9074 (Starstone-301) and BGB-B2033 (GroundBBreaker-301) next use ClinicalTrials.gov primary-completion estimates; the company states no readout dates. Phase 1 BGB-58067 and BG-C477 have no stated milestone; null. Development codes not explicitly verified are null.",
     "BG-C477 is internal per BeOne's October 2026 fact sheet; BGB-58067 and BGB-B2033 are internal per BeOne/BeiGene Global Research AACR abstracts/posters (2025-2026). The 2023 annual report explicitly calls BRUKINSA/tislelizumab internally developed and lists BGB-16673/BGB-43395 among internally discovered candidates and lists zanidatamab and BG-C9074 as in-licensed; it predates 2026-06 and supports provenance only.",
     "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
     "December 2026 refresh: BGB-B2033 moved to Phase 3 on ClinicalTrials.gov evidence (NCT07836530, recruiting, actual start 2026-10-23); no new milestone date stated. No other approvals or phase changes found to 2026-12-08."

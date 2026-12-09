@@ -153,8 +153,12 @@
       },
       "phase": "2",
       "ta": "Oncology",
-      "origin": null,
-      "next": null,
+      "origin": "internal",
+      "next": {
+        "en": "Primary completion of MAESTRA-1 (NCT07023627) (ClinicalTrials.gov estimate)",
+        "zh": "MAESTRA-1(NCT07023627)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-04"
+      },
       "src": "https://investor.incyte.com/static-files/c25050a7-f3ca-4ba9-bc3d-dbe8fa8c365e"
     },
     {
@@ -246,16 +250,25 @@
     [
       "Thoracic Cancer review: INCB161734 discovered by Incyte",
       "https://onlinelibrary.wiley.com/doi/full/10.1111/1759-7714.70203"
+    ],
+    [
+      "Incyte Research Institute abstract: Discovery of INCB123667 (EJC 2022)",
+      "https://ejcancer.com/article/S0959-8049(22)01010-3/fulltext"
+    ],
+    [
+      "ClinicalTrials.gov NCT07023627 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07023627"
     ]
   ],
   "gaps": [
-    "INCB161734 origin internal per a peer-reviewed review (\"discovered by Incyte Corporation\"). INCB123667 origin remains unverified (null). Additional unverified development codes remain null.",
+    "INCB161734 origin internal per a peer-reviewed review (\"discovered by Incyte Corporation\"). INCB123667 origin internal per the Incyte Research Institute abstract \"Discovery of INCB123667\" (EJC 2022, older than June 2026). Additional unverified development codes remain null.",
     "Company categories are proof of concept and pivotal rather than complete numerical phase totals; counts remains null.",
     "INCB123667 retains its ongoing Phase 2 MAESTRA-1 status: enrollment in Phase 3 MAESTRA-2 was discontinued, while MAESTRA-3 initiation is planned for 2026Q4.",
     "Povorcitinib received EU approval in November 2026; registration status here refers to its pending US filing, with potential approval and launch in 2027Q1.",
     "The povorcitinib discovery release and 2025 annual report used for tafasitamab provenance predate June 2026. Current stages and milestones use October/November 2026 sources.",
     "INCA33890 is also written INCA033890 in company material. Merus collaborations for INCA33890 and INCA035784 are identified in portfolio footnotes.",
     "The povorcitinib prurigo nodularis Phase 3 result (2026-12-03) is cited from Dermatology Times because Incyte's investor site blocked access (403). No filing date for prurigo nodularis was stated.",
-    "INCB123667: Incyte will not run the planned MAESTRA-3 Phase 3 (8-K, 2026-11-13). The asset is kept at Phase 2 because the company did not say it was discontinued."
+    "INCB123667: Incyte will not run the planned MAESTRA-3 Phase 3 (8-K, 2026-11-13). The asset is kept at Phase 2 because the company did not say it was discontinued.",
+    "INCB123667 next is the MAESTRA-1 ClinicalTrials.gov primary-completion estimate, not company guidance."
   ]
 }

@@ -76,7 +76,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 gastric/GEJ/esophageal adenocarcinoma trial NCT07818070 (ClinicalTrials.gov estimate)",
+        "zh": "胃/胃食管结合部/食管腺癌 III 期试验 NCT07818070 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2031-01"
+      },
       "src": "https://www.ono-pharma.com/sites/default/files/en/ir/library/financial_results/2026_2r_en%23.pdf"
     },
     {
@@ -94,7 +98,11 @@
       "phase": "3",
       "ta": "Hematology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of INTREPID (NCT07429266) (ClinicalTrials.gov estimate)",
+        "zh": "INTREPID(NCT07429266)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-09"
+      },
       "src": "https://www.ono-pharma.com/sites/default/files/en/ir/library/financial_results/2026_2r_en%23.pdf"
     },
     {
@@ -112,7 +120,11 @@
       "phase": "3",
       "ta": "Immunology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of RAINIER (NCT06564142) (ClinicalTrials.gov estimate)",
+        "zh": "RAINIER(NCT06564142)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-01"
+      },
       "src": "https://www.ono-pharma.com/sites/default/files/en/ir/library/financial_results/2026_2r_en%23.pdf"
     },
     {
@@ -130,7 +142,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 MSA-P trial NCT07825402 (ClinicalTrials.gov estimate)",
+        "zh": "帕金森型多系统萎缩(MSA-P)III 期试验 NCT07825402 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-10"
+      },
       "src": "https://www.ono-pharma.com/sites/default/files/en/ir/library/financial_results/2026_2r_en%23.pdf"
     },
     {
@@ -148,7 +164,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Japanese pediatric partial-onset seizure trial NCT07594158 (ClinicalTrials.gov estimate)",
+        "zh": "日本儿童部分性发作癫痫试验 NCT07594158 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-03"
+      },
       "src": "https://www.ono-pharma.com/sites/default/files/en/ir/library/financial_results/2026_2r_en%23.pdf"
     },
     {
@@ -166,7 +186,11 @@
       "phase": "3",
       "ta": "Immunology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 Graves' disease trial NCT07661056 (ClinicalTrials.gov estimate)",
+        "zh": "Graves 病 III 期试验 NCT07661056 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-01"
+      },
       "src": "https://www.ono-pharma.com/sites/default/files/en/ir/library/financial_results/2026_2r_en%23.pdf"
     },
     {
@@ -232,14 +256,38 @@
     [
       "US FDA approval of Velexbru, December 4, 2026",
       "https://www.ono-pharma.com/en/news/20261204.html"
+    ],
+    [
+      "ONO-4578 Phase 3 gastric cancer trial NCT07818070 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07818070"
+    ],
+    [
+      "Sapablursen Phase 3 INTREPID NCT07429266 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07429266"
+    ],
+    [
+      "Povetacicept Phase 3 RAINIER NCT06564142 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06564142"
+    ],
+    [
+      "ONO-2808 Phase 3 MSA-P trial NCT07825402 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07825402"
+    ],
+    [
+      "Cenobamate Japanese pediatric POS Phase 3 NCT07594158 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07594158"
+    ],
+    [
+      "BHV-1300 Phase 3 Graves' disease NCT07661056 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07661056"
     ]
   ],
   "gaps": [
     "No complete company-reported phase totals were verified; counts is null.",
     "Povetacicept and BHV-1300 remain modality other because a more specific permitted classification was not established.",
-    "No dated company readout or regulatory-decision guidance was verified for the selected programmes. The development deck labels its fiscal-year study-completion dates as registry estimates.",
     "ONO-1110 psychiatric programmes were discontinued; the retained item covers pain and bladder indications.",
     "The 2025 audited statements predate June 2026 and establish ripretinib acquisition with Deciphera; current Japanese filing status comes from October 2026 materials.",
-    "approved 2026-12-03: tirabrutinib (Velexbru) (US, primary CNS lymphoma after ≥1 prior line), removed; the item now covers the June 2026 Japanese filing for CNS involvement of malignant lymphoma."
+    "approved 2026-12-03: tirabrutinib (Velexbru) (US, primary CNS lymphoma after ≥1 prior line), removed; the item now covers the June 2026 Japanese filing for CNS involvement of malignant lymphoma.",
+    "No dated company readout or regulatory-decision guidance was verified; Phase 3 next fields use ClinicalTrials.gov primary-completion estimates (not company guidance). next remains null for the three Japanese filings (tirabrutinib, ripretinib, nivolumab ATC; no PMDA decision date stated) and ONO-1110 (all registered Phase 2 trials completed; no follow-on date stated)."
   ]
 }

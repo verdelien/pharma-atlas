@@ -22,7 +22,11 @@
       "phase": "3",
       "ta": "Respiratory",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 FABLE (NCT07577804; CHF10196/florensocatib) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 FABLE(NCT07577804;CHF10196/florensocatib)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2030-04"
+      },
       "src": "https://www.chiesi.com/en/our-solutions/our-pipeline.html"
     },
     {
@@ -37,7 +41,11 @@
       "phase": "3",
       "ta": "Other",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 NCT05670951 (ELGN-2112) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 NCT05670951(ELGN-2112)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-11"
+      },
       "src": "https://www.chiesi.com/en/our-solutions/our-pipeline.html"
     },
     {
@@ -55,7 +63,11 @@
       "phase": "2",
       "ta": "Respiratory",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 ZAPPHIRE (NCT07516951) (ClinicalTrials.gov estimate)",
+        "zh": "II 期 ZAPPHIRE(NCT07516951)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-06"
+      },
       "src": "https://www.chiesi.com/en/our-solutions/our-pipeline.html"
     },
     {
@@ -175,15 +187,29 @@
     [
       "J Med Chem 2026 (Chiesi Centro Ricerche): inhaled small-molecule DDR1/2 inhibitors for IPF",
       "https://pubmed.ncbi.nlm.nih.gov/41715301"
+    ],
+    [
+      "ClinicalTrials.gov NCT07577804",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07577804"
+    ],
+    [
+      "ClinicalTrials.gov NCT05670951",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05670951"
+    ],
+    [
+      "ClinicalTrials.gov NCT07516951",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07516951"
     ]
   ],
   "gaps": [
     "The undated company pipeline page uses DDP1i; the Haisco release identifies the corresponding DPP1 inhibitor as HSK31858. Phase 3 follows the current pipeline, not the older license release.",
-    "No phase-by-phase company counts or dated upcoming asset milestones were verified; counts and next are null.",
+    "No phase-by-phase company counts were verified; counts is null.",
     "The latest financial release located was April 23, 2026, covering FY2025, before 2026-06; newer interim group results were not located. The Haisco 2023 and UCB 2021 sources support provenance only, not current phases.",
     "Approved products, unfiled expansion studies and reformulations are excluded. The unnamed primary-hyperoxaluria Phase 1/2 program was not assigned an invented asset name.",
     "The pipeline does not name its NE and DDR inhibitors (and lists no partner for either). They are matched to Chiesi's own published programs: inhaled NE inhibitor CHF-6333 for bronchiectasis (Chiesi-sponsored trial) and Chiesi-discovered inhaled DDR1/2 kinase inhibitors for IPF; on that basis origin = internal and modality = small molecule. The specific DDR clinical candidate is not named in the sources, so the DDR match is less certain. Codes remain null. Oral insulin is co-developed with Elgan per explicit company-release language. OHB-607 is licensed under the Oak Hill agreement.",
     "The June 2025 Elgan release and January 2024 Oak Hill release predate 2026-06; they establish provenance and identity only, with current phases rechecked on the company pipeline. Insulin receptor-level target is not verified. OHB-607 is recombinant IGF-1 with IGFBP-3; modality stays other. DDR subtype remains unspecified.",
-    "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved."
+    "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
+    "Next milestones for the DPP1 inhibitor, oral insulin and zampilimab are ClinicalTrials.gov primary-completion estimates, not Chiesi guidance. The DPP1 milestone uses Chiesi's Phase 3 FABLE trial of CHF10196 (florensocatib), the only Chiesi-sponsored Phase 3 bronchiectasis DPP1 trial found; no source we opened explicitly equates florensocatib with HSK31858.",
+    "Next stays null for the NE inhibitor (Chiesi's CHF6333 Phase 1/2 trial NCT06166056 completed in August 2026; no follow-on trial found), OHB-607 (Phase 2 NCT03253263 primary completion July 2026 already passed) and the Phase 1 DDR inhibitor."
   ]
 }

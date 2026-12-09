@@ -175,7 +175,11 @@
       "phase": "2",
       "ta": "Rare disease",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of NS-089/NCNP-02-201 Phase 2 (NCT05996003) (ClinicalTrials.gov estimate)",
+        "zh": "NS-089/NCNP-02-201 II 期(NCT05996003)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-02"
+      },
       "src": "https://www.nippon-shinyaku.co.jp/english/ir/ir_news.php?id=3820"
     },
     {
@@ -193,7 +197,11 @@
       "phase": "2",
       "ta": "Immunology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 EGPA trial (NCT06046222) (ClinicalTrials.gov estimate)",
+        "zh": "嗜酸性肉芽肿性多血管炎(EGPA)II 期试验(NCT06046222)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2026-12"
+      },
       "src": "https://www.nippon-shinyaku.co.jp/english/ir/financial/develop.php"
     }
   ],
@@ -313,16 +321,25 @@
     [
       "NS-229 chemical structure (small-molecule JAK1 inhibitor), 2026 paper",
       "https://pubmed.ncbi.nlm.nih.gov/41633022"
+    ],
+    [
+      "ClinicalTrials.gov NCT05996003 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05996003"
+    ],
+    [
+      "ClinicalTrials.gov NCT06046222 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06046222"
     ]
   ],
   "gaps": [
     "No company-wide phase totals were verified; counts is null.",
     "RGX-121 Phase 3 represents the pivotal part of the combined Phase I/II/III CAMPSIITE study, identified in the May 2026 company deck before June 2026. The November filing confirms the programme remains on clinical hold; no dated resolution or BLA resubmission was verified.",
-    "Deramiocel has no verified single molecular target. NS-229 is a small molecule per its published chemical name (PubMed 41633022). Most selected assets have no verified dated next milestone.",
+    "Deramiocel has no verified single molecular target. NS-229 is a small molecule per its published chemical name (PubMed 41633022).",
     "Tadekinig phase 3 is supported by the September 2021 sponsor protocol; the November 2026 pipeline supplies its current BLA-preparation status.",
     "Historical sources before June 2026 establish mechanisms or provenance only: the 2024 deramiocel agreement, selexipag and NS-229 releases, and January 2026 Chugai pipeline.",
     "Fenfluramine retains the Japanese Phase 3 status in Nippon Shinyaku's November pipeline; UCB's filed CDKL5 programme and 2029 Rett readout concern the partner portfolio, without verified Japanese timing.",
     "Deramiocel is shown as Phase 3 because the BLA received a complete response letter (2026-11-20) and is no longer under review; no resubmission date has been given.",
-    "MCO-010 Japanese review timing and Nippon Shinyaku's financial terms were not disclosed. NS-035 (Phase 2, Fukuyama congenital muscular dystrophy) was dropped to keep 10 items."
+    "MCO-010 Japanese review timing and Nippon Shinyaku's financial terms were not disclosed. NS-035 (Phase 2, Fukuyama congenital muscular dystrophy) was dropped to keep 10 items.",
+    "December 2026 final pass: brogidirsen and NS-229 next are ClinicalTrials.gov primary-completion estimates. Next remains null for filed obinutuzumab (Japan), loncastuximab tesirine (Japan) and MCO-010 (no regulator decision date stated), and for Japanese Phase 3 fenfluramine and selexipag (no company milestone and no matching ClinicalTrials.gov registration found)."
   ]
 }

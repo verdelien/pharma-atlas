@@ -90,7 +90,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 KLK2-PASenger (NCT07225946) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 KLK2-PASenger(NCT07225946)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-11"
+      },
       "src": "https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-reports-73-PSA-response-rate-with-investigational-pasritamig-based-immunotherapy-combination-in-advanced-prostate-cancer/default.aspx"
     },
     {
@@ -108,7 +112,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 NCT06559306 (adjunctive MDD with insomnia symptoms) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 NCT06559306(伴失眠症状的重度抑郁症辅助治疗)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2026-12"
+      },
       "src": "https://s203.q4cdn.com/636242992/files/doc_financials/2026/q3/JNJ-Pipeline-3Q26.pdf"
     },
     {
@@ -126,7 +134,11 @@
       "phase": "3",
       "ta": "Cardiovascular",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "LIBREXIA-AF Phase 3 registrational data (partner BMS guidance)",
+        "zh": "LIBREXIA-AF III 期注册性数据(合作伙伴 BMS 指引)",
+        "when": "2027"
+      },
       "src": "https://s203.q4cdn.com/636242992/files/doc_financials/2026/q3/JNJ-Pipeline-3Q26.pdf"
     },
     {
@@ -144,7 +156,11 @@
       "phase": "3",
       "ta": "Immunology",
       "origin": null,
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 DUET ENCORE-UC (NCT07577856) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 DUET ENCORE-UC(NCT07577856)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-08"
+      },
       "src": "https://s203.q4cdn.com/636242992/files/doc_financials/2026/q3/JNJ-Pipeline-3Q26.pdf"
     },
     {
@@ -184,7 +200,11 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2b Reτain (NCT06544616) (ClinicalTrials.gov estimate)",
+        "zh": "IIb 期 Reτain(NCT06544616)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2026-12"
+      },
       "src": "https://s203.q4cdn.com/636242992/files/doc_financials/2026/q3/JNJ-Pipeline-3Q26.pdf"
     }
   ],
@@ -288,18 +308,38 @@
     [
       "Genmab 2025 annual report (DuoBody collaboration with Janssen)",
       "https://www.sec.gov/Archives/edgar/data/0001434265/000143426526000014/gmab-20251231_d2.htm"
+    ],
+    [
+      "ClinicalTrials.gov NCT07225946",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07225946"
+    ],
+    [
+      "ClinicalTrials.gov NCT06559306",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06559306"
+    ],
+    [
+      "ClinicalTrials.gov NCT07577856",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07577856"
+    ],
+    [
+      "ClinicalTrials.gov NCT06544616",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06544616"
+    ],
+    [
+      "BMS Q3 2026 results presentation (SEC 8-K; milvexian LIBREXIA-AF data expected 2027)",
+      "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/q32026resultspresentatio.htm"
     ]
   ],
   "gaps": [
     "Counts are the company’s October 13, 2026 programme snapshot, not unique molecule totals, and may include programmes subsequently approved.",
     "No future regulatory action date was verified for talquetamab’s earlier-line combination filings.",
-    "No dated next milestone was verified for pasritamig, seltorexant, milvexian, JNJ-4804 or JNJ-2056; additional unverified codes remain null.",
     "Seltorexant mechanism uses a May 2024 release and its historical co-development uses a March 2026 partner filing. JNJ-4804 mechanism and AC Immune provenance also use pre-June 2026 sources; stages use October/November 2026.",
     "JNJ-2056 enrollment was paused in February 2026; a restart was not verified despite continued October pipeline listing.",
     "Ramantamig is represented as other for its trispecific format; JNJ-4804 is a co-formulated antibody pair.",
     "Talquetamab discovery provenance uses Genmab’s H1 2025 filing, before June 2026; its current filing status uses the October 2026 J&J pipeline.",
     "JNJ-7528 origin: J&J's release does not name it; 'acquired with Proteologix (PX128)' rests on trade press (BioPharma Dive).",
     "Pasritamig: discovered by J&J using Zymeworks' licensed Azymetric platform (Zymeworks filings); recorded as internal. Ramantamig: J&J does not say whether a licensed platform was used.",
-    "Origin remains null for bleximenib and JNJ-4804: the opened J&J releases describe them without stating discovery provenance (JNJ-4804 is a fixed-dose combination of guselkumab and golimumab)."
+    "Origin remains null for bleximenib and JNJ-4804: the opened J&J releases describe them without stating discovery provenance (JNJ-4804 is a fixed-dose combination of guselkumab and golimumab).",
+    "Next milestones for pasritamig, seltorexant, JNJ-4804 and JNJ-2056 are ClinicalTrials.gov primary-completion estimates, not J&J guidance (JNJ-2056 Reτain is active, not recruiting). Milvexian's 2027 LIBREXIA-AF timing comes from partner BMS's Q3 2026 presentation. Talquetamab next stays null: no regulatory decision date was found for the earlier-line filings."
   ]
 }

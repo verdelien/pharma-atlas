@@ -21,7 +21,7 @@
       },
       "phase": "3",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "BRILLIANCE Phase 3 narcolepsy results beginning mid-2027; Vibrance-3 idiopathic hypersomnia results in the coming months",
         "zh": "BRILLIANCE III期发作性睡病结果自2027年中起公布;Vibrance-3特发性嗜睡症结果将于未来数月公布",
@@ -59,8 +59,12 @@
       },
       "phase": "3",
       "ta": "Neuroscience",
-      "origin": null,
-      "next": null,
+      "origin": "licensed",
+      "next": {
+        "en": "Primary completion of ENLIGHTEN-Youth (NCT05303064) (ClinicalTrials.gov estimate)",
+        "zh": "ENLIGHTEN-Youth(NCT05303064)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-12"
+      },
       "src": "https://www.alkermes.com/Research-and-Development/Pipeline"
     },
     {
@@ -172,14 +176,26 @@
     [
       "Alkermes 2025 Form 10-K (Feb 2026): ALKS 4510 and ALKS 7290 described as internal candidates",
       "https://www.sec.gov/Archives/edgar/data/1520262/000119312526068925/alks-20251231.htm"
+    ],
+    [
+      "ASBMB Today: Alkermes team led by Brian Raymer designed alixorexton (ACS First Time Disclosures)",
+      "https://asbmb.org/asbmb-today/science/111825/alixorexton-could-transform-narcolepsy-treatment"
+    ],
+    [
+      "Rensselaer: Alkermes licensed samidorphan from RPI in 2006",
+      "https://news.rpi.edu/content/2021/06/15/fda-approved-schizophrenia-and-bipolar-i-disorder-treatment-includes-compound"
+    ],
+    [
+      "OLZ/SAM pediatric Phase 3 ENLIGHTEN-Youth NCT05303064 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05303064"
     ]
   ],
   "gaps": [
     "No company-reported phase counts verified.",
-    "Origins of alixorexton and olanzapine/samidorphan were not explicitly established in reviewed text; null. ALKS 7290 and ALKS 4510 are internal per the 2025 Form 10-K (filed February 2026, predates 2026-06; used for origin only).",
     "Targets of olanzapine/samidorphan and sodium oxybate were not specified in reviewed materials; null.",
     "ALKS 4510 remains phase 1; planned phase 2 start is not treated as completed.",
-    "November prepared remarks guide BRILLIANCE results beginning mid-2027 and Vibrance-3 results in the coming months; no narrower calendar date is assigned.",
-    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation."
+    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
+    "Alixorexton origin set to internal per ASBMB Today's report of Alkermes' ACS First Time Disclosure (team led by Alkermes' Brian Raymer designed it); not a company filing. Olanzapine/samidorphan origin set to licensed: Rensselaer states Alkermes licensed samidorphan from RPI in 2006. ALKS 7290 and ALKS 4510 are internal per the 2025 Form 10-K (filed February 2026, predates 2026-06; used for origin only). OLZ/SAM pediatric next is the ClinicalTrials.gov estimate for ENLIGHTEN-Youth. Valiloxybate (Phase 1) has no stated milestone; next null.",
+    "November prepared remarks guide BRILLIANCE results beginning mid-2027 and Vibrance-3 results in the coming months; no narrower calendar date is assigned."
   ]
 }

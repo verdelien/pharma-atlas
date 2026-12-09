@@ -266,6 +266,7 @@
     "No subsequent dated milestone was verified for eneboparatide after its completed CALYPSO readout; next is null. Elecoglipron EMBOLD and cliramitug DepleTTR-CM are guided only as after 2027, so next.when is null and that open-ended horizon is preserved in the text.",
     "Compugen explicitly states the exclusive license underpinning rilvegostomig. The March 2022 Neurimmune release predates 2026-06 and is used for license provenance only.",
     "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
-    "Refresh 2026-12-08: sonesitatug vedotin moved Phase 3 → reg after its US BLA was accepted with Priority Review on 19 November 2026 (PDUFA anticipated Q2 2027). No approvals, discontinuations or other phase changes for the listed items were found in AstraZeneca releases to 2026-12-08; the pipeline page and clinical-trials appendix were not republished after 30 October 2026."
+    "Refresh 2026-12-08: sonesitatug vedotin moved Phase 3 → reg after its US BLA was accepted with Priority Review on 19 November 2026 (PDUFA anticipated Q2 2027). No approvals, discontinuations or other phase changes for the listed items were found in AstraZeneca releases to 2026-12-08; the pipeline page and clinical-trials appendix were not republished after 30 October 2026.",
+    "Final pass 2026-12-09: eneboparatide next still null (no regulatory submission timing found; the CALYPSO Phase 3 primary completion was November 2024). Origins for tozorakimab, saruparib and volrustomig still unverified: the AstraZeneca releases and Q3 appendix returned 403 on recheck, and only academic papers describe their in-house discovery."
   ]
 }

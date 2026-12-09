@@ -72,7 +72,7 @@ Run `make` before committing. When you change counts that the Method page quotes
 
 - 1 product row still has an unverified LOE region (Jazz Rylaze / Enrylaze; listed by `page_audit.js` and on the Method page).
 - 16 companies disclose no product-level revenue (mostly Indian generics makers and plasma companies); left blank.
-- Pipeline fields not yet filled: `next` milestone for 410 of 640 assets, `origin` for 65, `modality` for 8 (December 2026).
+- Pipeline fields not yet filled: `next` milestone for 200 of 640 assets (mostly Phase 1 and filings without a stated decision date), `origin` for 51, `modality` for 7 (December 2026). ClinicalTrials.gov primary-completion estimates are used for Phase 2/3 items only and are labelled as estimates.
 
 ## Quarterly refresh
 

@@ -50,7 +50,11 @@
       "phase": "3",
       "ta": "Cardiovascular",
       "origin": null,
-      "next": null,
+      "next": {
+        "en": "Primary completion of EASi-HF Preserved (NCT06424288) (ClinicalTrials.gov estimate)",
+        "zh": "EASi-HF Preserved(NCT06424288)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-05"
+      },
       "src": "https://www.boehringer-ingelheim.com/science-innovation/human-health-innovation/clinical-pipeline"
     },
     {
@@ -68,7 +72,11 @@
       "phase": "3",
       "ta": "Rare disease",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 FSGS trial (NCT07220083) (ClinicalTrials.gov estimate)",
+        "zh": "FSGS III 期试验(NCT07220083)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-12"
+      },
       "src": "https://www.boehringer-ingelheim.com/science-innovation/human-health-innovation/clinical-pipeline"
     },
     {
@@ -86,7 +94,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of DAREON-Lung-1 (NCT07472517) (ClinicalTrials.gov estimate)",
+        "zh": "DAREON-Lung-1(NCT07472517)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-09"
+      },
       "src": "https://zailab.gcs-web.com/news-releases/news-release-details/boehringer-ingelheim-and-zai-lab-announce-collaboration-dll3"
     },
     {
@@ -104,7 +116,11 @@
       "phase": "3",
       "ta": "Respiratory",
       "origin": null,
-      "next": null,
+      "next": {
+        "en": "Primary completion of AIRTIVITY (NCT06872892) (ClinicalTrials.gov estimate)",
+        "zh": "AIRTIVITY(NCT06872892)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-06"
+      },
       "src": "https://www.boehringer-ingelheim.com/human-health/lung-diseases/copd-asthma/boehringer-registers-phase-3-trial-verducatib-copd"
     },
     {
@@ -122,7 +138,11 @@
       "phase": "2",
       "ta": "Metabolic",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 obesity dose-finding trial (NCT07662122) (ClinicalTrials.gov estimate)",
+        "zh": "肥胖症 II 期剂量探索试验(NCT07662122)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-06"
+      },
       "src": "https://www.globenewswire.com/news-release/2026/07/16/3328210/0/en/boehringer-ingelheim-strengthens-obesity-pipeline-as-potential-first-in-class-triple-receptor-agonist-bi-3034701-enters-phase-ii-development.html"
     },
     {
@@ -140,7 +160,11 @@
       "phase": "2",
       "ta": "Ophthalmology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of CRIMSON Phase 2 (NCT06321302) (ClinicalTrials.gov estimate)",
+        "zh": "CRIMSON II 期(NCT06321302)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-03"
+      },
       "src": "https://www.boehringer-ingelheim.com/science-innovation/human-health-innovation/clinical-pipeline/bi-764524-sema3a-antibody"
     },
     {
@@ -158,7 +182,11 @@
       "phase": "2",
       "ta": "Respiratory",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 IPF trial (NCT07036523) (ClinicalTrials.gov estimate)",
+        "zh": "特发性肺纤维化(IPF)II 期试验(NCT07036523)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-03"
+      },
       "src": "https://www.boehringer-ingelheim.com/science-innovation/human-health-innovation/clinical-pipeline"
     }
   ],
@@ -248,6 +276,34 @@
     [
       "Company oncology platforms: in-house bispecific T-cell engager platform led by obrixtamig",
       "https://www.boehringer-ingelheim.com/science-innovation/human-health-innovation/discovery-research/our-oncology-therapeutic-modalities-and-platforms"
+    ],
+    [
+      "ClinicalTrials.gov NCT06424288 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06424288"
+    ],
+    [
+      "ClinicalTrials.gov NCT07220083 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07220083"
+    ],
+    [
+      "ClinicalTrials.gov NCT07472517 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07472517"
+    ],
+    [
+      "ClinicalTrials.gov NCT06872892 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06872892"
+    ],
+    [
+      "ClinicalTrials.gov NCT07662122 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07662122"
+    ],
+    [
+      "ClinicalTrials.gov NCT06321302 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06321302"
+    ],
+    [
+      "ClinicalTrials.gov NCT07036523 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07036523"
     ]
   ],
   "gaps": [
@@ -256,9 +312,10 @@
     "The September EASi-KIDNEY update URL was opened but rendered empty. Its detailed implications require direct primary-page rechecking; the selected vicadrostat entry is for heart failure/cardiovascular development rather than CKD.",
     "Older-than-2026-06 supporting sources: January 2026 company-authored IL-11 release for acquired origin and April 2026 partner release for obrixtamig mechanism; August pipeline supplies current phase. January 2026 apecotrep release supports oral TRPC6 pharmacology; October 2026 company text supports internal discovery.",
     "BI 765423 origin is supported by a company-authored release hosted on idw; the company website was not reachable. No news-reported catalyst date is used.",
-    "The November 9, 2026 Zealand/company release states global obesity regulatory submissions are being advanced, without a date; survodutide stays Phase 3 because acceptance of an application was not verified. Next is null for the other assets where no specific forward milestone was verified.",
+    "The November 9, 2026 Zealand/company release states global obesity regulatory submissions are being advanced, without a date; survodutide stays Phase 3 because acceptance of an application was not verified.",
     "Origin remains null for vicadrostat/empagliflozin and verducatib. Obrixtamig is the lead of the company-described in-house T-cell engager platform; that source is undated and only indexed text was readable.",
     "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
-    "December 2026 origin pass: boehringer-ingelheim.com pages returned empty content to curl and the browser; vicadrostat/empagliflozin and verducatib origins remain null."
+    "December 2026 origin pass: boehringer-ingelheim.com pages returned empty content to curl and the browser; vicadrostat/empagliflozin and verducatib origins remain null.",
+    "December 2026 final pass: next for vicadrostat/empagliflozin, apecotrep, obrixtamig, verducatib, BI 3034701, BI 764524 and BI 765423 are ClinicalTrials.gov primary-completion estimates (no dated company milestone found). Vicadrostat/empagliflozin and verducatib origins remain null: BI-authored papers exist but no explicit discovery/licensing statement was found."
   ]
 }

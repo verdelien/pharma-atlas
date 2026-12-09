@@ -65,8 +65,12 @@
       },
       "phase": "3",
       "ta": "Metabolic",
-      "origin": null,
-      "next": null,
+      "origin": "internal",
+      "next": {
+        "en": "Primary completion of ENLIGHTEN-1 (NCT07321886) (ClinicalTrials.gov estimate)",
+        "zh": "ENLIGHTEN-1(NCT07321886)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-03"
+      },
       "src": "https://www.lilly.com/science/research-development/pipeline"
     },
     {
@@ -84,7 +88,11 @@
       "phase": "3",
       "ta": "Cardiovascular",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of ACCLAIM-Lp(a) (NCT06292013) (ClinicalTrials.gov estimate)",
+        "zh": "ACCLAIM-Lp(a)(NCT06292013)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-03"
+      },
       "src": "https://www.lilly.com/science/research-development/pipeline"
     },
     {
@@ -102,7 +110,11 @@
       "phase": "3",
       "ta": "Cardiovascular",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of MOVE-Lp(a) (NCT07157774) (ClinicalTrials.gov estimate)",
+        "zh": "MOVE-Lp(a)(NCT07157774)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2031-03"
+      },
       "src": "https://www.lilly.com/science/research-development/pipeline"
     },
     {
@@ -120,7 +132,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": null,
-      "next": null,
+      "next": {
+        "en": "Primary completion of SUNRAY-01 (NCT06119581) (ClinicalTrials.gov estimate)",
+        "zh": "SUNRAY-01(NCT06119581)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-11"
+      },
       "src": "https://www.lilly.com/science/research-development/pipeline"
     },
     {
@@ -138,7 +154,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of TRAILRUNNER-ALZ 3 (NCT06653153) (ClinicalTrials.gov estimate)",
+        "zh": "TRAILRUNNER-ALZ 3(NCT06653153)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-04"
+      },
       "src": "https://www.lilly.com/science/research-development/pipeline"
     },
     {
@@ -156,7 +176,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": null,
-      "next": null,
+      "next": {
+        "en": "Primary completion of FRAmework-01 (NCT07213804) (ClinicalTrials.gov estimate)",
+        "zh": "FRAmework-01(NCT07213804)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-11"
+      },
       "src": "https://www.lilly.com/science/research-development/pipeline"
     }
   ],
@@ -214,12 +238,16 @@
     [
       "Lilly TRIUMPH-5 retatrutide release, Dec 7, 2026",
       "https://lilly.mediaroom.com/2026-12-07-Lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-Zepbound-tirzepatide-in-head-to-head-Phase-3-trial"
+    ],
+    [
+      "Briere et al., Eloralintide: from discovery to clinical proof of concept (Mol Metab 2025, Lilly authors)",
+      "https://pubmed.ncbi.nlm.nih.gov/41109426/"
     ]
   ],
   "gaps": [
     "No consolidated phase-by-phase counts were verified; counts is null. The current pipeline page no longer discloses Phase 1 projects.",
-    "Origins of eloralintide, olomorasib and sofetabart mipitecan were not explicitly verified in the opened sources; origin is null.",
     "The 2024 external-innovation presentation predates 2026-06 and is used only for the historical origins of retatrutide, lepodisiran, muvalaplin and remternetug; stages and indications use October 2026 sources.",
-    "No future milestone with a verified company date was found for eloralintide, lepodisiran, muvalaplin, olomorasib, remternetug or sofetabart mipitecan; next is null. Annual 2026 catalysts were not narrowed to a quarter."
+    "Origins of olomorasib and sofetabart mipitecan are not stated in opened Lilly sources (third-party databases link sofetabart to the 2023 Mablink acquisition, but no Lilly source naming it was found); origin is null. Eloralintide is internal per the Lilly-authored Mol Metab paper describing it 'from discovery to clinical proof of concept'.",
+    "Next for eloralintide, lepodisiran, muvalaplin, olomorasib, remternetug and sofetabart mipitecan are ClinicalTrials.gov primary-completion estimates of their lead Phase 3 trials, not company guidance; no Lilly-stated dated milestone was found."
   ]
 }

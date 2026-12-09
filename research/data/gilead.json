@@ -72,7 +72,11 @@
       "phase": "3",
       "ta": "Infectious disease",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 switch studies NCT07683000 and NCT07682961 (ClinicalTrials.gov estimate)",
+        "zh": "III 期转换研究 NCT07683000 和 NCT07682961 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-03"
+      },
       "src": "https://s29.q4cdn.com/585078350/files/doc_financials/2026/q3/GILD-Q326-Prepared-Remarks-29-October-2026.pdf"
     },
     {
@@ -284,6 +288,18 @@
     [
       "J Med Chem: discovery of edecesertib by Gilead (PubMed)",
       "https://pubmed.ncbi.nlm.nih.gov/40375634/"
+    ],
+    [
+      "ClinicalTrials.gov COSMIC edecesertib Phase 2a (NCT05629208)",
+      "https://clinicaltrials.gov/study/NCT05629208"
+    ],
+    [
+      "ClinicalTrials.gov NCT07683000 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07683000"
+    ],
+    [
+      "ClinicalTrials.gov NCT07682961 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07682961"
     ]
   ],
   "gaps": [
@@ -294,7 +310,8 @@
     "The April 2026 Arcellx acquisition source predates 2026-06 and is used for provenance only; current regulatory status uses October remarks. GS-8824 remains Phase 1 despite its strategic importance.",
     "The mixed antibody/small-molecule three-drug regimen is mapped to other.",
     "Added Trodelvy/sacituzumab govitecan for the major new Phase 3 endometrial-cancer indication highlighted in Q3 remarks, with an update expected around year-end 2026. Approved Bixlenvo/Hepcludex uses and dosing-only lenacapavir PrEP extensions remain excluded.",
-    "GS-3242/LEN has an explicitly stated next step (twice-yearly injectable cohort after further Phase 1 data), but no date. No next event was established for LEN/teropavimab/zinlirvimab, edecesertib or GS-8824. The November 8 edecesertib presentation has passed.",
-    "Trodelvy target and acquisition provenance use the October 2020 Immunomedics closing release, older than June 2026; the new endometrial indication phase and year-end guidance use October 2026 remarks."
+    "GS-3242/LEN has an explicitly stated next step (twice-yearly injectable cohort after further Phase 1 data), but no date. LEN/teropavimab/zinlirvimab next is the ClinicalTrials.gov estimate for its two Phase 3 switch studies. No next event was established for edecesertib or GS-8824 (Phase 1). The November 8 edecesertib presentation has passed.",
+    "Trodelvy target and acquisition provenance use the October 2020 Immunomedics closing release, older than June 2026; the new endometrial indication phase and year-end guidance use October 2026 remarks.",
+    "Edecesertib: its only registered Phase 2a trial (COSMIC, NCT05629208) was terminated by sponsor decision with primary completion 2025-12-17; no follow-on trial is registered. Kept at Phase 2 because Gilead has not stated it is discontinued; next null. GS-3242/LEN origin still unverified (Gilead posters describe GS-3242 as novel but do not state provenance)."
   ]
 }

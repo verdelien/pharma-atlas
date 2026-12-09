@@ -7,9 +7,9 @@
         {
           "region": "US",
           "value": null,
-          "note": "No biosimilar-entry date verified. 2025 10-K: licensed US process patents expire 2026 and 2038 (dosing patents pending). FDA orphan database lists Rylaze approved 2021-06-30 with orphan exclusivity end date 'TBD' (https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=773420); the Purple Book (BLA 761179) shows no reference-product exclusivity date. EU (Enrylaze, authorised 2023-09-15) not verified.",
+          "note": "No biosimilar-entry date verified. 2025 10-K: licensed US process patents expire 2026 and 2038 (dosing patents pending). FDA orphan database lists Rylaze approved 2021-06-30 with orphan exclusivity end date 'TBD' (https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=773420); the Purple Book (BLA 761179) shows no reference-product exclusivity date. EU: Enrylaze was authorised 2023-09-15 on a full Article 8(3) application and is not an EU orphan medicine (the EPAR covers only similarity to other authorised orphans, so no EU orphan market exclusivity applies; https://www.ema.europa.eu/en/documents/assessment-report/enrylaze-epar-public-assessment-report_en.pdf). No EU regulatory-protection end date or biosimilar entry date verified.",
           "src": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm",
-          "note_zh": "未核实到生物类似药进入日期。2025 年 10-K:授权的美国工艺专利分别于 2026 年和 2038 年到期(给药专利申请中)。FDA 孤儿药数据库显示 Rylaze 于 2021-06-30 获批,孤儿药独占期结束日期为“TBD”(https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=773420);Purple Book(BLA 761179)没有列出参照产品独占期日期。欧盟(Enrylaze,2023-09-15 获批)未核实。"
+          "note_zh": "尚未核实生物类似药进入日期。2025 年 10-K:获许可的美国工艺专利分别于 2026 年和 2038 年到期(给药专利申请中)。FDA 孤儿药数据库显示 Rylaze 于 2021-06-30 获批,孤儿药独占期结束日期为“TBD”(https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=773420);Purple Book(BLA 761179)未显示参照产品独占期日期。欧盟:Enrylaze 于 2023-09-15 基于完整的 Article 8(3) 申请获批,且不属于欧盟孤儿药(EPAR 仅涉及与其他已获批孤儿药的相似性,因此不适用欧盟孤儿药市场独占期;https://www.ema.europa.eu/en/documents/assessment-report/enrylaze-epar-public-assessment-report_en.pdf)。尚未核实欧盟监管保护期结束日期或生物类似药进入日期。"
         }
       ]
     },

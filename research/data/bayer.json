@@ -150,7 +150,11 @@
       "phase": "2",
       "ta": "Cardiovascular",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Proof of concept in acute ischemic stroke",
+        "zh": "急性缺血性卒中概念验证",
+        "when": "2027"
+      },
       "src": "https://bag-p-001.sitecorecontenthub.cloud/api/public/content/bayer-ph-pipeline-onepager-2026-10-26-final-a2201d6a7c8b4c0c8afbad53bbb5e8b5?v=f5d767d2"
     },
     {
@@ -208,7 +212,11 @@
       "phase": "2",
       "ta": "Ophthalmology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Phase IIb (preparations ongoing)",
+        "zh": "IIb 期(准备中)",
+        "when": "2027"
+      },
       "src": "https://bag-p-001.sitecorecontenthub.cloud/api/public/content/bayer-ph-pipeline-onepager-2026-10-26-final-a2201d6a7c8b4c0c8afbad53bbb5e8b5?v=f5d767d2"
     }
   ],
@@ -328,6 +336,10 @@
     [
       "AskBio's AB-1005 and AB-1002, December 9, 2025",
       "https://www.bayer.com/media/en-us/askbios-ab-1005-and-ab-1002-receive-pioneering-regenerative-medical-product-designation-in-japan/"
+    ],
+    [
+      "Bayer Pharma Growth Driver Webinar, Nov 23, 2026",
+      "https://bag-p-001.sitecorecontenthub.cloud/api/public/content/bayer-pharma-growth-driver-nov-2026-cd66c285095f44c0b580c11175407270?v=f08e60c2"
     ]
   ],
   "gaps": [
@@ -338,9 +350,9 @@
     "The overview contains an inconsistent GIRK4 development code compared with the detailed package; that asset is not selected.",
     "Bemdaneprocel origin = acquired: BlueRock (whose lead Parkinson's cell-therapy program was heading to clinic) was acquired in 2019 and develops bemdaneprocel. AB-1005/AB-1002 origin = acquired: Bayer acquired AskBio in 2020 with its clinical-stage Parkinson's and congestive heart failure programs; Bayer calls them AskBio's assets. These provenance sources predate 2026-06. Finerenone, inclocibart and nurandociguat origins come from the December 2022 compound-origin table; elinzanetant came through KaNDy.",
     "The German company pipeline identifies BAY 3401016 as a monoclonal antibody from Bayer/Evotec research collaboration; modality is antibody and origin co-developed. AT-01 remains other because it is a PET diagnostic tracer.",
-    "The October pipeline package reproduces ClinicalTrials.gov estimated primary-completion dates; these are labeled estimates, not data-release guidance. Completed SIRIUS and ALPINE-1 trials are not future milestones. No future date was verified for inclocibart, nurandociguat, edonentan or AT-01.",
     "No separate development codes for finerenone/elinzanetant were added in this fill pass.",
     "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
-    "HS-20122 (licensed from Hansoh, November 2026) is Phase I and not added as an item. No FDA action date was verified for the Lynkuet endocrine-therapy VMS or non-diabetic CKD finerenone filings."
+    "HS-20122 (licensed from Hansoh, November 2026) is Phase I and not added as an item. No FDA action date was verified for the Lynkuet endocrine-therapy VMS or non-diabetic CKD finerenone filings.",
+    "The October pipeline package reproduces ClinicalTrials.gov estimated primary-completion dates; these are labeled estimates, not data-release guidance. Inclocibart (AIS proof of concept, 2027) and edonentan (Phase IIb, 2027) next come from the November 23, 2026 Growth Driver webinar. No future date was verified for nurandociguat (ALPINE-1 completed) or 124I-evuzamitide (REVEAL completed; Bayer plans to discuss submission with FDA, no timing)."
   ]
 }

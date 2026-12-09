@@ -19,7 +19,11 @@
       "phase": "2",
       "ta": "Metabolic",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of MKP10241 Phase 2 trial NCT07098663 (ClinicalTrials.gov estimate)",
+        "zh": "MKP10241 II 期试验 NCT07098663 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-02"
+      },
       "src": "https://www.mankindpharma.com/research-development/new-drug-discovery-research/"
     },
     {
@@ -73,6 +77,10 @@
     [
       "Q2/H1 FY27 earnings call, October 26, 2026",
       "https://www.mankindpharma.com/wp-content/uploads/2026/10/Q2-H1-FY27-Earnings-Call-Transcript.pdf"
+    ],
+    [
+      "ClinicalTrials.gov NCT07098663 (MKP10241: primary completion estimate 2027-02)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07098663"
     ]
   ],
   "gaps": [

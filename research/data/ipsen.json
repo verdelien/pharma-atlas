@@ -63,7 +63,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of LAURITE 3 (NCT07779252, glabellar lines, China) (ClinicalTrials.gov estimate)",
+        "zh": "LAURITE 3(NCT07779252,眉间纹,中国)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-05"
+      },
       "src": "https://www.ipsen.com/wp-content/uploads/2026/07/H1-2026-Investor-Presentation.pdf"
     },
     {
@@ -99,7 +103,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of EVICTION-3 (NCT07623187) (ClinicalTrials.gov estimate)",
+        "zh": "EVICTION-3(NCT07623187)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2031-05"
+      },
       "src": "https://www.ipsen.com/wp-content/uploads/2026/10/IPS-Partnering-Brochure-180x180mm-Oct-2026.pdf"
     },
     {
@@ -197,14 +205,24 @@
     [
       "Ipsen 2025 URD: acquisition of Speywood (Porton International), development of Dysport",
       "https://ipsen.com/wp-content/uploads/2026/04/IPSEN-UNIVERSAL-REGISTRATION-DOCUMENT-2025-ENGLISH.pdf"
+    ],
+    [
+      "ClinicalTrials.gov NCT07779252 (corabotase LAURITE 3)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07779252"
+    ],
+    [
+      "ClinicalTrials.gov NCT07623187 (IPN60340 EVICTION-3)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07623187"
     ]
   ],
   "gaps": [
-    "Company-wide phase totals and dated next milestones beyond navtemadlin’s 2027 readout were not verified.",
     "IPN60340 is represented as Phase 2 from the partnering chart; EVICTION 3 is described as Phase II/III. A standalone active Phase III component was not established.",
     "Potravitug is represented as Phase 2; Q3 results describe Phase II/III development without establishing a completed transition to the Phase III component.",
     "IPN01203 and IPN60300 are represented as Phase 1 within their Phase I/II studies. Corabotase’s Phase 3 entry refers to glabellar lines; other indications are in Phase 2.",
     "The April 2026 annual filing and AACR release used for provenance and mechanism predate June 2026; current-stage evidence uses the July/October pipeline materials.",
-    "Dysport (abobotulinumtoxinA) migraine: the company says regulatory submissions are underway with decisions expected H2 2027; filing jurisdictions and acceptance dates were not stated. Molecular target text is left null; origin (acquired) from the 2025 URD: Dysport came with the 1994 Speywood (Porton International) acquisition."
+    "Dysport (abobotulinumtoxinA) migraine: the company says regulatory submissions are underway with decisions expected H2 2027; filing jurisdictions and acceptance dates were not stated. Molecular target text is left null; origin (acquired) from the 2025 URD: Dysport came with the 1994 Speywood (Porton International) acquisition.",
+    "Company-wide phase totals were not verified.",
+    "next not filled for potravitug: Q3 2026 release gives no date and no active registered Phase II/III trial was found (SAFE KIDNEY II, NCT05769582, completed 2025). IPN01203 and IPN60300 (Phase 1) have no stated milestones.",
+    "Corabotase next uses the LAURITE 3 China glabellar-lines trial estimate; LAURITE 1 and 2 reached actual primary completion in August/September 2026, with no readout date stated. IPN60340 next is the EVICTION-3 ClinicalTrials.gov estimate. Neither is company guidance."
   ]
 }

@@ -22,7 +22,11 @@
       "phase": "reg",
       "ta": "Ophthalmology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "China approval planned in FY2027 (filed September 2026)",
+        "zh": "计划于 2027 财年在中国获批(已于 2026 年 9 月提交申请)",
+        "when": "FY2027"
+      },
       "src": "https://www.santen.com/content/dam/santen/global/pdf/en/business/pipeline.pdf"
     },
     {
@@ -40,7 +44,11 @@
       "phase": "reg",
       "ta": "Ophthalmology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Asia approval planned in FY2027 (filed August 2026); Europe and China Phase 3 completion planned in FY2026",
+        "zh": "计划于 2027 财年在亚洲获批(已于 2026 年 8 月提交申请);欧洲和中国 III 期计划于 2026 财年完成",
+        "when": "FY2027"
+      },
       "src": "https://www.santen.com/content/dam/santen/global/pdf/en/business/pipeline.pdf"
     },
     {
@@ -58,7 +66,11 @@
       "phase": "reg",
       "ta": "Ophthalmology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Asia approval planned in FY2026",
+        "zh": "计划于 2026 财年在亚洲获批",
+        "when": "FY2026"
+      },
       "src": "https://www.santen.com/content/dam/santen/global/pdf/en/business/pipeline.pdf"
     },
     {
@@ -76,7 +88,11 @@
       "phase": "reg",
       "ta": "Ophthalmology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Asia approval planned in FY2026",
+        "zh": "计划于 2026 财年在亚洲获批",
+        "when": "FY2026"
+      },
       "src": "https://www.santen.com/content/dam/santen/global/pdf/en/business/pipeline.pdf"
     },
     {
@@ -94,7 +110,11 @@
       "phase": "reg",
       "ta": "Ophthalmology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "China approval of eye drops planned in FY2026; China Phase 3 completion for eyelid cream planned in FY2026",
+        "zh": "滴眼液计划于 2026 财年在中国获批;眼睑乳膏中国 III 期计划于 2026 财年完成",
+        "when": "FY2026"
+      },
       "src": "https://www.santen.com/content/dam/santen/global/pdf/en/business/pipeline.pdf"
     },
     {
@@ -112,7 +132,11 @@
       "phase": "3",
       "ta": "Ophthalmology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "China filing planned in FY2027 after Phase 3 met its primary endpoint",
+        "zh": "III 期达到主要终点后,计划于 2027 财年在中国提交申请",
+        "when": "FY2027"
+      },
       "src": "https://www.santen.com/content/dam/santen/global/pdf/en/business/pipeline.pdf"
     },
     {
@@ -130,7 +154,11 @@
       "phase": "3",
       "ta": "Ophthalmology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Japan Phase 3 completion planned in FY2027 (primary endpoint already met)",
+        "zh": "日本 III 期计划于 2027 财年完成(已达到主要终点)",
+        "when": "FY2027"
+      },
       "src": "https://www.santen.com/content/dam/santen/global/pdf/en/business/pipeline.pdf"
     },
     {
@@ -170,7 +198,11 @@
       "phase": "2",
       "ta": "Ophthalmology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Japan Phase 1/2a completion in allergic conjunctivitis planned in FY2026; Phase 3 in dry eye being planned after Phase 2b met its primary endpoint",
+        "zh": "过敏性结膜炎日本 I/IIa 期计划于 2026 财年完成;IIb 期达到主要终点后,正在规划干眼症 III 期试验",
+        "when": "FY2026"
+      },
       "src": "https://www.santen.com/content/dam/santen/global/pdf/en/business/pipeline.pdf"
     },
     {
@@ -188,7 +220,11 @@
       "phase": "2",
       "ta": "Ophthalmology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Cloudbreak (licensor) Phase 3 CBT-001 pterygium trial NCT05456425 (ClinicalTrials.gov estimate)",
+        "zh": "授权方 Cloudbreak 的 CBT-001 翼状胬肉 III 期试验 NCT05456425 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2026-12"
+      },
       "src": "https://www.santen.com/content/dam/santen/global/pdf/en/business/pipeline.pdf"
     }
   ],
@@ -224,13 +260,17 @@
     [
       "Diquafosol target, historical company R&D presentation November 2005",
       "https://www.santen.com/content/dam/santen/global/pdf/en/ir/document/200603/mtg2006_2q_03.pdf"
+    ],
+    [
+      "ClinicalTrials.gov NCT05456425 (nintedanib: primary completion estimate 2026-12)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05456425"
     ]
   ],
   "gaps": [
     "No published phase counts verified.",
     "Regional filings and formulation developments are explicitly identified; approvals elsewhere do not imply approval in the listed region.",
     "One entry per active ingredient; epinastine and olodaterol formulations combined.",
-    "No dated future milestone was verified for the selected programmes. Eflimrufusp alfa’s diabetic-macular-edema filing was withdrawn in June 2026; additional trials are planned, while the wet-AMD Phase 3 programme remains included.",
-    "Diquafosol’s P2Y2 target is verified in a historical November 2005 company presentation, older than June 2026; the long-acting regional filing status uses the October 2026 pipeline."
+    "Diquafosol’s P2Y2 target is verified in a historical November 2005 company presentation, older than June 2026; the long-acting regional filing status uses the October 2026 pipeline.",
+    "Next milestones come from the Q2 FY2026 results presentation (development status as of October 2026), using Santen fiscal years (FY2026 = April 2026–March 2027). Eflimrufusp alfa's diabetic-macular-edema filing was withdrawn in June 2026; the additional trials planned have no stated date."
   ]
 }

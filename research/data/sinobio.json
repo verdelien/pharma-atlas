@@ -118,7 +118,11 @@
       "phase": "3",
       "ta": "Respiratory",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 CRSwNP trial NCT07107256 (ClinicalTrials.gov estimate)",
+        "zh": "慢性鼻窦炎伴鼻息肉(CRSwNP)III 期试验 NCT07107256 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-03"
+      },
       "src": "https://www.en.sbpgroup.com/userfiles/files/E26106266-Sino%20Bio-PA.pdf"
     },
     {
@@ -136,7 +140,11 @@
       "phase": "3",
       "ta": "Respiratory",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 COPD trial NCT07464587 (ClinicalTrials.gov estimate)",
+        "zh": "慢性阻塞性肺疾病(COPD)III 期试验 NCT07464587 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-02"
+      },
       "src": "https://www.en.sbpgroup.com/userfiles/files/E26106167-Sino%20Bio-PA.pdf"
     },
     {
@@ -154,7 +162,11 @@
       "phase": "3",
       "ta": "Metabolic",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Partner Inventiva to update the timeline for NATiV3 Phase 3 topline results after FDA consultation on a biopsy re-read",
+        "zh": "合作伙伴 Inventiva 将在就活检重新阅片与 FDA 沟通后,更新 NATiV3 III 期顶线结果的时间表",
+        "when": "2027Q1"
+      },
       "src": "https://www.en.sbpgroup.com/userfiles/files/E26085692-Sino%20Bio-IR26.pdf"
     },
     {
@@ -262,6 +274,18 @@
     [
       "SBP Group: acquisition of LaNova Medicines incl. LM-302 (Jul 2025)",
       "https://www.en.sbpgroup.com/news-center/dynamic/24896.html"
+    ],
+    [
+      "ClinicalTrials.gov NCT07107256 (TQC2731 Phase 3, CRSwNP)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07107256"
+    ],
+    [
+      "ClinicalTrials.gov NCT07464587 (TQC3721 Phase 3, COPD)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07464587"
+    ],
+    [
+      "Inventiva NATiV3 update (Dec 8, 2026)",
+      "https://globenewswire.com/news-release/2026/12/08/3417763/0/en/inventiva-provides-update-on-phase-3-nativ3-clinical-trial-of-lanifibranor-in-mash.html"
     ]
   ],
   "gaps": [
@@ -269,8 +293,11 @@
     "TQB3909 registration and internal discovery are stated in the August company update; its disease list is supported by the R&D page. The specific filed indication was not verified.",
     "Bepirovirsen is an antisense oligonucleotide, represented as modality other because the allowed modality list lacks ASO. Its exact development code was not verified.",
     "Lanifibranor’s licence is established by a September 2022 source, older than June 2026. Bepirovirsen is a mainland-China commercial partnership with GSK, represented as licensed.",
-    "TQB2102 Phase 3 breast-cancer data were presented at ESMO on October 23, 2026; this completed event is not a next milestone. No future milestone was verified for the nine selected assets besides bepirovirsen.",
     "Bepirovirsen is approved in Japan and the US; the retained registration entry refers specifically to the pending mainland-China application and CTTQ commercial rights.",
-    "approved 2026-11-26: bepirovirsen (chronic hepatitis B, China NMPA), removed."
+    "approved 2026-11-26: bepirovirsen (chronic hepatitis B, China NMPA), removed.",
+    "TQB2102 Phase 3 breast-cancer data were presented at ESMO on October 23, 2026 (completed, not a next milestone).",
+    "next not filled for TQB2102, TQH2722, TQB3909, M701 and tecotabart vedotin: China filings with no stated NMPA decision date.",
+    "next not filled for TQ-A3334: no stated milestone; its latest registered Phase 2 (NCT06706310) reached actual primary completion in December 2025.",
+    "TQC2731 and TQC3721 next dates are ClinicalTrials.gov primary-completion estimates, not company guidance. Lanifibranor next is partner Inventiva guidance (NATiV3 topline delayed on December 8, 2026 after biopsy reads could not be reliably interpreted)."
   ]
 }

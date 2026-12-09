@@ -28,7 +28,11 @@
       "phase": "2",
       "ta": "Rare disease",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 EDELIFE (NCT04980638) (ClinicalTrials.gov estimate)",
+        "zh": "II 期 EDELIFE(NCT04980638)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-02"
+      },
       "src": "https://www.pierrefabrepharmaceuticals.com/partnerships-and-pipeline"
     },
     {
@@ -162,6 +166,10 @@
     [
       "Elticertinib FDA Fast Track, November 17, 2026",
       "https://www.prnewswire.com/news-releases/laboratoires-pierre-fabre--fda-fast-track-designation-for-elticertinib-in-nsclc-302941043.html"
+    ],
+    [
+      "ClinicalTrials.gov record NCT04980638",
+      "https://clinicaltrials.gov/api/v2/studies/NCT04980638"
     ]
   ],
   "gaps": [
@@ -169,9 +177,10 @@
     "Tabelecleucel is excluded from items because it is already approved outside the US and the reviewed US filing concerns the same indication, rather than a major new indication. Its ongoing US review is retained in watch.",
     "The April corporate R&D page says four clinical agents, while the March results release says five clinical molecules and the US page describes six products including registration; scope and dates differ and were not reconciled into new totals.",
     "The US pipeline is undated. The latest group results located were published March 19, 2026, before 2026-06. The April R&D snapshot, June 2025 asset-rights release and September 2023 acquisition release also predate 2026-06; old transaction sources establish origin only.",
-    "Additional development codes and dated upcoming milestones for the five selected assets remain unverified.",
+    "Additional development codes for the five selected assets remain unverified.",
     "PFL-002 is described in a Phase I/II study announcement but as Phase I on the pipeline; phase 1 follows the pipeline. Purchased worldwide rights for PFL-721/PFL-241 are classified as acquired, rather than inferred internal discovery.",
     "The EspeRare 2024 annual report predates June 2026 and establishes ER004 co-development; its historical trial dates are not new milestone guidance.",
-    "PFL-721 now carries the INN elticertinib (FDA Fast Track November 17, 2026, based on the ongoing Phase 1/2 NCT06043817); phase kept at 1 per the US pipeline page."
+    "PFL-721 now carries the INN elticertinib (FDA Fast Track November 17, 2026, based on the ongoing Phase 1/2 NCT06043817); phase kept at 1 per the US pipeline page.",
+    "ER004 next is a ClinicalTrials.gov estimate (record last updated April 2025). The four Phase 1 assets have no company-stated milestones; next stays null."
   ]
 }

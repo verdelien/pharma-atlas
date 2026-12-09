@@ -106,7 +106,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": null,
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 SEZanne-02, NCT07365241 (ClinicalTrials.gov estimate)",
+        "zh": "III 期 SEZanne-02 NCT07365241 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2030-09"
+      },
       "src": "https://news.abbvie.com/2026-10-18-AbbVie-to-Present-Data-at-the-2026-European-Society-for-Medical-Oncology-ESMO-Congress-Highlighting-Progress-Across-its-Expanding-Solid-Tumor-Portfolio"
     },
     {
@@ -146,7 +150,11 @@
       "phase": "2",
       "ta": "Immunology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Start of Phase 3 in atopic dermatitis (mid-dose regimen selected)",
+        "zh": "启动特应性皮炎 III 期试验(已选定中剂量方案)",
+        "when": "2026"
+      },
       "src": "https://investors.abbvie.com/news-releases/news-release-details/abbvie-reports-third-quarter-2026-financial-results"
     },
     {
@@ -164,7 +172,11 @@
       "phase": "2",
       "ta": "Metabolic",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 NCT07752979 in obesity/overweight (ClinicalTrials.gov estimate)",
+        "zh": "肥胖/超重 II 期试验 NCT07752979 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-03"
+      },
       "src": "https://www.gubra.dk/mfn_news/gubra-announces-achievement-of-milestone-from-abbvie-following-initiation-of-a-phase-2-clinical-trial-of-abbv-295-a-long-acting-amylin-analog?m-page=1"
     }
   ],
@@ -254,13 +266,29 @@
     [
       "MabDesign/Pierre Fabre: telisotuzumab licensed to Abbott",
       "https://mabdesign.fr/en/experts-corner-adcs-adcs-bispecific-2/"
+    ],
+    [
+      "ClinicalTrials.gov NCT07365241 (SEZanne-02, ABBV-706 Phase 3)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07365241"
+    ],
+    [
+      "AbbVie release, Sep 30, 2026: zumilokibart APEX Part B; mid-dose selected for Phase 3",
+      "https://news.abbvie.com/2026-09-30-AbbVie-Highlights-Positive-Results-from-the-Phase-2-APEX-Part-B-Study-of-Zumilokibart-in-Moderate-to-Severe-Atopic-Dermatitis,-as-a-Late-Breaker-at-EADV-2026"
+    ],
+    [
+      "Apogee Q2 2026 results, Aug 10, 2026: zumilokibart Phase 3 planned to start in 2026",
+      "https://investors.apogeetherapeutics.com/news-releases/news-release-details/apogee-reports-second-quarter-2026-financial-results-and-recent"
+    ],
+    [
+      "ClinicalTrials.gov NCT07752979 (ABBV-295 obesity Phase 2)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07752979"
     ]
   ],
   "gaps": [
     "The corporate pipeline page did not expose its asset table to the browser; the complete October 30 investor pipeline PDF was used instead. No full phase-count series was verified; counts is null.",
     "Lutikizumab origin internal per AdisInsight (originator Abbott, AbbVie's former parent). Temab-A set licensed because its telisotuzumab antibody was licensed from Pierre Fabre (2010); the ADC itself was built by AbbVie. ABBV-706 origin remains unverified (null). Upadacitinib is explicitly described as discovered and developed by AbbVie in the 2018 release, used only for provenance.",
     "The 2021 TeneoOne release predates 2026-06 and is used only for acquisition origin; current stage and BLA come from Q3 2026 materials.",
-    "No dated next milestone was verified for ABBV-706, zumilokibart or ABBV-295; next is null. Zumilokibart remains Phase 2 in the October pipeline grid despite being described broadly as late-stage in the results release.",
+    "Next for ABBV-706 and ABBV-295 uses ClinicalTrials.gov primary-completion estimates; zumilokibart Phase 3 start was guided for 2026 by Apogee (August 2026), and no Phase 3 trial was registered by December 8, 2026. Zumilokibart remains Phase 2 in the October pipeline grid despite being described broadly as late-stage in the results release.",
     "REGENXBIO’s November 2026 update brings the subretinal sura-vec readout to Q4 2026; this newer partner disclosure is used over the October AbbVie slide timing.",
     "Reproxalap was excluded from the selected items: AbbVie holds an option rather than an exercised license, and Aldeyra is appealing a complete response letter. Approved tavapadon is excluded.",
     "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",

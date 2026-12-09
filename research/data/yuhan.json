@@ -34,8 +34,8 @@
         "zh": "TGF-β抑制"
       },
       "ind": {
-        "en": "Degenerative disc disease",
-        "zh": "椎间盘退行性疾病"
+        "en": "Chronic low back pain from degenerative disc disease (partner Spine BioPharma's Phase 3 MODEL trial missed its primary endpoint, Aug 2025)",
+        "zh": "退行性椎间盘疾病所致慢性腰痛(合作伙伴 Spine BioPharma 的 III 期 MODEL 试验未达到主要终点,2025 年 8 月)"
       },
       "phase": "3",
       "ta": "Other",
@@ -58,7 +58,11 @@
       "phase": "2",
       "ta": "Immunology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of CLEAR (NCT07415551) (ClinicalTrials.gov estimate)",
+        "zh": "CLEAR(NCT07415551)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-06"
+      },
       "src": "https://eng.yuhan.co.kr/common/file/YUHAN%20Sustainability%20Report%202025-2026.pdf"
     },
     {
@@ -94,7 +98,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of NCT05523947 (Phase 1/2, HER2-positive solid tumours) (ClinicalTrials.gov estimate)",
+        "zh": "NCT05523947(I/II 期,HER2 阳性实体瘤)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-03"
+      },
       "src": "https://eng.yuhan.co.kr/common/file/YUHAN%20Sustainability%20Report%202025-2026.pdf"
     },
     {
@@ -238,6 +246,10 @@
     [
       "Korea Biomedical Review: YH35995 obtained via 2018 joint research with GC Biopharma",
       "http://www.koreabiomed.com/news/articleView.html?idxno=33630"
+    ],
+    [
+      "Spine BioPharma: Phase 3 MODEL topline results for SB-01 (YH14618), Aug 1, 2025",
+      "https://www.businesswire.com/news/home/20250801165954/en/Spine-BioPharma-Announces-Topline-Results-from-Phase-3-MODEL-Trial-For-SB-01-vicatertide-In-Chronic-Low-Back-Pain-Associated-with-Degenerative-Disc-Disease"
     ]
   ],
   "gaps": [
@@ -246,6 +258,7 @@
     "The sustainability report pipeline snapshot is May 2026, older than June 2026. YH32364 is Phase 1 on the current pipeline, which takes precedence over the older Phase 1/2 report. YH32367 remains a combined Phase 1/2 study represented as 2.",
     "YH25724 is Phase 1 on the current mobile pipeline despite Phase 2 in the May report; Phase 1 is retained conservatively. YH42946 remains Phase 1 because September guidance places dose expansion in early 2027.",
     "YH12852 origin remains unverified: Yuhan USA pipeline leaves the originator blank and Processa's page only says it licensed the asset from Yuhan. YH14618/YH32367/YH32364/YH35995 origins (licensed from Ensol BioSciences, ABL Bio, ABL Bio, GC Biopharma) use the Yuhan USA pipeline plus partner/news sources; ABL Bio and GC Biopharma deals date from 2018.",
-    "Spine BioPharma has reported Phase 3 MODEL topline results for SB-01 (YH14618), which press coverage describes as missing the primary endpoint; YH14618's phase and next fields were not re-checked in this origin/modality pass."
+    "YH14618 (SB-01): Spine BioPharma's own Aug 1, 2025 release confirms the Phase 3 MODEL trial (NCT05516992) did not meet its primary endpoint (composite pain/function vs sham at Month 6); Spine said it would meet the FDA to discuss approval pathways. No discontinuation has been announced and Yuhan's current pipeline page still lists it at Phase 3, so phase stays 3; no later update or dated next step was found, so next is null. The partner release predates June 2026.",
+    "Next is null for lazertinib later-line combinations (no Yuhan-sponsored ongoing Phase 3 or stated milestone identified), YH12852 (its Phase 2 trials are completed/terminated; no stated next step) and the Phase 1 assets YH32364, YH25724 and YH35995 (no company-stated dates). Lesigercept and nesfrotamig next dates are ClinicalTrials.gov primary-completion estimates, not company guidance."
   ]
 }
