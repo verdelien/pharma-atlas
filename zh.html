@@ -80,6 +80,8 @@ main{position:relative;overflow:hidden;min-height:0}
 .years{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px 12px}
 .years input{flex:1;accent-color:var(--ink);min-width:80px}
 .years output{color:var(--ink);font-weight:600;min-width:2.6em;text-align:right}
+.modsel{pointer-events:auto;display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+.modsel select{font:inherit;font-size:13px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:3px 4px}
 .years select{font:inherit;font-size:13px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:2px 4px;cursor:pointer}
 .years output{white-space:nowrap}
 .years .play{font:inherit;font-size:12px;line-height:1;width:26px;height:24px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);cursor:pointer;padding:0}
@@ -328,6 +330,7 @@ dialog#howto .x{float:right}
           <button class="toggle" id="t-hist" type="button" aria-pressed="false">Historical Top 100</button>
           <button class="toggle" id="t-comp" type="button" aria-pressed="false">Competitor layer</button>
           <button class="toggle" id="t-fit" type="button">Fit to screen</button>
+          <label class="modsel">Modality <select id="mod-sel"><option value="">全部 modality</option><option value="bispecific">双特异性抗体</option><option value="trispecific">三特异性抗体</option><option value="ADC">抗体偶联药物(ADC)</option><option value="antibody">抗体</option><option value="cell therapy">细胞治疗</option><option value="gene therapy">基因治疗</option><option value="siRNA">siRNA / RNAi</option><option value="radioligand">放射性配体</option><option value="peptide">多肽</option><option value="vaccine">疫苗</option><option value="small molecule">小分子</option></select></label>
           <span class="pill" id="ta-pill" hidden><span id="ta-name"></span><button type="button" id="ta-clear" aria-label="Clear therapeutic area filter">×</button></span>
         </div>
       </div>
@@ -2728,6 +2731,12 @@ tabs.forEach(t=>t.addEventListener("click",()=>show(t.dataset.view)));
 /* ---------- state ---------- */
 let histMem=new Map(),histSnap=null;
 let showAll=false,rollup=false,showOwn=true,showComp=false,histMode=false,yearMax=2026,taFilter=null,query="";
+let modFilter=null;const PIPEW=window.PIPE||{};
+const MOD_RE={bispecific:/bispecific|×|\bx CD3|engager|tamig|DuoBody|XmAb|Azymetric/i,trispecific:/trispecific/i,ADC:/\bADC|conjugate|deruxtecan|vedotin|tecan|DXd|mafodotin|emtansine|ozogamicin/i,antibody:/mab\b|antibod/i,"cell therapy":/CAR-T|cell therap|leucel/i,"gene therapy":/gene therap|AAV|gene\b.*vec|-vec\b/i,siRNA:/siRNA|RNAi|siran\b/i,radioligand:/radio|lutetium|actinium|Pluvicto/i,peptide:/peptide|GLP-1|incretin|tide\b/i,vaccine:/vaccin/i};
+const BOUGHT={licensed:1,acquired:1,"co-developed":1};
+function modHold(id){if(!modFilter)return null;const ids=[id,...Object.keys(parentOf).filter(c=>root(c)===id)];let n=0,b=0,best=null;const rank={reg:0,"3":1,"2":2,"1":3};
+  ids.forEach(x=>((PIPEW[x]||{}).items||[]).forEach(i=>{if(i.modality!==modFilter)return;n++;if(BOUGHT[i.origin])b++;if(best==null||(rank[i.phase]??9)<(rank[best]??9))best=i.phase;}));return n?{n,b,best}:null;}
+const dealMod=d=>!modFilter||(MOD_RE[modFilter]?MOD_RE[modFilter].test(d.p+" "+d.g):false);
 let yearMode="deal"; // what the time slider means: "deal" = collaborations signed by the year; "lineage" = companies as they existed that year
 const FOUND={};D.forEach(d=>{const ys=String((PROF[d.id]&&PROF[d.id].f)||"").match(/\d{4}/g);if(ys)FOUND[d.id]=+ys[0];});
 // Lineage: events from LIN (verified mergers, acquisitions, spin-offs, renames) plus the OWN records not already covered.
@@ -2801,7 +2810,8 @@ const sim=d3.forceSimulation()
   .force("charge",d3.forceManyBody().strength(n=>n.d.sup?-60:-260).distanceMax(600))
   .alphaDecay(.028).on("tick",draw).on("end",()=>{if(!userZoomed)fit(true);}).stop();
 let userZoomed=false;
-function fit(animate){if(!nodes.length||!W)return;const pad=60,topPad=150,botPad=130;
+function fit(animate){if(!nodes.length||!W)return;const tl=document.querySelector(".overlay.topleft"),dk=document.querySelector(".overlay.dock"),cr=canvas.getBoundingClientRect();
+  const pad=60,topPad=Math.max(150,tl?tl.getBoundingClientRect().bottom-cr.top+24:150),botPad=Math.max(130,dk?cr.bottom-dk.getBoundingClientRect().top+20:130);
   const xs=nodes.map(n=>n.x),ys=nodes.map(n=>n.y);const x0=Math.min(...xs)-20,x1=Math.max(...xs)+20,y0=Math.min(...ys)-20,y1=Math.max(...ys)+30;
   const panelW=panel.classList.contains("open")&&W>760?460:0;const aw=W-pad*2-panelW,ah=H-topPad-botPad;
   const k=Math.max(.4,Math.min(1.6,Math.min(aw/(x1-x0),ah/(y1-y0))));
@@ -2863,12 +2873,14 @@ function edgeHot(e){
 function edgeDim(e){
   if(hiddenRegions.has(nodeMap[e.a].reg)||hiddenRegions.has(nodeMap[e.b].reg))return true;
   if(taFilter&&!e.deals.some(d=>d.ta===taFilter))return true;
+  if(modFilter&&!e.deals.some(dealMod))return true;
   if(query&&!(matches(byId[e.a])||matches(byId[e.b])||e.deals.some(matches)))return true;
   return false;}
 function nodeDim(n,nb){
   if(hiddenRegions.has(n.reg))return .06;
   if(query&&!matches(n.d)&&!edges.some(e=>(e.a===n.id||e.b===n.id)&&e.deals.some(matches)))return .15;
   if(taFilter&&!edges.some(e=>(e.a===n.id||e.b===n.id)&&e.deals.some(d=>d.ta===taFilter)))return .15;
+  if(modFilter&&!modHold(n.id)&&!edges.some(e=>(e.a===n.id||e.b===n.id)&&e.deals.some(dealMod)))return .12;
   if(nb&&!nb.has(n.id))return .28;
   if(selected&&selected.t==="e"){const e=edgeMap[selected.k];if(e&&n.id!==e.a&&n.id!==e.b)return .28;}
   if(selected&&selected.t==="c"){const pq=selected.k.split("|");if(!pq.includes(n.id))return .28;}
@@ -2899,6 +2911,7 @@ function draw(){
     else{if(COL.glow&&a===1){ctx.shadowColor=c;ctx.shadowBlur=14;}ctx.fillStyle=c;ctx.fill();ctx.shadowBlur=0;
       if(!COL.glow){ctx.lineWidth=1.2;ctx.strokeStyle=COL.surface;ctx.stroke();}
       if(n.d.g==="C"){ctx.setLineDash([2.5,2.5]);ctx.lineWidth=1.2;ctx.strokeStyle=COL.bg;ctx.beginPath();ctx.arc(n.x,n.y,Math.max(n.rad-2.5,1),0,Math.PI*2);ctx.stroke();ctx.setLineDash([]);}}
+    const mh=modFilter&&modHold(n.id);if(mh){ctx.globalAlpha=1;ctx.lineWidth=mh.b?2.6:1.2;ctx.strokeStyle=COL.ink;ctx.beginPath();ctx.arc(n.x,n.y,n.rad+2.5,0,Math.PI*2);ctx.stroke();}
     const isSel=selected&&selected.t==="n"&&selected.id===n.id,isHov=hover&&hover.t==="n"&&hover.id===n.id;
     if(isSel||isHov){ctx.globalAlpha=1;ctx.lineWidth=2;ctx.strokeStyle=COL.ink;ctx.beginPath();ctx.arc(n.x,n.y,n.rad+4,0,Math.PI*2);ctx.stroke();}}
   // count badges on multi-deal edges
@@ -2908,16 +2921,19 @@ function draw(){
     ctx.globalAlpha=1;ctx.beginPath();ctx.arc(mx,my,8*iz,0,Math.PI*2);ctx.fillStyle=hot?COL.ink:COL.surface;ctx.fill();
     ctx.lineWidth=iz;ctx.strokeStyle=hot?COL.ink:COL.edge;ctx.stroke();ctx.fillStyle=hot?COL.surface:COL.ink;ctx.fillText(String(e.deals.length),mx,my+.5*iz);}
   // labels
-  ctx.textBaseline="top";
-  for(const n of nodes){if(hiddenRegions.has(n.reg))continue;
+  ctx.textBaseline="top";const boxes=[];const pri=n=>(n.d.p?3:0)+(n.d.sup?0:1)+(n.d.v||0)/100;
+  for(const n of [...nodes].sort((a,b)=>pri(b)-pri(a))){if(hiddenRegions.has(n.reg))continue;
     const isSel=selected&&selected.t==="n"&&selected.id===n.id,isHov=hover&&hover.t==="n"&&hover.id===n.id;
     const inEdge=(selected&&selected.t==="e"&&edgeMap[selected.k]&&(edgeMap[selected.k].a===n.id||edgeMap[selected.k].b===n.id))||(selected&&selected.t==="c"&&selected.k.split("|").includes(n.id));
     const nbShow=nb&&nb.has(n.id);
     const base=n.hv!=null?true:(n.d.sup?(k>1.7||(n.d.lin&&lin())):(!showAll||n.d.p||n.deg>=3||k>1.4||n.d.r<=24));
     const qShow=query&&matches(n.d);
-    if(!(isSel||isHov||inEdge||nbShow||qShow||(base&&!nb&&!(selected&&selected.t==="e"))))continue;
+    const mShow=modFilter&&modHold(n.id);
+    if(!(isSel||isHov||inEdge||nbShow||qShow||mShow||(base&&!nb&&!(selected&&selected.t==="e"))))continue;
     if(nodeDim(n,nb)<.2&&!(isSel||isHov||qShow||nbShow||inEdge))continue;
     const big=isSel||isHov||inEdge;
+    {const lab=n.lab||n.d.n,w=lab.length*6.2*iz,h=13*iz,x0=n.x-w/2,y0=n.y+n.rad+3*iz,forced=isSel||isHov||inEdge||qShow||nbShow;
+     if(!forced&&boxes.some(b=>x0<b[2]&&x0+w>b[0]&&y0<b[3]&&y0+h>b[1]))continue;boxes.push([x0,y0,x0+w,y0+h]);}
     ctx.font=(big?"600 "+(13*iz)+"px ":(n.d.sup?"italic 500 "+(10.5*iz)+"px ":(n.d.p?"600 ":"500 ")+(11*iz)+"px "))+'"Instrument Sans", sans-serif';
     ctx.globalAlpha=1;ctx.lineWidth=3*iz;ctx.strokeStyle=COL.bg;ctx.lineJoin="round";
     ctx.strokeText(n.lab||n.d.n,n.x,n.y+n.rad+3*iz);ctx.fillStyle=(big||n.d.p)?COL.ink:COL.muted;ctx.fillText(n.lab||n.d.n,n.x,n.y+n.rad+3*iz);}
@@ -2958,6 +2974,16 @@ playBtn.addEventListener("click",()=>{if(playT){stopPlay();return;}if(+yr.value>
   playT=setInterval(()=>{if(+yr.value>=+yr.max){stopPlay();return;}setYear(+yr.value+1);},yearMode==="lineage"?900:450);});
 yMode.addEventListener("change",()=>{stopPlay();prevYear=null;if(yMode.value!=="deal"&&histMode){histMode=false;const th=document.getElementById("t-hist");if(th)th.setAttribute("aria-pressed","false");}setYearMode(yMode.value);setYear(+yr.max);});
 const taPill=document.getElementById("ta-pill");
+const modSel=document.getElementById("mod-sel");
+function setMod(m){modFilter=m||null;modSel.value=m||"";draw();if(m)openModPanel();}
+modSel.addEventListener("change",()=>setMod(modSel.value));
+function openModPanel(){const m=modFilter;if(!m)return;const PH={"reg": "申报", "3": "III 期", "2": "II 期", "1": "I 期"},TH=["公司", "资产数", "自研", "买入/引进/合作", "最高阶段"];
+  const rows=D.map(d=>({d,h:modHold(d.id)})).filter(r=>r.h).sort((a,b)=>b.h.n-a.h.n||b.h.b-a.h.b);
+  const ds=DEALS.filter(dealMod).sort((a,b)=>b.y-a.y);
+  let h='<p class="rank">'+"Modality 视图"+'</p><h2>'+esc(modSel.options[modSel.selectedIndex].text)+'</h2><p class="sub">'+"列出管线里含该 modality 的公司,以及产品或平台与之相符的合作。节点外圈:实线 = 至少一个资产是买入、引进或合作开发的;细线 = 全部自研。管线只收录每家公司最重要的 4–10 个资产,所以判断“谁在买什么”应以合作列表为主。"+'</p>';
+  h+=rows.length?'<div class="table-wrap"><table class="ctab"><thead><tr>'+TH.map(x=>'<th>'+x+'</th>').join("")+'</tr></thead><tbody>'+rows.map(r=>'<tr><td><button class="linkish" data-node="'+r.d.id+'">'+esc(r.d.n)+'</button></td><td>'+r.h.n+'</td><td>'+(r.h.n-r.h.b)+'</td><td>'+r.h.b+'</td><td>'+(PH[r.h.best]||"—")+'</td></tr>').join("")+'</tbody></table></div>':'<p class="sub">'+"已收录的管线里没有公司有这个 modality。"+'</p>';
+  if(ds.length)h+='<h3 class="sec">'+"相符的合作"+' ('+ds.length+')</h3><ul class="timeline">'+ds.map(d=>'<li><button data-deal="'+d.id+'"><span class="yr">'+d.y+'</span><span><b>'+esc(d.p)+'</b> · '+esc(nameOf(d.a))+' – '+esc(nameOf(d.b))+'<small>'+esc(d.g)+'</small></span></button></li>').join("")+'</ul>';
+  selected=null;openPanel(h,openModPanel);}
 function setTA(t){taFilter=t;taPill.hidden=!t;document.getElementById("ta-name").textContent=t?"Therapeutic area: "+t:"";draw();}
 document.getElementById("ta-clear").addEventListener("click",()=>setTA(null));
 const legend=document.getElementById("legend");
@@ -3074,10 +3100,17 @@ function watchHTML(id){const P=PIPE[id],w=P&&P.watch||[],list=PROD[id];if(!w.len
   if(facts.length||w.length)h+='<ul class="events">'+facts.map(f=>'<li><p>'+f+'</p></li>').join("")+
     w.map(o=>{const sl=hlink(o.src,T.source);return '<li><div class="eh"><span class="ek">'+esc(T.wk[o.k]||T.wk.other)+'</span></div><p>'+esc(tx(o))+(sl?' '+sl:'')+'</p></li>';}).join("")+'</ul>';
   return h+'<p class="src"><button class="linkish" type="button" data-go="primer">'+T.primerGo+'</button></p>';}
+function homesHTML(){const ids=["jnj", "merck", "az", "daiichi", "novartis", "roche", "pfizer", "bms", "abbvie", "lilly", "novo", "amgen", "sanofi", "regeneron", "gilead", "gsk", "vertex"].filter(id=>byId[id]);
+  const top=(o,k)=>Object.entries(o).filter(e=>e[0]&&e[0]!=='null').sort((a,b)=>b[1]-a[1]).slice(0,k).map(e=>e[0]);
+  const rows=ids.map(id=>{const pr=(PROD[id]||[]).filter(p=>p.v).sort((a,b)=>b.v-a.v).slice(0,3);
+    const it=(PIPE[id]||{}).items||[],ta={},mo={};let bo=0;it.forEach(i=>{ta[i.ta]=(ta[i.ta]||0)+1;mo[i.modality]=(mo[i.modality]||0)+1;if(i.origin==='licensed'||i.origin==='acquired'||i.origin==='co-developed')bo++;});const n=it.length;
+    const ps=(PIPE[id]||{}).sources||[],src=[ps[0]&&hlink(ps[0][1],'管线'),(PSRC[id]||[])[0]&&hlink(PSRC[id][0][1],'收入')].filter(Boolean).join('<br>');
+    return '<tr><td>'+esc(nameOf(id))+'</td><td>'+(pr.map(p=>esc(p.b)+' $'+p.v.toFixed(1)+'B').join('<br>')||'—')+'</td><td>'+(n?'主要领域:'+top(ta,2).map(esc).join(', ')+'<br>'+'主要 modality:'+top(mo,2).map(esc).join(', ')+'<br><small>'+bo+'/'+n+' 个收录资产为买入、引进或合作开发'+'</small>':'—')+'</td><td>'+(src||'—')+'</td></tr>';}).join('');
+  return '<div class="table-wrap"><table class="ptab"><thead><tr><th>公司</th><th>最大产品(FY2025)</th><th>管线重心</th><th>来源</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="muted"><small>由本图谱数据生成:按 FY2025 收入排前三的产品,以及收录管线资产(每家最重要的 4–10 个)中出现最多的治疗领域和 modality。</small></p>';}
 function renderPrimer(){const el=document.getElementById("primer-body"),R=window.PRIMER&&(window.PRIMER[LANG]||window.PRIMER.en);if(!el)return;
   let h="";const secs=R&&R.sections||[];
   if(R)h+='<h2 class="ptitle">'+esc(R.title)+'</h2><p class="lede">'+esc(R.lede)+'</p><ul class="ptoc">'+secs.map(s=>'<li><a href="#pr-'+esc(s.id)+'">'+esc(s.h)+'</a></li>').join("")+'<li><a href="#pr-glance">'+T.glance+'</a></li></ul>'+
-    secs.map(s=>'<section id="pr-'+esc(s.id)+'"><h3>'+esc(s.h)+'</h3>'+s.body+'</section>').join("");
+    secs.map(s=>'<section id="pr-'+esc(s.id)+'"><h3>'+esc(s.h)+'</h3>'+s.body.replace("<div class='gen-homes'></div>",homesHTML())+'</section>').join("");
   else h+='<h2 class="ptitle">'+T.primer+'</h2><p class="lede">'+T.noPrimer+'</p>';
   const rows=Object.keys(PIPE).filter(id=>byId[id]).map(id=>({id,f:pipeCount(id,"reg"),t:pipeCount(id,"3")})).sort((a,b)=>(b.f+b.t)-(a.f+a.t));
   h+='<section id="pr-glance"><h3>'+T.glance+'</h3><p class="muted">'+T.covered(rows.length)+'</p>';

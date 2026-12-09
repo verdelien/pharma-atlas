@@ -48,23 +48,8 @@ sections:[
 "<li>Past share-price performance: the five-year chart shows what happened, not what will happen.</li></ul>"},
 {id:"home",h:"9. Where each company plays: platforms and franchises",body:
 "<p>Most large companies have a recognisable home. It usually comes from one of two things: a <b>platform</b> they built or bought and reuse across many drugs (an antibody–drug conjugate design, a radioligand set-up), or a <b>franchise</b> they keep extending and defending (immunology, obesity, myeloma).</p>"+
-"<table class='ptab'><thead><tr><th>Company</th><th>Known for</th><th>Examples</th></tr></thead><tbody>"+
-"<tr><td>Johnson &amp; Johnson</td><td>Multiple myeloma, including T-cell-engaging bispecifics; an EGFR×MET bispecific in lung cancer</td><td>teclistamab (Tecvayli), talquetamab (Talvey), daratumumab (Darzalex), amivantamab (Rybrevant)</td></tr>"+
-"<tr><td>Merck &amp; Co. (MSD)</td><td>PD-1 immunotherapy; now adding antibody–drug conjugates (ADCs)</td><td>pembrolizumab (Keytruda); sacituzumab tirumotecan, licensed from Kelun</td></tr>"+
-"<tr><td>AstraZeneca + Daiichi Sankyo</td><td>ADCs built on Daiichi's DXd payload; lung and breast cancer. AstraZeneca's lung franchise also includes the targeted pill osimertinib (Tagrisso), which is not an ADC</td><td>trastuzumab deruxtecan (Enhertu), datopotamab deruxtecan (Datroway)</td></tr>"+
-"<tr><td>Novartis</td><td>Radioligand therapy (a tumour-seeking molecule that carries a radioactive atom); also RNA-based and cell therapies</td><td>lutetium-177 vipivotide tetraxetan (Pluvicto), inclisiran (Leqvio)</td></tr>"+
-"<tr><td>Roche</td><td>Antibodies plus diagnostics; CD20×CD3 bispecifics in lymphoma</td><td>the HER2 franchise (Herceptin, Phesgo), glofitamab (Columvi), mosunetuzumab (Lunsumio), ocrelizumab (Ocrevus)</td></tr>"+
-"<tr><td>Pfizer</td><td>ADCs (from the Seagen acquisition) and vaccines</td><td>brentuximab vedotin (Adcetris), enfortumab vedotin (Padcev), Comirnaty</td></tr>"+
-"<tr><td>Bristol Myers Squibb</td><td>Cell therapy and immuno-oncology; historically myeloma</td><td>nivolumab (Opdivo), lisocabtagene maraleucel (Breyanzi), lenalidomide (Revlimid)</td></tr>"+
-"<tr><td>AbbVie</td><td>Immunology</td><td>adalimumab (Humira), risankizumab (Skyrizi), upadacitinib (Rinvoq)</td></tr>"+
-"<tr><td>Eli Lilly / Novo Nordisk</td><td>Incretins (GLP-1-based drugs) for diabetes and obesity; Lilly also Alzheimer's</td><td>tirzepatide (Mounjaro), semaglutide (Wegovy), donanemab (Kisunla)</td></tr>"+
-"<tr><td>Amgen</td><td>The original T-cell engagers (BiTE); bone; biosimilars</td><td>blinatumomab (Blincyto), tarlatamab (Imdelltra), denosumab (Prolia)</td></tr>"+
-"<tr><td>Sanofi / Regeneron</td><td>Type 2 inflammation; Regeneron's antibody discovery platform</td><td>dupilumab (Dupixent)</td></tr>"+
-"<tr><td>Gilead</td><td>HIV; CAR-T through Kite</td><td>Biktarvy, axicabtagene ciloleucel (Yescarta)</td></tr>"+
-"<tr><td>GSK</td><td>Vaccines; HIV through ViiV</td><td>Shingrix</td></tr>"+
-"<tr><td>Vertex</td><td>Cystic fibrosis; gene editing</td><td>exagamglogene autotemcel (Casgevy)</td></tr>"+
-"</tbody></table>"+
-"<p>When you read about a deal, ask whether it <b>extends</b> the company's home (Novartis licensing another radioligand) or <b>moves</b> it somewhere new. A move is often a response to a patent cliff, such as Merck paying about $10.8bn for Prometheus Biosciences to enter inflammatory bowel disease ahead of Keytruda's loss of exclusivity. Homes shift with acquisitions and patent expiries; this table reflects December 2026.</p>"},
+"<div class='gen-homes'></div>"+
+"<p>When you read about a deal, ask whether it <b>extends</b> the company's home (Novartis licensing another radioligand) or <b>moves</b> it somewhere new. A move is often a response to a patent cliff, such as Merck paying about $10.8bn for Prometheus Biosciences to enter inflammatory bowel disease ahead of Keytruda's loss of exclusivity. <a href='https://www.sec.gov/Archives/edgar/data/1718852/000119312523102770/d462383d8k.htm' target='_blank' rel='noopener'>Source: Prometheus 8-K, April 2023 ↗</a> Homes shift with acquisitions and patent expiries. The table above is built from this atlas's own product and pipeline data, each linked to its source, so it updates with every quarterly refresh.</p>"},
 {id:"check",h:"10. A checklist for any company in this atlas",body:
 "<ol><li>Open the company in the Graph or Top 100 view.</li>"+
 "<li><b>Top products:</b> how concentrated is revenue, and when are the LOE dates?</li>"+
@@ -121,23 +106,8 @@ sections:[
 "<li>过去的股价表现:五年走势图展示的是已经发生的事,不是未来。</li></ul>"},
 {id:"home",h:"9. 每家公司的主场:平台与治疗领域",body:
 "<p>大多数大公司都有一个看得出来的“主场”,通常来自两种来源之一:自己建立或买来、能在很多药上反复使用的<b>平台</b>(一种 ADC 设计、一套 radioligand 技术),或者一个不断扩展和防守的<b>治疗领域</b>(免疫、肥胖、骨髓瘤)。</p>"+
-"<table class='ptab'><thead><tr><th>公司</th><th>主场</th><th>例子</th></tr></thead><tbody>"+
-"<tr><td>Johnson &amp; Johnson</td><td>Multiple myeloma,包括 T-cell engager 类 bispecific;肺癌里的 EGFR×MET bispecific</td><td>teclistamab (Tecvayli), talquetamab (Talvey), daratumumab (Darzalex), amivantamab (Rybrevant)</td></tr>"+
-"<tr><td>Merck &amp; Co. (MSD)</td><td>PD-1 免疫治疗;正在补充 ADC(抗体偶联药物)</td><td>pembrolizumab (Keytruda); sacituzumab tirumotecan, licensed from Kelun</td></tr>"+
-"<tr><td>AstraZeneca + Daiichi Sankyo</td><td>基于 Daiichi 的 DXd payload 的 ADC;肺癌和乳腺癌。AstraZeneca 的肺癌产品线还有靶向口服药 osimertinib (Tagrisso),它不是 ADC</td><td>trastuzumab deruxtecan (Enhertu), datopotamab deruxtecan (Datroway)</td></tr>"+
-"<tr><td>Novartis</td><td>Radioligand therapy(能找到肿瘤的分子携带放射性原子);也有 RNA 类和细胞治疗</td><td>lutetium-177 vipivotide tetraxetan (Pluvicto), inclisiran (Leqvio)</td></tr>"+
-"<tr><td>Roche</td><td>抗体加诊断;淋巴瘤里的 CD20×CD3 bispecific</td><td>the HER2 franchise (Herceptin, Phesgo), glofitamab (Columvi), mosunetuzumab (Lunsumio), ocrelizumab (Ocrevus)</td></tr>"+
-"<tr><td>Pfizer</td><td>ADC(来自收购 Seagen)和疫苗</td><td>brentuximab vedotin (Adcetris), enfortumab vedotin (Padcev), Comirnaty</td></tr>"+
-"<tr><td>Bristol Myers Squibb</td><td>细胞治疗和肿瘤免疫;历史上的骨髓瘤</td><td>nivolumab (Opdivo), lisocabtagene maraleucel (Breyanzi), lenalidomide (Revlimid)</td></tr>"+
-"<tr><td>AbbVie</td><td>免疫学</td><td>adalimumab (Humira), risankizumab (Skyrizi), upadacitinib (Rinvoq)</td></tr>"+
-"<tr><td>Eli Lilly / Novo Nordisk</td><td>Incretin(GLP-1 类)糖尿病和肥胖药;Lilly 还有阿尔茨海默病</td><td>tirzepatide (Mounjaro), semaglutide (Wegovy), donanemab (Kisunla)</td></tr>"+
-"<tr><td>Amgen</td><td>最早的 T-cell engager(BiTE);骨科;生物类似药</td><td>blinatumomab (Blincyto), tarlatamab (Imdelltra), denosumab (Prolia)</td></tr>"+
-"<tr><td>Sanofi / Regeneron</td><td>2 型炎症;Regeneron 的抗体发现平台</td><td>dupilumab (Dupixent)</td></tr>"+
-"<tr><td>Gilead</td><td>HIV;通过 Kite 做 CAR-T</td><td>Biktarvy, axicabtagene ciloleucel (Yescarta)</td></tr>"+
-"<tr><td>GSK</td><td>疫苗;通过 ViiV 做 HIV</td><td>Shingrix</td></tr>"+
-"<tr><td>Vertex</td><td>囊性纤维化;基因编辑</td><td>exagamglogene autotemcel (Casgevy)</td></tr>"+
-"</tbody></table>"+
-"<p>看到一笔交易时,问它是在<b>扩展</b>公司已有的主场(Novartis 再引进一个 radioligand),还是<b>搬到</b>新的地方。搬家往往是为了应对专利悬崖,比如 Merck 花约 108 亿美元收购 Prometheus Biosciences 进入炎症性肠病,为 Keytruda 独占期结束做准备。主场会随并购和专利到期变化;这张表反映的是 2026 年 12 月的情况。</p>"},
+"<div class='gen-homes'></div>"+
+"<p>看到一笔交易时,问它是在<b>扩展</b>公司已有的主场(Novartis 再引进一个 radioligand),还是<b>搬到</b>新的地方。搬家往往是为了应对专利悬崖,比如 Merck 花约 108 亿美元收购 Prometheus Biosciences 进入炎症性肠病,为 Keytruda 独占期结束做准备。<a href='https://www.sec.gov/Archives/edgar/data/1718852/000119312523102770/d462383d8k.htm' target='_blank' rel='noopener'>来源:Prometheus 8-K,2023 年 4 月 ↗</a>主场会随并购和专利到期变化。上表由本图谱自己的产品和管线数据生成,每项都链接到来源,会随每季度的更新自动变化。</p>"},
 {id:"check",h:"10. 研究图谱中任意一家公司的清单",body:
 "<ol><li>在 Graph 或 Top 100 视图中打开这家公司。</li>"+
 "<li><b>Top products:</b>收入有多集中?LOE 在什么时候?</li>"+
