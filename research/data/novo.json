@@ -43,7 +43,7 @@
       },
       "phase": "reg",
       "ta": "Hematology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "US regulatory decision; review extended for manufacturing remediation",
         "zh": "美国监管决定；因生产整改而延长审评",
@@ -109,7 +109,7 @@
       },
       "phase": "3",
       "ta": "Metabolic",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "AMBITION Phase 3 diabetes programme readout",
         "zh": "AMBITION III期糖尿病项目数据读出",
@@ -254,13 +254,25 @@
     [
       "Development of cagrilintide (J Med Chem 2021, Novo Nordisk scientists)",
       "https://pubmed.ncbi.nlm.nih.gov/34288673"
+    ],
+    [
+      "Novo Nordisk scientists, Blood 2019: Mim8 development and preclinical characterization",
+      "https://doi.org/10.1182/blood-2019-122817"
+    ],
+    [
+      "Novo Nordisk first-in-human amycretin study (Lancet 2025, PubMed)",
+      "https://pubmed.ncbi.nlm.nih.gov/40550229"
+    ],
+    [
+      "Review noting amycretin was renamed zenagamtide (NNC0487-0111)",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13728081"
     ]
   ],
   "gaps": [
     "No complete company-reported phase-count breakdown was verified; counts is null.",
-    "Cagrilintide and CagriSema origin set internal from the 2021 J Med Chem paper by Novo Nordisk scientists describing cagrilintide's development (CagriSema = cagrilintide + Novo's semaglutide). Origin remains unverified for denecimig and zenagamtide (no explicit discovery statement in the 2025 20-F/annual report). Unverified development codes remain null.",
     "Zenagamtide's 2028 guidance concerns the AMBITION diabetes programme; a precise next obesity readout date was not verified.",
     "Etavopivat's November 13 submission supersedes the Q3 Phase 3 listing. Coramitug's 2029 date is partner guidance for primary completion, not a promised data release.",
-    "Historical sources before June 2026 establish mechanisms or provenance only, including the 2025 annual report, Akero acquisition announcement and March 2025 UBT251 licence."
+    "Historical sources before June 2026 establish mechanisms or provenance only, including the 2025 annual report, Akero acquisition announcement and March 2025 UBT251 licence.",
+    "Cagrilintide and CagriSema origin set internal from the 2021 J Med Chem paper by Novo Nordisk scientists (CagriSema = cagrilintide + Novo's semaglutide). Denecimig internal from the 2019 Blood abstract by Novo Nordisk scientists describing Mim8's development; zenagamtide (renamed amycretin) internal from Novo's first-in-human paper describing the molecule's design. These sources predate June 2026. Unverified development codes remain null."
   ]
 }

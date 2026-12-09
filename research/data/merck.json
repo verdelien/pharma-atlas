@@ -44,7 +44,11 @@
       "phase": "3",
       "ta": "Immunology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of ARES-CD (NCT06430801, Crohn’s disease) (ClinicalTrials.gov estimate)",
+        "zh": "ARES-CD(NCT06430801,克罗恩病)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-10"
+      },
       "src": "https://www.merck.com/research/product-pipeline/"
     },
     {
@@ -62,7 +66,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of IDeate-Lung02 (NCT06203210) (ClinicalTrials.gov estimate)",
+        "zh": "IDeate-Lung02(NCT06203210)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-01"
+      },
       "src": "https://www.merck.com/research/product-pipeline/"
     },
     {
@@ -80,7 +88,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of MK-1022-016 (NCT07060807) (ClinicalTrials.gov estimate)",
+        "zh": "MK-1022-016(NCT07060807)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2033-07"
+      },
       "src": "https://www.merck.com/research/product-pipeline/"
     },
     {
@@ -98,7 +110,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of MK-5684-004 (NCT06136650) (ClinicalTrials.gov estimate)",
+        "zh": "MK-5684-004(NCT06136650)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-05"
+      },
       "src": "https://www.merck.com/research/product-pipeline/"
     },
     {
@@ -160,7 +176,11 @@
       "phase": "3",
       "ta": "Ophthalmology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of BAROLO (NCT06957080) (ClinicalTrials.gov estimate)",
+        "zh": "BAROLO(NCT06957080)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-01"
+      },
       "src": "https://www.merck.com/research/product-pipeline/"
     }
   ],
@@ -222,14 +242,23 @@
     [
       "Merck CROI 2024 poster: \"We have invented\" MK-8527",
       "https://www.croiconference.org/wp-content/uploads/sites/2/posters/2024/638.pdf"
+    ],
+    [
+      "Merck: remigromig BRUNELLO topline, Sept 24, 2026",
+      "https://www.merck.com/news/mercks-remigromig-a-tri-specific-agonist-of-the-wingless-related-integration-site-wnt-pathway-met-primary-endpoint-in-the-pivotal-phase-2b-3-brunello-study-of-adults-with-diabetic-macular/"
+    ],
+    [
+      "Merck: tulisokibart ATLAS-UC Study 2 topline, June 22, 2026",
+      "https://www.merck.com/news/mercks-tulisokibart-met-primary-and-key-secondary-endpoints-in-the-phase-3-atlas-uc-induction-only-study-in-patients-with-moderately-to-severely-active-ulcerative-colitis-uc/"
     ]
   ],
   "gaps": [
     "No complete company-published phase-count series was verified; counts is null and no counts were derived from the selected items.",
-    "Alimatravir origin is internal per Merck's CROI 2024 discovery poster. No next milestone established for the other Phase 3 assets. Alimatravir's 2027 readout guidance is from August 2026.",
+    "Alimatravir origin is internal per Merck's CROI 2024 discovery poster. Alimatravir's 2027 readout guidance is from August 2026.",
     "Remigromig is described as Phase 2/3; phase 3 follows its placement in the November company pipeline PDF. The MSD pipeline page describes it as a tri-specific antibody, so modality is trispecific.",
     "Ifinatamab deruxtecan is Phase 3 rather than reg after voluntary BLA withdrawal. Patritumab deruxtecan uses breast cancer as its current Phase 3 indication, not an obsolete lung-cancer filing.",
     "Sac-TMT license origin is described in the opened TroFuse-005 release; dates are target dates, not guaranteed approvals.",
-    "December 2026 refresh: merck.com is geo-blocked from the refresh location (403); the MSD global pipeline page, Merck's Dec 2, 2026 Citi conference transcript and Moderna's Q3 2026 release (SEC) were used. Intismeran submission timing is not dated by the companies."
+    "December 2026 refresh: merck.com is geo-blocked from the refresh location (403); the MSD global pipeline page, Merck's Dec 2, 2026 Citi conference transcript and Moderna's Q3 2026 release (SEC) were used. Intismeran submission timing is not dated by the companies.",
+    "Next for tulisokibart, ifinatamab deruxtecan, patritumab deruxtecan, opevesostat and remigromig are ClinicalTrials.gov primary-completion estimates, not company guidance. Tulisokibart uses ARES-CD because ATLAS-UC reached primary completion (Aug 2026) after the June 22, 2026 positive Study 2 topline; Merck gives no date for presenting the full ATLAS-UC data. Remigromig uses BAROLO, the second pivotal DME trial, after BRUNELLO met its primary endpoint (Sept 24, 2026)."
   ]
 }

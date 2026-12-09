@@ -62,7 +62,11 @@
       "phase": "2",
       "ta": "Immunology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 HS proof-of-concept trial of LAD328 (NCT07547813) (ClinicalTrials.gov estimate)",
+        "zh": "LAD328 化脓性汗腺炎 II 期概念验证试验(NCT07547813)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-02"
+      },
       "src": "https://www.almirall.com/news-media/newsroom/almirall-continues-deliver-solid-results-9m-2026-growing-its-european"
     },
     {
@@ -168,6 +172,10 @@
     [
       "IL-2mu-Fc Phase II atopic dermatitis Week 16 results, November 26, 2026",
       "https://blob.almirall.com/files/2026-11/Press-Release-Simcere-Almirall-IL-2mu-Fc-week-16-Phase-II-atopic-dermatitis-study_final.pdf"
+    ],
+    [
+      "LAD328 (anti-IL-21) Phase 2 HS trial NCT07547813 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07547813"
     ]
   ],
   "gaps": [
@@ -175,9 +183,9 @@
     "The pipeline table labels pyoderma gangrenosum and cutaneous SLE Phase 2, but the November release says these studies are planned toward year-end; their start milestones remain prospective.",
     "Tirbanibulin registration is actinic-keratosis lifecycle management without a verified new indication and remains excluded; multiple indications of each molecule are combined.",
     "Origin of the anti-IL-13/OX40L bispecific remains unverified. Lebrikizumab, anti-IL-1RAP, anti-IL-21, IL-2muFc and readthrough-inducer licenses are explicit in company materials; source releases from 2023/2025 and the February 2026 deck predate 2026-06 and are used for provenance/mechanism only.",
-    "The November release forecasts first PoC readouts this quarter without allocating them by molecule; no asset-specific readout date is inferred. Other next milestones remain null.",
     "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
     "December 2026 refresh: IL-2mu-Fc Phase II AD met its primary endpoint (Nov 26, 2026). Start of the planned SLE and pyoderma gangrenosum proof-of-concept studies not yet confirmed by 2026-12-08; next milestones kept. Lebrikizumab paediatric EU decision not yet announced.",
-    "December 2026 origin pass: anti-IL-13/OX40L bispecific origin still unresolved; Almirall lists both an EpimAb FIT-Ig bispecific licence and a Simcere multispecific partnership, and no source ties this molecule to either."
+    "December 2026 origin pass: anti-IL-13/OX40L bispecific origin still unresolved; Almirall lists both an EpimAb FIT-Ig bispecific licence and a Simcere multispecific partnership, and no source ties this molecule to either.",
+    "The November release forecasts first PoC readouts this quarter without allocating them by molecule; no asset-specific readout date is inferred. Anti-IL-21 (LAD328) next uses the ClinicalTrials.gov primary-completion estimate of NCT07547813. Lebrikizumab paediatric EU filing (accepted July 2026) has no stated decision date; Phase 1 readthrough inducer and bispecific have no stated milestones; next null."
   ]
 }

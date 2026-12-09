@@ -153,6 +153,7 @@
     "Preclinical trastuzumab SC and pertuzumab programs are excluded because clinical entry is still prospective.",
     "Already marketed biosimilars are excluded; the selection is therefore limited to four assets.",
     "The March 2018 ranibizumab release predates 2026-06 and establishes mechanism only. Filing guidance is preserved in company fiscal periods; no unsupported calendar conversion is made.",
-    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation."
+    "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
+    "Ranibizumab BP05: Phase 3 (EU CTIS 2023-507459-31-03) has ended and is not on ClinicalTrials.gov; no filing timing stated, next null."
   ]
 }

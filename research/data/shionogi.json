@@ -22,7 +22,11 @@
       "phase": "reg",
       "ta": "Infectious disease",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Approval expected in FY2026 (fiscal year to March 2027) after completed US/EU paediatric filings",
+        "zh": "已完成美国/欧盟儿科申请,预计于 2026 财年(截至 2027 年 3 月的财年)获批",
+        "when": "FY2026"
+      },
       "src": "https://www.shionogi.com/content/dam/shionogi/global/innovation/pipeline/pdf/fy2026/E_2026.2Q_%E9%96%8B%E7%99%BA%E3%83%91%E3%82%A4%E3%83%97%E3%83%A9%E3%82%A4%E3%83%B3.pdf"
     },
     {
@@ -76,7 +80,11 @@
       "phase": "3",
       "ta": "Infectious disease",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Filings: US NDA by F2G in FY2026 Q3–Q4, EU by Shionogi in FY2026 Q4 (Jan–Mar 2027), mainland China FY2027 Q1",
+        "zh": "申请计划:F2G 于 2026 财年第三至第四季度在美国提交 NDA,Shionogi 于 2026 财年第四季度(2027 年 1–3 月)在欧盟提交,中国大陆于 2027 财年第一季度提交",
+        "when": "FY2026"
+      },
       "src": "https://www.shionogi.com/content/dam/shionogi/global/innovation/pipeline/pdf/fy2026/E_2026.2Q_%E9%96%8B%E7%99%BA%E3%83%91%E3%82%A4%E3%83%97%E3%83%A9%E3%82%A4%E3%83%B3.pdf"
     },
     {
@@ -94,7 +102,11 @@
       "phase": "3",
       "ta": "Infectious disease",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Topline results of all-comer Phase 3 (Asia) in October 2027; high-risk Phase 3 topline September 2028",
+        "zh": "全人群 III 期(亚洲)顶线结果于 2027 年 10 月公布;高危人群 III 期顶线结果于 2028 年 9 月公布",
+        "when": "2027Q4"
+      },
       "src": "https://www.shionogi.com/content/dam/shionogi/global/innovation/pipeline/pdf/fy2026/E_2026.2Q_%E9%96%8B%E7%99%BA%E3%83%91%E3%82%A4%E3%83%97%E3%83%A9%E3%82%A4%E3%83%B3.pdf"
     },
     {
@@ -112,7 +124,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Decide fragile X development path after FDA consultation in FY2026; Phase 3 completion targeted by FY2027",
+        "zh": "2026 财年与 FDA 沟通后确定脆性 X 综合征开发路径;目标在 2027 财年前完成 III 期",
+        "when": "FY2026"
+      },
       "src": "https://www.shionogi.com/content/dam/shionogi/global/innovation/pipeline/pdf/fy2026/E_2026.2Q_%E9%96%8B%E7%99%BA%E3%83%91%E3%82%A4%E3%83%97%E3%83%A9%E3%82%A4%E3%83%B3.pdf"
     },
     {
@@ -181,7 +197,11 @@
       "phase": "2",
       "ta": "Infectious disease",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Adult Phase 3 enrolment start targeted by FY2027, after the Phase 2b readout",
+        "zh": "IIb 期数据公布后,目标在 2027 财年前启动成人 III 期入组",
+        "when": "FY2027"
+      },
       "src": "https://www.shionogi.com/content/dam/shionogi/global/innovation/pipeline/pdf/fy2026/E_2026.2Q_%E9%96%8B%E7%99%BA%E3%83%91%E3%82%A4%E3%83%97%E3%83%A9%E3%82%A4%E3%83%B3.pdf"
     }
   ],
@@ -247,13 +267,19 @@
     [
       "OncoTherapy 2015: S-588410 out-licensed to Shionogi",
       "https://www.oncotherapy.co.jp/wp-content/uploads/2021/09/20150223_02.pdf"
+    ],
+    [
+      "Shionogi R&D Day 2026 presentation (Japanese, Nov 9 2026)",
+      "https://www.shionogi.com/content/dam/shionogi/jp/investors/ir-library/presentation-materials/fy2026/J_261109_IR%20ver2.pdf"
     ]
   ],
   "gaps": [
-    "No published phase counts or dated next milestones verified. Phase II/III represented as Phase 3.",
+    "No published phase counts. Phase II/III represented as Phase 3.",
     "Selection emphasizes drug programs; digital medical-device programs excluded.",
-    "All ten selected phases were rechecked against the working October 29, 2026 PDF. The three filing statuses, six Phase III/II–III entries and Phase II S-337395 were confirmed. The PDF contains no dated future milestones for these entries; next remains null. Tapinarof paediatric approval is separate from the retained infant Phase III programme.",
-    "S-588410 molecular antigen targets remain unverified; origin licensed from OncoTherapy Science (2015 OncoTherapy release). Olorofim, zatolmilast, SR-0379 and tapinarof provenance uses historical sources older than June 2026; current phases use the October 29 pipeline. No dated next milestones were established.",
-    "The F2G acquisition (olorofim global rights) was announced 2026-12-01 and had not closed by 2026-12-08, so olorofim origin stays 'licensed'. No olorofim filing date stated."
+    "All ten selected phases were rechecked against the working October 29, 2026 PDF. The three filing statuses, six Phase III/II–III entries and Phase II S-337395 were confirmed. Tapinarof paediatric approval is separate from the retained infant Phase III programme.",
+    "S-588410 molecular antigen targets remain unverified; origin licensed from OncoTherapy Science (2015 OncoTherapy release). Olorofim, zatolmilast, SR-0379 and tapinarof provenance uses historical sources older than June 2026; current phases use the October 29 pipeline.",
+    "The F2G acquisition (olorofim global rights) was announced 2026-12-01 and had not closed by 2026-12-08, so olorofim origin stays 'licensed'.",
+    "next for cefiderocol (paediatric), olorofim, secutrelvir, zatolmilast and S-337395 comes from the November 9, 2026 R&D Day deck (Japanese); FY = Shionogi fiscal year April–March, so FY2026 ends March 2027.",
+    "next not filled for ensitrelvir (EU filing) and delgocitinib lotion (Japan filing): no regulatory decision date stated. Not filled for S-588410, SR-0379 and tapinarof (infants): no milestone stated in the R&D Day deck and these Japan-run trials are not on ClinicalTrials.gov."
   ]
 }

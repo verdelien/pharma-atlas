@@ -58,7 +58,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of SYNSTAR03 (NCT07442565), SYS6010 vs docetaxel in EGFR wild-type NSCLC (ClinicalTrials.gov estimate)",
+        "zh": "SYNSTAR03(NCT07442565,SYS6010 对比 docetaxel 治疗 EGFR 野生型 NSCLC)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-12"
+      },
       "src": "https://doc.irasia.com/listco/hk/cspc/announcement/a260826.pdf"
     },
     {
@@ -94,7 +98,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of NCT07879911 (first-line TNBC) (ClinicalTrials.gov estimate)",
+        "zh": "NCT07879911(一线三阴性乳腺癌)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-11"
+      },
       "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800389.pdf"
     },
     {
@@ -112,7 +120,11 @@
       "phase": "3",
       "ta": "Cardiovascular",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of NCT07421297 (monotherapy, hypercholesterolemia) (ClinicalTrials.gov estimate)",
+        "zh": "NCT07421297(单药治疗,高胆固醇血症)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-12"
+      },
       "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800389.pdf"
     },
     {
@@ -130,7 +142,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of NCT07384377 (HER2-positive colorectal cancer) (ClinicalTrials.gov estimate)",
+        "zh": "NCT07384377(HER2 阳性结直肠癌)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-11"
+      },
       "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800389.pdf"
     },
     {
@@ -148,7 +164,11 @@
       "phase": "3",
       "ta": "Respiratory",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of NCT07372287 (moderate-to-severe asthma) (ClinicalTrials.gov estimate)",
+        "zh": "NCT07372287(中重度哮喘)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-12"
+      },
       "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800389.pdf"
     },
     {
@@ -250,12 +270,18 @@
     [
       "CSPC Nov 2023 announcement: SYH2053 independently developed by the Group",
       "https://doc.irasia.com/listco/hk/cspc/announcement/a231130.pdf"
+    ],
+    [
+      "CSPC Innovation (300765.SZ) announcement on SYNSTAR01 results, Dec 4, 2026",
+      "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-12-04/f65e7b9b-ebe3-4be2-ad18-a8d2ecc417c7.PDF"
     ]
   ],
   "gaps": [
     "Only partial phase-count disclosure was found (including 16 marketing applications); no complete phase-count object is provided.",
     "KN026 is represented only for its new breast-cancer program; an existing gastric-cancer approval is excluded.",
     "Efmedaglutide alfa is a recombinant GLP-1/Fc fusion protein, mapped to other rather than peptide under the permitted modality vocabulary.",
-    "The November 18 Q3 business update was reviewed. All selected stages remain consistent with the filings; no dated upcoming milestone was established. JMT101, CM326 and JSKN003 provenance releases predate June 2026."
+    "The November 18 Q3 business update was reviewed. All selected stages remain consistent with the filings; no dated company milestone was established. JMT101, CM326 and JSKN003 provenance releases predate June 2026.",
+    "Next for SYS6010, SYS6043, SYH2053, JSKN003 and CM326 are ClinicalTrials.gov primary-completion estimates, not company guidance (SYS6010 uses SYNSTAR03 because SYNSTAR01, which met its primary endpoint per the Q3 update and Dec 4, 2026 ESMO Asia/Lancet disclosure, has passed its estimate; no SYS6010 marketing application was disclosed by then).",
+    "Next is null for anbenitamab (breast) and efmedaglutide alfa (filed in China; NMPA states no decision date), becotatug (Phase 3 first-line EGFR exon 20 trial reported positive topline in Sept 2026 per the Q3 update, filing timing not stated; other registered becotatug Phase 3 records are stale) and prusogliptin triple combination (Phase 3 completed Sept 2026 per ClinicalTrials.gov NCT07026968; no filing date stated)."
   ]
 }

@@ -22,7 +22,11 @@
       "phase": "3",
       "ta": "Cardiovascular",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2/3 POSIBIL6ESKD, NCT05485961 (ClinicalTrials.gov estimate)",
+        "zh": "II/III 期 POSIBIL6ESKD NCT05485961 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-05"
+      },
       "src": "https://www.csl.com/research-and-development/product-pipeline"
     },
     {
@@ -40,7 +44,11 @@
       "phase": "3",
       "ta": "Hematology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 EQUILIBRIX-S, NCT07288489 (ClinicalTrials.gov estimate)",
+        "zh": "III 期 EQUILIBRIX-S NCT07288489 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-01"
+      },
       "src": "https://www.csl.com/research-and-development/product-pipeline"
     },
     {
@@ -58,7 +66,11 @@
       "phase": "2",
       "ta": "Respiratory",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 NCT07048262 (ClinicalTrials.gov estimate)",
+        "zh": "II 期 NCT07048262 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-05"
+      },
       "src": "https://www.csl.com/research-and-development/product-pipeline"
     },
     {
@@ -76,7 +88,11 @@
       "phase": "2",
       "ta": "Hematology",
       "origin": null,
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 NCT07224360 (ClinicalTrials.gov estimate)",
+        "zh": "II 期 NCT07224360 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-08"
+      },
       "src": "https://www.csl.com/research-and-development/product-pipeline"
     },
     {
@@ -94,7 +110,11 @@
       "phase": "2",
       "ta": "Hematology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 NCT06699849 (CSL889) (ClinicalTrials.gov estimate)",
+        "zh": "II 期 NCT06699849(CSL889)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-10"
+      },
       "src": "https://www.csl.com/research-and-development/product-pipeline"
     },
     {
@@ -112,7 +132,11 @@
       "phase": "2",
       "ta": "Hematology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 NCT07332091 (ClinicalTrials.gov estimate)",
+        "zh": "II 期 NCT07332091 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-04"
+      },
       "src": "https://www.csl.com/research-and-development/product-pipeline"
     },
     {
@@ -214,16 +238,46 @@
     [
       "CSL Seqirus release: cell-based adjuvanted H5N8 pre-pandemic vaccine on CSL Seqirus platform",
       "https://cslseqirus.us/news/csl-seqirus-us-government-award-to-manufacture-and-assess-influenza-a-h5n8-pre-pandemic-vaccine"
+    ],
+    [
+      "ClinicalTrials.gov NCT05485961 (POSIBIL6ESKD)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05485961"
+    ],
+    [
+      "ClinicalTrials.gov NCT07288489 (EQUILIBRIX-S)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07288489"
+    ],
+    [
+      "ClinicalTrials.gov NCT07048262 (CSL787 Phase 2)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07048262"
+    ],
+    [
+      "ClinicalTrials.gov NCT07224360 (anumigilimab SCD)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07224360"
+    ],
+    [
+      "ClinicalTrials.gov NCT06699849 (CSL889)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06699849"
+    ],
+    [
+      "ClinicalTrials.gov NCT07332091 (vamifeport hemochromatosis)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07332091"
+    ],
+    [
+      "CSL–Lilly clazakizumab licence (ASX, Feb 18, 2026): CSL retains ESKD cardiovascular rights",
+      "https://investors.csl.com/PDF/86181dd6-da5a-420e-9ee7-154336763986/CSLandLillyenterLicensingAgreementforclazakizumab"
     ]
   ],
   "gaps": [
     "Counts is null: a complete company-published numerical count by phase was not verified; phase-column entries were not counted.",
-    "The current pipeline is dated July 31, 2026, rather than November. Next catalysts and company-stated future dates were not verified for these eight assets; next is null throughout.",
+    "The current pipeline is dated July 31, 2026, rather than November. No company-stated next milestones were found; next for six Phase 2/3 assets uses ClinicalTrials.gov primary-completion estimates (December 2026 check).",
     "CSL301 and VMX-C001 are explicitly starred co-development projects; partner-owned assets carry option rights and are not presented as fully owned acquisitions.",
     "The 2020 Vitaeris source predates 2026-06 and is used only for clazakizumab provenance; current phase/indication comes from the July 2026 pipeline.",
     "Registration/Post Registration combines filed and already marketed products. Those entries and approved-product Phase 3 extensions without a verified major new-indication filing were excluded; Horizon 2 is a manufacturing yield initiative rather than a drug asset.",
     "Plasma proteins and modified factor X are mapped to other under the required modality vocabulary.",
     "CSL787 denotes the co-developed immunoglobulin/nebulizer combination. Vamifeport came through Vifor; the 2021/2023 provenance sources predate June 2026 and are not used for current phases. Separate codes remain unverified.",
-    "Anumigilimab origin remains unverified: no company statement on discovery origin was found (only CSL-authored scientific papers). Hemopexin (CSL889) and CSL404 are set to internal based on CSL's own descriptions (2020 hemopexin release; CSL Seqirus H5N8 release, which does not use the CSL404 code)."
+    "Anumigilimab origin remains unverified: no company statement on discovery origin was found (only CSL-authored scientific papers). Hemopexin (CSL889) and CSL404 are set to internal based on CSL's own descriptions (2020 hemopexin release; CSL Seqirus H5N8 release, which does not use the CSL404 code).",
+    "Next is null for CSL301: its registered Phase 2 NAIL-IT trial (NCT05408546, sponsor Translational Sciences) still shows an estimated primary completion of 2026-08, already passed, with no update. Next is null for CSL404: no current registered H5N8 Phase 2 trial was found.",
+    "Clazakizumab was licensed to Lilly in February 2026 for indications outside cardiovascular-event prevention in ESKD; CSL keeps the ESKD programme shown here."
   ]
 }

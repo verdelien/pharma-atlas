@@ -22,7 +22,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of ROSETTA Lung-02 Phase 2/3 first-line NSCLC (NCT06712316) (ClinicalTrials.gov estimate)",
+        "zh": "ROSETTA Lung-02 II/III 期一线 NSCLC 试验(NCT06712316)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-01"
+      },
       "src": "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2026/11/BioNTech-Announces-Third-Quarter-2026-Financial-Results-and-Corporate-Update.html"
     },
     {
@@ -84,7 +88,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of AHEAD-MERIT (NCT04534205) (ClinicalTrials.gov estimate)",
+        "zh": "AHEAD-MERIT(NCT04534205)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-04"
+      },
       "src": "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2026/11/BioNTech-Announces-Third-Quarter-2026-Financial-Results-and-Corporate-Update.html"
     },
     {
@@ -102,7 +110,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of BNT324 Phase 3 mCRPC trial vs docetaxel (NCT07365995) (ClinicalTrials.gov estimate)",
+        "zh": "BNT324 对比 docetaxel 治疗 mCRPC 的 III 期试验(NCT07365995)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2031-02"
+      },
       "src": "https://investors.biontech.de/static-files/5248a6ea-b3c1-4985-95d4-a56e0aaa1e7a"
     },
     {
@@ -120,7 +132,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of IMCODE003 (NCT05968326) (ClinicalTrials.gov estimate)",
+        "zh": "IMCODE003(NCT05968326)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2030-08"
+      },
       "src": "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2026/11/BioNTech-Announces-Third-Quarter-2026-Financial-Results-and-Corporate-Update.html"
     },
     {
@@ -138,7 +154,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of BNT116 + cemiplimab Phase 2 trial (NCT05557591) (ClinicalTrials.gov estimate)",
+        "zh": "BNT116 + cemiplimab II 期试验(NCT05557591)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-01"
+      },
       "src": "https://www.biontech.com/int/en/home/pipeline-and-products/pipeline.html"
     },
     {
@@ -204,6 +224,26 @@
     [
       "Pipeline and products page: BNT116/BNT211 rights fully owned, built on BioNTech platforms",
       "https://www.biontech.com/int/en/home/pipeline-and-products.html"
+    ],
+    [
+      "ClinicalTrials.gov NCT06712316 (ROSETTA Lung-02 Phase 2/3 first-line NSCLC)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06712316"
+    ],
+    [
+      "ClinicalTrials.gov NCT04534205 (AHEAD-MERIT)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT04534205"
+    ],
+    [
+      "ClinicalTrials.gov NCT07365995 (BNT324 Phase 3 mCRPC trial vs docetaxel)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07365995"
+    ],
+    [
+      "ClinicalTrials.gov NCT05968326 (IMCODE003)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05968326"
+    ],
+    [
+      "ClinicalTrials.gov NCT05557591 (BNT116 + cemiplimab Phase 2 trial)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05557591"
     ]
   ],
   "gaps": [
@@ -211,8 +251,11 @@
     "No complete company phase-count breakdown verified.",
     "Autogene cevumeran's terminated colorectal trial is excluded; pancreatic development remains active.",
     "BNT324/elfetabart is corrected to Phase 3 for mCRPC and B7-H3, based on the Q3 2026 report; Phase 2 combination studies do not determine its highest asset phase.",
-    "BNT116 and BNT211 origin set to internal: BioNTech's pipeline page lists rights as fully owned and describes them as built on its own FixVac/CARVac platforms; no explicit 'discovered in-house' statement. No precise forward date was verified for most assets. Trastuzumab pamirtecan’s BLA plans are under discussion after October data; no obsolete 2026 filing promise is assigned.",
+    "BNT116 and BNT211 origin set to internal: BioNTech's pipeline page lists rights as fully owned and describes them as built on its own FixVac/CARVac platforms; no explicit 'discovered in-house' statement. Trastuzumab pamirtecan’s BLA plans are under discussion after October data; no obsolete 2026 filing promise is assigned.",
     "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
-    "Gotistobart: the first PRESERVE-003 interim OS analysis passed without modification on 2026-12-03, and both companies remain blinded to the results."
+    "Gotistobart: the first PRESERVE-003 interim OS analysis passed without modification on 2026-12-03, and both companies remain blinded to the results.",
+    "BNT113: Q3 2026 report says AHEAD-MERIT missed its PFS primary endpoint; IDMC recommended continuing to the OS endpoint, so phase stays 3.",
+    "next for pumitamig, BNT113, BNT324, autogene cevumeran and BNT116 are ClinicalTrials.gov primary-completion estimates, not company guidance. Roche/Genentech takes on autogene cevumeran R&D costs from Jan 1, 2027 (Q3 2026 report).",
+    "next not filled for BNT211 (Phase 1; no company-stated milestone)."
   ]
 }

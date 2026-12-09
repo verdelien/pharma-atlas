@@ -115,7 +115,7 @@
       },
       "phase": "1",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "co-developed",
       "next": null,
       "src": "https://www.exelixis.com/clinical-trials-pipeline/"
     }
@@ -166,11 +166,15 @@
     [
       "Q3 filing",
       "https://ir.exelixis.com/static-files/60fa00c3-1eff-41ed-97a8-7ef7f7a262f7"
+    ],
+    [
+      "Exelixis Form 10-Q for the quarter ended Oct 2, 2026 (SEC)",
+      "https://www.sec.gov/Archives/edgar/data/939767/000093976726000116/0000939767-26-000116.txt"
     ]
   ],
   "gaps": [
     "No company-reported phase totals found. Six distinct clinical assets retained; preclinical/IND-planned assets excluded.",
-    "ADU-1805 option has not been assumed exercised; origin null. No dated next events for early clinical assets.",
+    "ADU-1805 origin set to co-developed: the Q3 2026 10-Q describes an exclusive option and license agreement and clinical development collaboration with Sairopa; the option is not stated as exercised. No dated next events for the Phase 1 assets (XL309, XB010, XB628, XB371, ADU-1805), so next is null.",
     "The 2025 annual report explicitly identifies zanzalintinib as internally discovered and documents existing collaboration origins. This source predates June 2026; current pipeline/Q3 release support stages and the March 3, 2027 FDA action date."
   ]
 }

@@ -44,7 +44,11 @@
       "phase": "3",
       "ta": "Respiratory",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "ALOFT-IPF met its primary endpoint at 60 mg (Oct 12, 2026); health-authority talks for planned filings; ALOFT-PPF topline results expected early 2027",
+        "zh": "ALOFT-IPF 在 60 mg 剂量达到主要终点(2026 年 10 月 12 日);正与监管机构沟通计划中的上市申请;ALOFT-PPF 顶线结果预计于 2027 年初公布",
+        "when": "2027"
+      },
       "src": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm"
     },
     {
@@ -84,7 +88,11 @@
       "phase": "3",
       "ta": "Cardiovascular",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "LIBREXIA-STROKE data readout projected 2026 (event driven); LIBREXIA-AF projected Q1 2027 (both run by J&J)",
+        "zh": "LIBREXIA-STROKE 数据预计 2026 年公布(事件驱动);LIBREXIA-AF 预计 2027 年第一季度公布(两项试验均由 J&J 开展)",
+        "when": "2026"
+      },
       "src": "https://www.bms.com/research-and-development/pipeline.html"
     },
     {
@@ -102,7 +110,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Phase 3 ROSETTA-Lung-01 (1L ES-SCLC, BioNTech-run) registrational data",
+        "zh": "III 期 ROSETTA-Lung-01(一线广泛期小细胞肺癌,由 BioNTech 开展)注册性数据",
+        "when": "2028"
+      },
       "src": "https://investors.bms.com/iframes/press-releases/press-release-details/2026/BioNTech-and-Bristol-Myers-Squibb-Report-Encouraging-Global-Phase-2-data-for-Pumitamig-in-Advanced-NSCLC-After-Progression-on-Immunotherapy-Plus-Chemotherapy/default.aspx"
     },
     {
@@ -120,7 +132,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Phase 2/3 IZABRIGHT-Lung01 (EGFR-mutated post-TKI NSCLC) registrational data",
+        "zh": "II/III 期 IZABRIGHT-Lung01(TKI 治疗后 EGFR 突变 NSCLC)注册性数据",
+        "when": "2028"
+      },
       "src": "https://investors.bms.com/iframes/press-releases/press-release-details/2026/Bristol-Myers-Squibb-to-Showcase-Next-Generation-Cancer-Modalities-and-Leadership-Across-Solid-Tumors-at-ESMO-2026/default.aspx"
     },
     {
@@ -138,7 +154,11 @@
       "phase": "3",
       "ta": "Hematology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Phase 3 QUINTESSENTIAL-2 (2-4L multiple myeloma) data; 4L+ QUINTESSENTIAL topline was reported in September 2026",
+        "zh": "III 期 QUINTESSENTIAL-2(二至四线多发性骨髓瘤)数据;四线及以上 QUINTESSENTIAL 顶线结果已于 2026 年 9 月公布",
+        "when": "2028"
+      },
       "src": "https://www.bmsclinicaltrials.com/us/en/quintessential2mmtrial/arlo-cel-moa"
     },
     {
@@ -156,7 +176,11 @@
       "phase": "3",
       "ta": "Hematology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Phase 2 GOLSEEK-2 (1L follicular lymphoma) data at ASH; Phase 3 GOLSEEK-1 (high-risk 1L LBCL) registrational data in 2027",
+        "zh": "II 期 GOLSEEK-2(一线滤泡性淋巴瘤)数据在 ASH 公布;III 期 GOLSEEK-1(高危一线大 B 细胞淋巴瘤)注册性数据于 2027 年公布",
+        "when": "2026Q4"
+      },
       "src": "https://www.bms.com/research-and-development/pipeline.html"
     }
   ],
@@ -246,12 +270,20 @@
     [
       "Eureka: GPRC5D binder licensed to Juno/BMS (2022)",
       "https://www.eurekatherapeutics.com/press-releases/2022/eureka-therapeutics-announces-new-england-journal-of-medicine-publication-of-clinical-study-demonstrating-gprc5d-as-an-active-target-for-the-treatment-of-multiple-myeloma/"
+    ],
+    [
+      "BMS Q3 2026 results presentation with appendix (dated data readouts by trial)",
+      "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation-with-Appendix.pdf"
+    ],
+    [
+      "BMS release, Oct 12, 2026: ALOFT-IPF topline; ALOFT-PPF expected early 2027",
+      "https://news.bms.com/news/corporate-financial/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx"
     ]
   ],
   "gaps": [
     "The dynamic company pipeline does not fully render on open; indexed company-table text was checked against Q3 release/filing and asset-specific primary sources. A full interactive-table audit was not possible.",
     "The reported total of 49 compounds is not a phase breakdown; no complete reported phase-count set was verified, so counts is null.",
-    "Next is null where no specific forward milestone was verified; undated regulatory planning is not assigned an invented date.",
+    "Next milestones use BMS's Q3 2026 presentation and October 12 admilparant release; readout years are as projected there (event-driven where stated) without quarters except LIBREXIA-AF (Q1 2027). LIBREXIA-STROKE completed on ClinicalTrials.gov (October 2026) but no topline was announced by December 8, 2026.",
     "Arlo-cel's positive registrational QUINTESSENTIAL result was Phase 2; phase 3 here refers to the separate earlier-line 2–4L programme listed in the October pipeline, not an upgrade of that trial.",
     "Iza-bren phase 3 data include partner-sponsored Chinese trials; a BMS-territory regulatory filing was not verified.",
     "Golcadomide mechanism source is ASCO 2026 (May/June conference material); stage is from the October pipeline. No clearly pre-2026-06 source is used for current status.",

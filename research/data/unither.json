@@ -166,6 +166,7 @@
     "UThymoKidney's first clinical transplant in the EXTEND study took place on Nov 20, 2026; UHeart has IND clearance, current enrollment not verified. Numeric stages are not stated for either.",
     "Treprostinil receptor details were not verified.",
     "Treprostinil delivery variants are consolidated into one asset; proposed new clinical formulations are not counted separately.",
-    "Origins: xenograft organs are set to internal because UT says Revivicor, a UT subsidiary, developed the source pigs (the 10-gene-edit pig for UKidney/UHeart, the single-edit GalSafe pig for UThymoKidney). Tyvaso IPF is internal based on UT's 2023 statement that the TETON studies grew out of UT-sponsored work; treprostinil's original molecule licensing history was not reviewed."
+    "Origins: xenograft organs are set to internal because UT says Revivicor, a UT subsidiary, developed the source pigs (the 10-gene-edit pig for UKidney/UHeart, the single-edit GalSafe pig for UThymoKidney). Tyvaso IPF is internal based on UT's 2023 statement that the TETON studies grew out of UT-sponsored work; treprostinil's original molecule licensing history was not reviewed.",
+    "Next is null for UKidney, UThymoKidney and UHeart: the Q3 2026 10-Q describes the EXPAND, EXTEND and EXPRESS studies without dated milestones, and their phaseless/early status rules out ClinicalTrials.gov estimates."
   ]
 }

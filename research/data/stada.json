@@ -153,6 +153,7 @@
     "Origins of the four generic candidates were not verified; origin is null. Candidate codes and future dated milestones were not disclosed; code and next are null where applicable.",
     "Counts is null: launch/product totals are not company counts by clinical phase.",
     "Already-approved biosimilars and specialty brands are excluded. TQB3570 evidence is the partner's own announcement; STADA's general biosimilars page supplies no candidate phase.",
-    "Candidate-specific lead indications for TQB3570 and ruxolitinib remain undisclosed, and ruxolitinib's molecular target was not established in the reviewed company materials. Modalities of the four generic candidates come from their INN stems (-glutide peptides; -gliflozin and -tinib small molecules), not from STADA materials. The FY2025 release mentions both an internal pipeline and a licensing network, so origins of the generics remain null."
+    "Candidate-specific lead indications for TQB3570 and ruxolitinib remain undisclosed, and ruxolitinib's molecular target was not established in the reviewed company materials. Modalities of the four generic candidates come from their INN stems (-glutide peptides; -gliflozin and -tinib small molecules), not from STADA materials. The FY2025 release mentions both an internal pipeline and a licensing network, so origins of the generics remain null.",
+    "next not filled for any item: phases are undisclosed, so the ClinicalTrials.gov fallback does not apply, and no milestone is stated. origin not filled for the semaglutide, liraglutide, empagliflozin and ruxolitinib generics."
   ]
 }

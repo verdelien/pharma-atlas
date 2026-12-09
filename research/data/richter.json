@@ -44,7 +44,11 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of ABBV-932 Phase 2 long-term safety study in bipolar depression (NCT07220460) (ClinicalTrials.gov estimate)",
+        "zh": "ABBV-932 双相抑郁 II 期长期安全性研究(NCT07220460)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-03"
+      },
       "src": "https://www.gedeonrichter.com/-/media/sites/hq/documents/investors/presentations/hu/2026/richter_ir_presentation_november_2026.pdf?hash=903C8171D1588A58C683CB2970855C82&rev=36de267f113647aaa39aff34b43fe096"
     },
     {
@@ -59,7 +63,11 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of STAGE Phase 2 (NCT07931703) (ClinicalTrials.gov estimate)",
+        "zh": "STAGE II 期(NCT07931703)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-02"
+      },
       "src": "https://www.gedeonrichter.com/-/media/sites/hq/documents/investors/presentations/hu/2026/richter_ir_presentation_november_2026.pdf?hash=903C8171D1588A58C683CB2970855C82&rev=36de267f113647aaa39aff34b43fe096"
     }
   ],
@@ -121,13 +129,22 @@
     [
       "Richter June 2024: acquired Mithra estetrol (E4) platform incl. DONESTA",
       "https://www.gedeonrichter.com/en/news/240612"
+    ],
+    [
+      "ClinicalTrials.gov NCT07220460 (ABBV-932 Phase 2 long-term safety study in bipolar depression)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07220460"
+    ],
+    [
+      "ClinicalTrials.gov NCT07931703 (STAGE Phase 2)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07931703"
     ]
   ],
   "gaps": [
     "Only three distinct named clinical/registration assets were verified; many pipeline-chart projects are unnamed. No complete company phase totals were verified.",
     "RGH-202 target and modality remain unverified. The H1 report identifies it as Richter's standalone compound in social anxiety disorder; the November pipeline supplies Phase 2 status.",
-    "Estetrol origin is acquired (Mithra E4 platform incl. DONESTA bought in 2024; FYLREVY is taken to be the DONESTA programme). Milestone dates for RGH-932 and RGH-202 remain unverified; the estetrol US review timing (by Q3 2027) comes from the October 14, 2026 NDA acceptance release.",
+    "Estetrol origin is acquired (Mithra E4 platform incl. DONESTA bought in 2024; FYLREVY is taken to be the DONESTA programme). The estetrol US review timing (by Q3 2027) comes from the October 14, 2026 NDA acceptance release.",
     "The original-research page dates to March 2025, before June 2026; current named-asset stages come from November 2026 presentations.",
-    "RGH-202 modality remains null: ClinicalTrials.gov (NCT07931703) gives only an oral once-daily capsule, which does not state the molecule type."
+    "RGH-202 modality remains null: ClinicalTrials.gov (NCT07931703) gives only an oral once-daily capsule, which does not state the molecule type.",
+    "RGH-932 and RGH-202 next are ClinicalTrials.gov primary-completion estimates (AbbVie's ABBV-932 long-term safety study in bipolar depression, since the CANTO efficacy trial completed in 2025 and the GAD trial's 2026-11 estimate has passed; STAGE), not company guidance."
   ]
 }

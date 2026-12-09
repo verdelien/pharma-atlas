@@ -67,7 +67,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 SAIL (NCT07241520) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 SAIL(NCT07241520)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-06"
+      },
       "src": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225640242.PDF"
     },
     {
@@ -103,7 +107,11 @@
       "phase": "2",
       "ta": "Immunology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2/3 NCT06447597 in generalized myasthenia gravis (ClinicalTrials.gov estimate)",
+        "zh": "全身型重症肌无力 II/III 期试验 NCT06447597 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2026-12"
+      },
       "src": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225518810.PDF"
     }
   ],
@@ -155,6 +163,14 @@
     [
       "Shanghai Hutchison Pharma 2021: SHPL-49 patent application transferred from SHUTCM in 2019",
       "https://www.shpl.com.cn/news_dtl/2646"
+    ],
+    [
+      "ClinicalTrials.gov NCT07241520",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07241520"
+    ],
+    [
+      "ClinicalTrials.gov NCT06447597",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06447597"
     ]
   ],
   "gaps": [
@@ -164,6 +180,7 @@
     "Molecular targets for traditional medicines and SHPL-49, and dated future events were not verified.",
     "Pre-NDA discussion is not a marketing application; Shenqi Sherong remains Phase 3.",
     "SHPL-49 is described as multi-target neuroprotection in the March 2026 presentation, but individual molecular targets are not specified. No new dated milestone was verified in the Q3 report.",
-    "Origins: BCD-085 licensed (Greater China rights contributed by BIOCAD into the SPH-majority JV, 2019 filing); SRD4610 internal (2024 filing); SHPL-49 acquired (patent application transferred from Shanghai University of TCM to Shanghai Hutchison Pharma in 2019); Shenqi Sherong co-developed with Longhua Hospital/SHUTCM, sourced from a 2020 Wenhui Daily report, not a company release."
+    "Origins: BCD-085 licensed (Greater China rights contributed by BIOCAD into the SPH-majority JV, 2019 filing); SRD4610 internal (2024 filing); SHPL-49 acquired (patent application transferred from Shanghai University of TCM to Shanghai Hutchison Pharma in 2019); Shenqi Sherong co-developed with Longhua Hospital/SHUTCM, sourced from a 2020 Wenhui Daily report, not a company release.",
+    "Next milestones for SHPL-49 and B007 are ClinicalTrials.gov primary-completion estimates (B007's trial is a Phase 2/3). Next stays null for BCD-085 (filed; no NMPA decision date published), Shenqi Sherong (Phase 3 NCT06377072 completed January 2026, pre-NDA), SRD4610 (no registered trial found) and B001-C (the registered NMOSD Phase 2/3 NCT06413654 names 'B001', and we could not confirm it is the same asset as B001-C)."
   ]
 }

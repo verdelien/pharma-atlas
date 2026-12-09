@@ -62,7 +62,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Partner AriBio plans US NDA submission in H2 2027 (stated at its Nov 23, 2026 briefing)",
+        "zh": "合作伙伴 AriBio 计划于 2027 年下半年在美国提交 NDA(于 2026 年 11 月 23 日的说明会上宣布)",
+        "when": "2027H2"
+      },
       "src": "https://static.cninfo.com.cn/finalpage/2026-11-17/1225674892.PDF"
     },
     {
@@ -246,16 +250,21 @@
     [
       "ClinicalTrials.gov NCT06981091 (FXS7553: primary completion estimate 2027-01)",
       "https://clinicaltrials.gov/api/v2/studies/NCT06981091"
+    ],
+    [
+      "Seoul Economic Daily, Nov 24, 2026: AriBio plans AR1001 US NDA in 2H 2027",
+      "https://en.sedaily.com/business/2026/11/24/aribio-says-dementia-drug-holds-effect-at-78-weeks-fda"
     ]
   ],
   "gaps": [
     "Company phase-by-phase totals were not verified. The pipeline combines pivotal trials and NDA/BLA programs into 32+ and therefore does not support separate phase 3 and registration counts; counts is null.",
     "Most asset phases reflect the August interim report; AR1001 was updated from the November 17 disclosure. The Q3 filing was reviewed for newer context, but current asset-specific changes could not be independently resolved from its extracted text; no claim of a complete November pipeline is made.",
     "English Q3 and interim press-release pages timed out on opening; primary exchange/company filings were used instead. Some pipeline detail is image-based.",
-    "AR1001 POLARIS-AD results were disclosed November 16/17, so the obsolete 2026H2 readout was removed. The prespecified monotherapy population met its significance threshold; the overall population did not. No subsequent dated milestone was verified. The November 17 filing says the expanded global option had not been exercised.",
+    "AR1001 POLARIS-AD results were disclosed November 16/17, so the obsolete 2026H2 readout was removed. The prespecified monotherapy population met its significance threshold; the overall population did not. The 2H 2027 US NDA plan is from AriBio as reported by Seoul Economic Daily (news source; no company release found). The November 17 filing says the expanded global option had not been exercised.",
     "HLX43 has an international Phase 2/3 squamous-NSCLC study initiated in May 2026, mapped to 3; this does not establish that every cohort has entered Phase 3. Other solid-tumor trials remain Phase 2. Origins for foritinib, HLX22 and FXS6837 remain null; internal origins were verified for luvometinib, HLX43 and FXS7553. Parent 2025 review predates June 2026 and is used only for provenance.",
     "approved 2026-08-27: velinotamig (GR1803) (relapsed/refractory multiple myeloma after 3+ lines, China conditional approval), removed.",
     "approved 2026-09-03: luvometinib (adult NF1 plexiform neurofibromas, China), removed.",
-    "Origins: foritinib and FXS6837 (XH-S003) internal per Fosun 'independently developed' releases (March 2025); HLX22 licensed from AbClon per Alligator Bioscience (AbClon partner) page."
+    "Origins: foritinib and FXS6837 (XH-S003) internal per Fosun 'independently developed' releases (March 2025); HLX22 licensed from AbClon per Alligator Bioscience (AbClon partner) page.",
+    "No next milestone stated for foritinib (China NDA under review, no decision date stated) or Phase 1 FXS0683."
   ]
 }

@@ -66,7 +66,11 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 NCT07288333 (ClinicalTrials.gov estimate)",
+        "zh": "II 期 NCT07288333 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-08"
+      },
       "src": "https://assets.neurocrine.com/asset/a9f841e9-6ace-4563-9287-20e0d7694c3c/NeurocrinePipelineChart_110326.pdf"
     },
     {
@@ -84,7 +88,11 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 NCT07365462 (ClinicalTrials.gov estimate)",
+        "zh": "II 期 NCT07365462 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-02"
+      },
       "src": "https://assets.neurocrine.com/asset/a9f841e9-6ace-4563-9287-20e0d7694c3c/NeurocrinePipelineChart_110326.pdf"
     },
     {
@@ -102,7 +110,11 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 NCT07832383 in Alzheimer's disease (ClinicalTrials.gov estimate)",
+        "zh": "阿尔茨海默病 II 期试验 NCT07832383 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-05"
+      },
       "src": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000054/nbix-20260930.htm"
     },
     {
@@ -244,12 +256,29 @@
     [
       "Neurocrine May 2026 release: NBIP-2118 internally discovered",
       "https://neurocrine.gcs-web.com/node/22901/pdf"
+    ],
+    [
+      "ClinicalTrials.gov NCT07288333 (NBI-1117570 schizophrenia)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07288333"
+    ],
+    [
+      "ClinicalTrials.gov NCT07365462 (NBI-1065890 tardive dyskinesia)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07365462"
+    ],
+    [
+      "ClinicalTrials.gov NCT07832383 (NBI-1117567 Alzheimer's)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07832383"
+    ],
+    [
+      "ClinicalTrials.gov NCT07850739 (NBIP-01435 Phase 2, not yet recruiting)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07850739"
     ]
   ],
   "gaps": [
     "No company-reported phase totals found; unverified full codes remain in company shorthand.",
     "NBI-890 and NBIP-2118 are internally discovered per Neurocrine releases. NBIP-1435 came from a 2021 research collaboration with Sentia Medical Sciences with exclusive Neurocrine rights (10-K calls it an internal discovery collaboration); recorded as internal. Osavampator is licensed from Takeda; NBI-355 is covered by the Xenon collaboration.",
     "The November chart identifies NBIP-1968 as a proprietary GIP/GLP-1-preferring triple agonist with lighter glucagon activity.",
-    "No stated next milestones verified for early assets; Phase 3 readouts remain guided to 2027 without a quarter."
+    "No company-stated next milestones for early assets; next for the three Phase 2 assets uses ClinicalTrials.gov primary-completion estimates. Phase 1 items have no stated milestone and stay null. Phase 3 readouts remain guided to 2027 without a quarter. An R&D Day is scheduled for December 15, 2026.",
+    "NBIP-1435: a Phase 2 trial (NCT07850739) is registered but not yet recruiting, so phase stays 1 as in the November pipeline chart."
   ]
 }

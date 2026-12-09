@@ -62,7 +62,11 @@
       "phase": "3",
       "ta": "Vaccines",
       "origin": null,
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 mRNA-1018-H5 study (NCT07496450) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 mRNA-1018-H5 研究(NCT07496450)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-01"
+      },
       "src": "https://www.modernatx.com/research/product-pipeline"
     },
     {
@@ -101,7 +105,7 @@
       },
       "phase": "2",
       "ta": "Rare disease",
-      "origin": null,
+      "origin": "co-developed",
       "next": {
         "en": "Pivotal data",
         "zh": "关键性数据",
@@ -146,7 +150,11 @@
       "phase": "2",
       "ta": "Vaccines",
       "origin": null,
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 mRNA-1647 transplant study (NCT05683457) (ClinicalTrials.gov estimate)",
+        "zh": "mRNA-1647 移植患者 II 期研究(NCT05683457)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-03"
+      },
       "src": "https://www.modernatx.com/research/product-pipeline"
     },
     {
@@ -182,7 +190,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Potential Phase 2 data readout",
+        "zh": "可能公布 II 期数据",
+        "when": "2026"
+      },
       "src": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/exhibit9912026q3pressrelea.htm"
     },
     {
@@ -252,15 +264,29 @@
     [
       "Moderna FY2025 Form 10-K",
       "https://sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm"
+    ],
+    [
+      "ClinicalTrials.gov record NCT07496450",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07496450"
+    ],
+    [
+      "ClinicalTrials.gov record NCT05683457",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05683457"
+    ],
+    [
+      "Moderna 2025 Form 10-K (Feb 2026)",
+      "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm"
     ]
   ],
   "gaps": [
     "The pipeline page is labelled May 28, 2026, before June 2026; November results take precedence.",
-    "No company-published phase counts. Origin set only for mRNA-4359 (10-K: \"wholly-owned\"); other selected Moderna programs remain null because no source explicitly states in-house discovery; mRNA-3927 is under a January 2026 collaboration with Recordati (Moderna leads development, Recordati commercialization).",
-    "No dated next milestone verified for mRNA-1083, mRNA-1018, mRNA-1189 or mRNA-1647. Other undated company plans retain null timing.",
     "Propionic acidemia remains Phase 2 despite a registrational study; no Phase 3 designation verified.",
     "Norovirus development path is under review; no additional seasonal cohort is planned. Phase 3 is retained pending a company discontinuation decision.",
     "The methylmalonic acidemia pivotal-study decision is deferred pending propionic acidemia results; this does not establish whole-program discontinuation.",
-    "The cancer antigen mechanism presentation is dated May 2025, before June 2026; it supports PD-L1/IDO mechanism only. Other program mechanism descriptions are undated."
+    "The cancer antigen mechanism presentation is dated May 2025, before June 2026; it supports PD-L1/IDO mechanism only. Other program mechanism descriptions are undated.",
+    "No company-published phase counts.",
+    "No dated next milestone verified for mRNA-1083 (under review in Japan, UK and Australia; no decision dates stated; FDA refiling awaits guidance). mRNA-1189 Phase 1/2 (NCT05164094) primary-completion estimate (2026-10) has already passed with no update, so it was not used. Other undated company plans retain null timing.",
+    "mRNA-4359 next uses the February 2026 10-K guidance of a potential Phase 2 readout in 2026; the Q3 2026 release does not restate it. mRNA-1018 and mRNA-1647 next dates are ClinicalTrials.gov estimates, not company guidance.",
+    "Origin set to co-developed for mRNA-3927 (10-K: January 2026 collaboration with Recordati; Moderna leads development, Recordati commercialization). Origin remains null for mRNA-1083, mRNA-1018, mRNA-1403, mRNA-3705, mRNA-1647, mRNA-1189 and mRNA-2808: the 10-K does not explicitly state in-house discovery for them."
   ]
 }

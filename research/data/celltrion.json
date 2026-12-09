@@ -64,7 +64,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of CT-P44 Phase 1/3 study vs Darzalex Faspro (NCT06952478) (ClinicalTrials.gov estimate)",
+        "zh": "CT-P44 对比 Darzalex Faspro 的 I/III 期研究(NCT06952478)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-03"
+      },
       "src": "https://www.celltrion.com/en-us/products/pipelines/biologics"
     },
     {
@@ -79,7 +83,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of CT-P53 Phase 1/3 study vs Ocrevus (NCT05906992) (ClinicalTrials.gov estimate)",
+        "zh": "CT-P53 对比 Ocrevus 的 I/III 期研究(NCT05906992)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-02"
+      },
       "src": "https://www.celltrion.com/en-us/products/pipelines/biologics"
     },
     {
@@ -193,14 +201,24 @@
     [
       "Herzuma SC in-house formulation development, February 2, 2026",
       "https://www.celltrion.com/en-us/company/media-center/press-release/4450"
+    ],
+    [
+      "ClinicalTrials.gov NCT06952478 (CT-P44 Phase 1/3 study vs Darzalex Faspro)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06952478"
+    ],
+    [
+      "ClinicalTrials.gov NCT05906992 (CT-P53 Phase 1/3 study vs Ocrevus)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05906992"
     ]
   ],
   "gaps": [
     "Static table lags CT-P51 and CT-P55 filings; announcements take precedence. No reported phase counts verified.",
-    "CT-P70 timing is the company’s stated March 2027 target; two unnamed ADCs have H1 2027 topline plans, so those results are not assigned individually. No specific dates or provenance were verified for CT-P71/CT-P73.",
+    "CT-P70 timing is the company’s stated March 2027 target; two unnamed ADCs have H1 2027 topline plans, so those results are not assigned individually.",
     "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
     "Biosimilar targets and origins other than Herzuma SC remain unverified and null. CT-P52 and CT-P72 remain omitted because precise current stage was not independently verified.",
     "Herzuma SC internal formulation origin, code CT-P6 SC and breast-cancer indication are established by the February 2, 2026 company release, older than 2026-06; current submission status comes from the Q3 update. No regulatory decision date was verified. The regulatory-streamlining source also predates June 2026.",
-    "Biosimilar origins (CT-P55, CT-P51, CT-P44, CT-P53) set to internal as Celltrion's own listed biosimilar programmes with no stated partner. CT-P70/CT-P71/CT-P73 origin remains null: Celltrion says its ADCs combine PINOTBIO linker-payload and Trioar technology with in-house antibodies, but does not attribute provenance per asset."
+    "Biosimilar origins (CT-P55, CT-P51, CT-P44, CT-P53) set to internal as Celltrion's own listed biosimilar programmes with no stated partner. CT-P70/CT-P71/CT-P73 origin remains null: Celltrion says its ADCs combine PINOTBIO linker-payload and Trioar technology with in-house antibodies, but does not attribute provenance per asset.",
+    "next not filled for CT-P55, CT-P51 and Herzuma SC (filed; no regulator decision date stated) or CT-P71/CT-P73 (Phase 1; no company-stated milestone). CT-P44 and CT-P53 next are ClinicalTrials.gov primary-completion estimates, not company guidance.",
+    "origin not filled for CT-P70, CT-P71, CT-P73: provenance per asset not stated."
   ]
 }

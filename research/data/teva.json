@@ -80,7 +80,11 @@
       "phase": "3",
       "ta": "Immunology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of SUNSCAPE-1 UC induction (NCT07184996) (ClinicalTrials.gov estimate)",
+        "zh": "SUNSCAPE-1 溃疡性结肠炎诱导期(NCT07184996)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-05"
+      },
       "src": "https://www.tevapharm.com/science/pipeline/"
     },
     {
@@ -212,6 +216,10 @@
     [
       "ClinicalTrials.gov NCT04976192: Teva-sponsored TEV-45779 (omalizumab biosimilar) study",
       "https://clinicaltrials.gov/study/NCT04976192"
+    ],
+    [
+      "Duvakitug Phase 3 SUNSCAPE-1 NCT07184996 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07184996"
     ]
   ],
   "gaps": [
@@ -221,6 +229,7 @@
     "IGALMI at-home use was approved November 16, 2026 and is excluded despite the older pipeline page still showing review. WELTRUZA, denosumab and regional-only filings for already approved AVT05/AVT06 uses are also excluded.",
     "The March 30, 2026 omalizumab source predates 2026-06 and supports molecular target and filed indications only; November pipeline/10-Q confirms review status.",
     "The anti-IL-15 entry retains verified Phase 2 celiac disease as lead indication; the newer R&D Day describes planned vitiligo Phase 2/3 development and celiac Phase 2b in H2 2027, without asserting the future studies have started.",
-    "DARI next uses the company's November 2026 R&D Day NDA-submission guidance for 2027; a more precise filing period was not stated."
+    "DARI next uses the company's November 2026 R&D Day NDA-submission guidance for 2027; a more precise filing period was not stated.",
+    "Duvakitug next uses the ClinicalTrials.gov primary-completion estimate for SUNSCAPE-1 (UC induction), not company guidance. Omalizumab (BLA accepted March 2026) and vedolizumab (AVT16 BLA accepted June 2026; Alvotech cited a review period of up to six months) biosimilars have no stated FDA action date; next null."
   ]
 }

@@ -44,7 +44,11 @@
       "phase": "3",
       "ta": "Cardiovascular",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 ZENITH (NCT07181109) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 ZENITH(NCT07181109)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2030-09"
+      },
       "src": "https://investors.alnylam.com/press-release?id=db6ecd67-f517-425f-ab01-177f9e4aab44"
     },
     {
@@ -62,7 +66,11 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 cAPPricorn-1 (NCT06393712) (ClinicalTrials.gov estimate)",
+        "zh": "II 期 cAPPricorn-1(NCT06393712)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-08"
+      },
       "src": "https://investors.alnylam.com/press-release?id=db6ecd67-f517-425f-ab01-177f9e4aab44"
     },
     {
@@ -102,7 +110,11 @@
       "phase": "2",
       "ta": "Metabolic",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 T2D insulin-sensitivity trial (NCT07465224) (ClinicalTrials.gov estimate)",
+        "zh": "2 型糖尿病胰岛素敏感性 II 期试验(NCT07465224)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-05"
+      },
       "src": "https://investors.alnylam.com/sites/default/files/pdfs/alnylam-q3-2026-earnings-presentation.pdf"
     },
     {
@@ -202,12 +214,24 @@
     [
       "Q2 2024 results: Regeneron opted out of mivelsiran, Alnylam holds full global rights",
       "https://www.businesswire.com/news/home/20240801842774/en/"
+    ],
+    [
+      "ClinicalTrials.gov NCT07181109",
+      "https://clinicaltrials.gov/study/NCT07181109"
+    ],
+    [
+      "ClinicalTrials.gov NCT06393712",
+      "https://clinicaltrials.gov/study/NCT06393712"
+    ],
+    [
+      "ClinicalTrials.gov NCT07465224",
+      "https://clinicaltrials.gov/study/NCT07465224"
     ]
   ],
   "gaps": [
     "No explicit totals by phase verified.",
     "Origin internal for nucresiran, ALN-6400, ALN-4324 and ALN-2232 rests on the October 2026 pipeline legend: they carry no partner footnote, i.e. Alnylam-owned/-led. Mivelsiran is internal because Regeneron opted out of co-development in 2024 (Q2 2024 release, before June 2026) and Alnylam holds full global rights; Regeneron keeps royalties.",
-    "Cemdisiran C5 and zilebesiran AGT targets are explicit in the Q3 filing. Remaining undisclosed development codes remain null; no compound-specific readout dates were verified for zilebesiran, mivelsiran or ALN-4324.",
+    "Cemdisiran C5 and zilebesiran AGT targets are explicit in the Q3 filing. Remaining undisclosed development codes remain null. Zilebesiran (ZENITH), mivelsiran (cAPPricorn-1) and ALN-4324 next use ClinicalTrials.gov primary-completion estimates; the Q3 2026 deck gives no dated readouts for them.",
     "Nucresiran guidance is a conditional launch by 2030, not a 2030 trial readout. ALN-6400 next records the nearer December 2026 Phase 1 presentation separately from February 2027 Phase 2 data.",
     "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
     "approved 2026-11-18: cemdisiran (Livsayis, Regeneron) (generalized myasthenia gravis), removed. Partner-led cemdisiran ± pozelimab programmes in PNH and geographic atrophy remain on the October 2026 pipeline, but their phases could not be read from the page text, so they are not kept as an item."

@@ -243,17 +243,22 @@
     [
       "Vertex FY2024 Form 10-K: T1D program/zimislecel via Semma acquisition",
       "https://www.sec.gov/Archives/edgar/data/875320/000087532025000053/vrtx-20241231.htm"
+    ],
+    [
+      "Vertex Q3 2026 results press release (SEC 8-K exhibit 99.1)",
+      "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
     ]
   ],
   "gaps": [
     "No complete published phase counts were verified; counts is null.",
     "Phase 1/2 VX-017 and VX-670 map to 2; zimislecel Phase 1/2/3 maps to 3. Combined study labels do not establish the phase of every cohort.",
     "Povetacicept’s priority-review filing supersedes the Phase 3 label on the general pipeline page.",
-    "No next milestone was verified for zimislecel; next is null. VX-407 2027 results timing is from the Q3 presentation. Early-2027 inaxaplin guidance maps to 2027H1.",
     "Suzetrigine’s unfiled Phase 3 neuropathic-pain expansion and same-indication geographic/pediatric expansions of approved products are excluded under the brief’s approved-asset rule.",
     "Historical 2024 acquisition/license sources and the 2025 VX-993 mechanism source predate June 2026; current stages and guidance use the November 2026 pipeline/results.",
     "Povetacicept is an engineered fusion protein mapped to other. VX-670 is an oligonucleotide-peptide conjugate mapped to other; the previous target text described modality rather than a molecular target, so target is null.",
     "Vertex's November 25, 2026 PDUFA-extension release was bot-blocked (403) in curl and browser; the new February 28, 2027 date is cited from trade press.",
-    "Zimislecel origin set to acquired from the FY2024 Form 10-K (T1D program established via 2019 Semma acquisition; filing predates June 2026). Origins for VX-993, VX-407 and VX-017 remain unverified: company sources describe them as 'our' programmes but do not state discovery provenance."
+    "Zimislecel origin set to acquired from the FY2024 Form 10-K (T1D program established via 2019 Semma acquisition; filing predates June 2026). Origins for VX-993, VX-407 and VX-017 remain unverified: company sources describe them as 'our' programmes but do not state discovery provenance.",
+    "Zimislecel next stays null. The Q3 2026 release (SEC exhibit) says Vertex 'has decided to focus on accelerating the development of VX-017' instead of zimislecel and gives no further zimislecel milestone; it does not say zimislecel is discontinued, so the item is kept. Its registered trial NCT04786262 also covers VX-017, so its ClinicalTrials.gov date is not used. VX-407 2027 results timing is from the Q3 presentation. Early-2027 inaxaplin guidance maps to 2027H1.",
+    "Origins for VX-993, VX-407 and VX-017 rechecked in the Q3 2026 release; it does not state discovery provenance, so they stay null."
   ]
 }

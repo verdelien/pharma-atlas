@@ -22,7 +22,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of ARASTEP (NCT05794906) (ClinicalTrials.gov estimate)",
+        "zh": "ARASTEP(NCT05794906)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-07"
+      },
       "src": "https://www.orionpharma.com/science/pipeline/"
     },
     {
@@ -40,7 +44,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of OMAHA-004 (MK-5684-004, NCT06136650) (ClinicalTrials.gov estimate)",
+        "zh": "OMAHA-004(MK-5684-004,NCT06136650)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-05"
+      },
       "src": "https://www.orionpharma.com/science/pipeline/"
     },
     {
@@ -58,7 +66,11 @@
       "phase": "3",
       "ta": "Cardiovascular",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of LEVEL-2 (NCT07288398) (ClinicalTrials.gov estimate)",
+        "zh": "LEVEL-2(NCT07288398)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-06"
+      },
       "src": "https://www.orionpharma.com/science/pipeline/"
     },
     {
@@ -76,7 +88,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of TEADES Phase 1/2 (NCT06725758) (ClinicalTrials.gov estimate)",
+        "zh": "TEADES I/II 期(NCT06725758)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-12"
+      },
       "src": "https://www.orionpharma.com/science/pipeline/"
     },
     {
@@ -142,12 +158,34 @@
     [
       "Levosimendan troponin C mechanism, 2015 CMD",
       "https://www.orionpharma.com/globalassets/investors/reports-and-presentations/cmd/2006-2017/orion-cmd2015.pdf"
+    ],
+    [
+      "Tenax 8-K Ex. 99.1: LEVEL Phase 3 topline (2026-08-10)",
+      "https://www.sec.gov/Archives/edgar/data/34956/000119312526341236/d115761dex991.htm"
+    ],
+    [
+      "ClinicalTrials.gov NCT05794906 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05794906"
+    ],
+    [
+      "ClinicalTrials.gov NCT06136650 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06136650"
+    ],
+    [
+      "ClinicalTrials.gov NCT07288398 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07288398"
+    ],
+    [
+      "ClinicalTrials.gov NCT06725758 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06725758"
     ]
   ],
   "gaps": [
     "No company-reported phase totals were verified; counts is null.",
-    "No dated future company readout or filing milestone was verified for the selected assets.",
+    "Next for all four Phase 2/3 assets are ClinicalTrials.gov primary-completion estimates, not company guidance. ODM-216 (Phase 1) next remains null.",
     "ODM-216 is a combined Phase 1/2 study, represented as Phase 1 consistent with Q3 reporting.",
-    "Mechanism sources before June 2026 are historical: the 2025 annual report for opevesostat and 2015 CMD for levosimendan. Current stages come from the clinical pipeline and Q3 2026 presentation."
+    "Mechanism sources before June 2026 are historical: the 2025 annual report for opevesostat and 2015 CMD for levosimendan. Current stages come from the clinical pipeline and Q3 2026 presentation.",
+    "Partner Tenax reported on 2026-08-10 that the Phase 3 LEVEL trial of oral levosimendan (TNX-103) in PH-HFpEF missed its primary 6-minute-walk endpoint; Tenax plans an FDA Type C meeting to revise registrational development. The item stays Phase 3 because LEVEL-2 (NCT07288398) remains active.",
+    "ODM-212 next uses the Phase 1/2 TEADES trial estimate (item is Phase 2 per Orion pipeline)."
   ]
 }

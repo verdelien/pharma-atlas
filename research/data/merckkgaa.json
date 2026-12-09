@@ -22,7 +22,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": null,
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 gMG trial (NCT06463587) (ClinicalTrials.gov estimate)",
+        "zh": "全身型重症肌无力(gMG)III 期试验(NCT06463587)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-08"
+      },
       "src": "https://www.emdgroup.com/investors/reports-and-financials/earnings-materials/2026-q3/na/2026-Q3-Earnings-Presentation-NA.pdf"
     },
     {
@@ -39,8 +43,12 @@
       },
       "phase": "3",
       "ta": "Immunology",
-      "origin": null,
-      "next": null,
+      "origin": "internal",
+      "next": {
+        "en": "Primary completion of Phase 3 ELOWEN-1 (NCT07332481) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 ELOWEN-1(NCT07332481)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-05"
+      },
       "src": "https://www.emdgroup.com/investors/reports-and-financials/earnings-materials/2026-q3/na/2026-Q3-Earnings-Presentation-NA.pdf"
     },
     {
@@ -58,7 +66,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 3L colorectal cancer trial (NCT07549412) (ClinicalTrials.gov estimate)",
+        "zh": "三线结直肠癌 III 期试验(NCT07549412)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-10"
+      },
       "src": "https://www.emdgroup.com/investors/reports-and-financials/earnings-materials/2026-q3/na/2026-Q3-Earnings-Presentation-NA.pdf"
     },
     {
@@ -93,7 +105,7 @@
       },
       "phase": "1",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.emdgroup.com/investors/reports-and-financials/earnings-materials/2026-q3/na/2026-Q3-Earnings-Presentation-NA.pdf"
     },
@@ -111,7 +123,7 @@
       },
       "phase": "1",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.emdgroup.com/investors/reports-and-financials/earnings-materials/2026-q3/na/2026-Q3-Earnings-Presentation-NA.pdf"
     },
@@ -129,7 +141,7 @@
       },
       "phase": "1",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.emdgroup.com/investors/reports-and-financials/earnings-materials/2026-q3/na/2026-Q3-Earnings-Presentation-NA.pdf"
     }
@@ -180,13 +192,47 @@
     [
       "2025 annual report: ADCs from own research",
       "https://www.reports.emdgroup.com/en/annualreport/2025/management-report/fundamental-information-about-the-group/research-and-development/healthcare.html"
+    ],
+    [
+      "Merck KGaA healthcare pipeline PDF (Aug 2026)",
+      "https://merckgroup.com/business-specifics/healthcare/global/Healthcare-Pipeline-EN.pdf"
+    ],
+    [
+      "JPET: Discovery of M5049 (enpatoran), EMD Serono 2021",
+      "https://jpet.aspetjournals.org/article/S0022-3565(24)25770-0/fulltext"
+    ],
+    [
+      "M0324 AACR 2025 presentation (Merck KGaA)",
+      "https://medical.emdserono.com/content/dam/web/healthcare/biopharma/web/USMI/congress-presentations/oncology/sha-aacr-2025-m0324-in-muc-1-overexpressing-tumors-oral-presentation-approved-30-April-2025.pdf"
+    ],
+    [
+      "M7437 AACR 2026 preclinical abstract",
+      "https://aacrjournals.org/cancerres/article/86/7_Supplement/1322/776953/Abstract-1322-M7437-a-novel-anti-Ly6E-antibody"
+    ],
+    [
+      "M5542 preclinical paper (Frontiers in Immunology 2026)",
+      "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1809074/full"
+    ],
+    [
+      "ClinicalTrials.gov NCT06463587",
+      "https://clinicaltrials.gov/study/NCT06463587"
+    ],
+    [
+      "ClinicalTrials.gov NCT07332481",
+      "https://clinicaltrials.gov/study/NCT07332481"
+    ],
+    [
+      "ClinicalTrials.gov NCT07549412",
+      "https://clinicaltrials.gov/study/NCT07549412"
     ]
   ],
   "gaps": [
     "No verified aggregate phase counts; counts is null.",
-    "Origins for cladribine, enpatoran, M0324, M7437 and M5542, and next milestones for all selected assets, were not established; null.",
+    "Cladribine capsules origin not stated by any source read; null. Next for Phase 1 assets (M3554, M0324, M7437, M5542) not stated; null.",
     "Cladribine capsules are an investigational formulation, distinct from marketed cladribine tablets; immune reconstitution is a putative mechanism.",
     "Pimicotinib is excluded after U.S. approval on November 10, 2026, as confirmed in the November presentation footnote.",
-    "The 2025 annual report predates June 2026 and supports historical internal origin for precemtabart tocentecan and M3554 only; stages use the November 12, 2026 pipeline."
+    "The 2025 annual report predates June 2026 and supports historical internal origin for precemtabart tocentecan and M3554 only; stages use the November 12, 2026 pipeline.",
+    "Origin internal for enpatoran per the 2020 EMD Serono JPET discovery paper (pre-June 2026, provenance only). M0324, M7437 and M5542 set to internal: the August 2026 pipeline PDF footnotes partners only for licensed pimicotinib, and Merck KGaA/EMD Serono scientists published their preclinical discovery work (AACR 2025/2026, Frontiers 2026).",
+    "next for cladribine capsules, enpatoran and precemtabart tocentecan are ClinicalTrials.gov primary-completion estimates; the company states no readout dates."
   ]
 }

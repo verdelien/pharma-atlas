@@ -19,7 +19,11 @@
       "phase": "reg",
       "ta": "Metabolic",
       "origin": null,
-      "next": null,
+      "next": {
+        "en": "Commercial launches in Canada, Brazil and South Africa, which Aspen expects 'over the next few months'",
+        "zh": "在加拿大、巴西和南非商业上市,Aspen 预计将在“未来几个月内”实现",
+        "when": null
+      },
       "src": "https://novuspressbulletin.co.za/blog/regulatory-approvals-for-aspen-s-generic-injectable-semaglutide-in-brazil-and-south-africa"
     },
     {
@@ -112,7 +116,7 @@
   "gaps": [
     "No comprehensive asset-by-phase pipeline page found. FY2026 report/presentation landing pages returned 403; reachable company financial-results release used. Only two distinct development assets retained.",
     "Semaglutide: Brazil and South Africa approvals (Aspen release, November 2026) and Canada (July 2026) verified; the remaining pending markets are not named by Aspen, so the item stays 'reg' for further regional registrations. The JSE SENS PDF returned 403; the Aspen release text was read from the Novus press-bulletin repost.",
-    "No published phase totals located. Semaglutide modality set to peptide (generic of Ozempic). Its target, origin and next milestone remain unverified and null; trade press reports its Canadian API comes from Dr Reddy's, so own development is not assumed. Alimatravir target and modality follow MSD/ Merck descriptions; 2027 readouts follow its August 2026 guidance.",
+    "No published phase totals located. Semaglutide modality set to peptide (generic of Ozempic). Its target and origin remain unverified and null; next is the launch timing from the Aspen release (no quarter stated, so when is null); trade press reports its Canadian API comes from Dr Reddy's, so own development is not assumed. Alimatravir target and modality follow MSD/ Merck descriptions; 2027 readouts follow its August 2026 guidance.",
     "Viramal license announcement predates June 2026 and does not name assets/stages; excluded from items.",
     "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation."
   ]

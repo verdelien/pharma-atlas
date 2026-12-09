@@ -44,7 +44,11 @@
       "phase": "3",
       "ta": "Immunology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 DELTA CARE 1 (NCT07335588) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 DELTA CARE 1(NCT07335588)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-03"
+      },
       "src": "https://leo-pharma.com/media-center/leo-pharma-delivers-10-revenue-growth-at-cer-and-strengthens-late-stage-pipeline/"
     },
     {
@@ -62,7 +66,11 @@
       "phase": "3",
       "ta": "Immunology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 NCT06624670 in pyoderma gangrenosum (ClinicalTrials.gov estimate)",
+        "zh": "坏疽性脓皮病 III 期试验 NCT06624670 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-11"
+      },
       "src": "https://leo-pharma.com/wp-content/uploads/sites/8/2026/10/leo-pharma_ar-2025_.pdf"
     }
   ],
@@ -110,13 +118,21 @@
     [
       "2025 annual report: clinical pipeline and STAT6 preclinical status",
       "https://leo-pharma.com/wp-content/uploads/sites/8/2026/10/leo-pharma_ar-2025_.pdf"
+    ],
+    [
+      "ClinicalTrials.gov NCT07335588",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07335588"
+    ],
+    [
+      "ClinicalTrials.gov NCT06624670",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06624670"
     ]
   ],
   "gaps": [
     "No company phase counts verified.",
     "Topical STAT6 removed because the annual report classifies it as preclinical; it is not a clinical-stage asset.",
     "Replay remains preclinical; no continuing clinical program was verified for LEO 138559.",
-    "No dated next milestone verified for delgocitinib in lichen sclerosus or spesolimab in pyoderma gangrenosum.",
-    "The 2025 annual report and July 2025 JT license release predate June 2026. They support spesolimab's Phase 3 program, STAT6's preclinical classification and historical delgocitinib origin; later 2026 status for spesolimab was not independently established."
+    "The 2025 annual report and July 2025 JT license release predate June 2026. They support spesolimab's Phase 3 program, STAT6's preclinical classification and historical delgocitinib origin; later 2026 status for spesolimab was not independently established.",
+    "Next milestones for delgocitinib (lichen sclerosus) and spesolimab (pyoderma gangrenosum) are ClinicalTrials.gov primary-completion estimates, not LEO guidance."
   ]
 }

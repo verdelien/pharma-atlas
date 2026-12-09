@@ -84,7 +84,11 @@
       "phase": "2",
       "ta": "Rare disease",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of FORTIS Phase 1/2 (NCT04174105) (ClinicalTrials.gov estimate)",
+        "zh": "FORTIS I/II 期(NCT04174105)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2035-02"
+      },
       "src": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/2q2026_sup_en.pdf"
     },
     {
@@ -226,6 +230,10 @@
     [
       "Astellas completes Ocata Therapeutics tender offer (Feb 2016)",
       "https://www.sec.gov/Archives/edgar/data/1140098/000119312516456606/d136269dex991.htm"
+    ],
+    [
+      "ClinicalTrials.gov NCT04174105 record",
+      "https://clinicaltrials.gov/api/v2/studies/NCT04174105"
     ]
   ],
   "gaps": [
@@ -235,7 +243,7 @@
     "ASP7317 is Phase 1b in the detailed presentation, mapped to 1; AT845 is listed in Phase 2. No calendar-year conversion of fiscal milestone guidance was inferred.",
     "ASP546C is Phase 1 in the Astellas supplement; the presentation describes a global Phase 1b/2 trial and a separate Evopoint Phase 3 trial in China, outside Astellas rights. Phase 1 records the company-listed Astellas stage.",
     "Marketed assets with unfiled indication expansions and same-indication geographic filings were excluded. PADCEV is retained for filed muscle-invasive bladder-cancer expansion; its MIBC approvals already obtained in the US/EU are not pending milestones.",
-    "Undated next milestones are null; additional development codes not explicitly verified are null.",
+    "Undated next milestones are null; additional development codes not explicitly verified are null. Enfortumab vedotin (filed MIBC expansion, Japan/China) has no stated regulator decision date; ASP1002 (Phase 1) next is null. AT845 next uses the FORTIS Phase 1/2 ClinicalTrials.gov estimate (2035-02, long-term follow-up design).",
     "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation."
   ]
 }

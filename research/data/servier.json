@@ -44,7 +44,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 1/2 NCT05377996 (includes pivotal EMBLEM-1 cohort) (ClinicalTrials.gov estimate)",
+        "zh": "I/II 期 NCT05377996(包括关键性 EMBLEM-1 队列)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-02"
+      },
       "src": "https://servier.mediaroom.com/2026-10-19-Servier-Announces-First-Patients-Dosed-in-Pivotal-Phase-2-EMBLEM-1-Cohort-Evaluating-Emiltatug-Ledadotin-Emi-Le-in-Adenoid-Cystic-Carcinoma"
     },
     {
@@ -190,6 +194,10 @@
     [
       "NeurologyLive, October 19, 2026: Servier says S230815 was developed by Servier scientists",
       "https://neurologylive.com/view/first-in-human-trial-begins-antisense-oligonucleotide-kcnt1-related-epilepsy"
+    ],
+    [
+      "ClinicalTrials.gov NCT05377996 (Emi-Le Phase 1/2, EMBLEM-1)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05377996"
     ]
   ],
   "gaps": [
@@ -199,7 +207,7 @@
     "ASO S230815 maps to other in the allowed modality vocabulary. S243249 (BN104) is acquired per Servier's May 2025 asset purchase release (before June 2026). S230815 is internal per a Servier R&D head statement quoted by NeurologyLive (October 2026).",
     "Darovasertib is co-developed with IDEAYA; Servier holds regulatory/commercial rights outside the U.S. A rolling U.S. NDA submission had started, but no completed Servier-territory filing was verified.",
     "The April 23 Day One acquisition source predates June 2026; it establishes acquired provenance for Emi-Le and DAY301.",
-    "Next milestone dates were not verified for selected assets; next is null. Unverified codes are null.",
+    "No company-stated next milestones for Emi-Le, DAY301, S243249 or S230815. Emi-Le next uses the ClinicalTrials.gov estimate for NCT05377996, whose pivotal EMBLEM-1 cohort began dosing in October 2026, so the estimate may move. The Phase 1 items stay null. Unverified codes are null.",
     "The October pipeline still lists sevasemten; the November 13 discontinuation update supersedes it. Approved ivosidenib, vorasidenib and tovorafenib without a verified major new filed indication are excluded.",
     "December 2026 refresh: darovasertib's US NDA is IDEAYA's (US rights); Servier's own regulatory timing outside the US is not stated. The Servier pipeline page 'updated in November 2026' does not list DAY301 by name (it lists S253272, a PTK-7 compound); the link between the two names was not verified, so DAY301 is kept."
   ]

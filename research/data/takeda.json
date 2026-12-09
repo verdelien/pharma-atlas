@@ -22,7 +22,11 @@
       "phase": "reg",
       "ta": "Immunology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "U.S. FDA PDUFA target action date (plaque psoriasis, priority review)",
+        "zh": "美国 FDA PDUFA 目标审批日期(斑块状银屑病,优先审评)",
+        "when": "2027Q1"
+      },
       "src": "https://assets-dam.takeda.com/image/upload/v1793241392/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_Pipeline_table_en.pdf"
     },
     {
@@ -58,7 +62,11 @@
       "phase": "3",
       "ta": "Rare disease",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of REDWOOD Phase 3 (NCT05677971) (ClinicalTrials.gov estimate)",
+        "zh": "REDWOOD III 期(NCT05677971)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-01"
+      },
       "src": "https://assets-dam.takeda.com/image/upload/v1793241392/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_Pipeline_table_en.pdf"
     },
     {
@@ -76,7 +84,11 @@
       "phase": "3",
       "ta": "Hematology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 chronic primary ITP trial NCT06722235 (ClinicalTrials.gov estimate)",
+        "zh": "慢性原发性免疫性血小板减少症(ITP)III 期试验 NCT06722235 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-03"
+      },
       "src": "https://assets-dam.takeda.com/image/upload/v1793241392/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_Pipeline_table_en.pdf"
     },
     {
@@ -94,7 +106,11 @@
       "phase": "3",
       "ta": "Hematology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of RENEW (NCT06499285) (ClinicalTrials.gov estimate)",
+        "zh": "RENEW(NCT06499285)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-09"
+      },
       "src": "https://assets-dam.takeda.com/image/upload/v1793241392/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_Pipeline_table_en.pdf"
     },
     {
@@ -155,7 +171,7 @@
       },
       "phase": "2",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://assets-dam.takeda.com/image/upload/v1793241392/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_Pipeline_table_en.pdf"
     }
@@ -210,15 +226,35 @@
     [
       "Mezagitamab from BioInvent n-CoDeR library, sublicensed via XOMA, April 8, 2025",
       "https://www.bioinvent.com/en/press/bioinvent-receives-milestone-payment-takeda-moves-mezagitamab-phase-3-2317912"
+    ],
+    [
+      "Takeda: FDA accepts zasocitinib NDA under priority review, Sep 14, 2026",
+      "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/"
+    ],
+    [
+      "Fazirsiran Phase 3 NCT05677971 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05677971"
+    ],
+    [
+      "Mezagitamab Phase 3 ITP NCT06722235 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06722235"
+    ],
+    [
+      "Elritercept Phase 3 RENEW NCT06499285 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06499285"
+    ],
+    [
+      "Takeda Form 20-F FY2025 (filed June 17, 2026), pipeline tables",
+      "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000177/tak-20260331.htm"
     ]
   ],
   "gaps": [
     "No complete company-reported phase-count series was verified; counts is null rather than a manual tally.",
     "TAK-360 has no separate verified generic name or alternative code.",
-    "Dated next milestones were not verified for most selected assets. TAK-928 has an announced Phase 3 study expansion without a stated date. Arcotatug's Japan filing is explicitly FY2027 (April 2027–March 2028), so next.when is null to avoid mislabeling it as calendar 2027.",
     "Already approved uses, regional-only filings of approved indications (including rusfertide in the EU), and unexercised option assets were excluded. TAK-881 is a new investigational formulation; vedolizumab's filed pediatric expansion was not selected within the eight-asset shortlist.",
     "The FY2025 SEC filing predates 2026-06 and is used only for the historical Nimbus/zasocitinib acquisition, not current development status.",
     "Protein replacement and ligand-trap modalities are mapped to other because the allowed vocabulary has no recombinant/plasma protein category.",
-    "Mezagitamab origin set to licensed: BioInvent states it was identified from BioInvent's n-CoDeR library and Takeda holds a sublicense via XOMA (April 2025 partner release). TAK-881 and TAK-360 origins remain unverified (TAK-881 uses Halozyme's rHuPH20; no provenance statement found)."
+    "Zasocitinib next is the PDUFA target action date in calendar Q1 2027 (Takeda, Sept 14, 2026). Fazirsiran, mezagitamab and elritercept next fields are ClinicalTrials.gov primary-completion estimates (REDWOOD, ITP Phase 3, RENEW), not company guidance. TAK-881 (U.S. filing October 2026) has no stated FDA action date; TAK-360 has no stated milestone and its IH Phase 2 estimate has passed, so both remain null. TAK-928 has an announced Phase 3 expansion without a date; arcotatug's Japan filing is FY2027 (April 2027–March 2028), so next.when is null.",
+    "Mezagitamab origin set to licensed: BioInvent states it was identified from BioInvent's n-CoDeR library and Takeda holds a sublicense via XOMA (April 2025 partner release). TAK-360 origin set to internal: Takeda's FY2025 20-F pipeline table lists it without a partnership footnote (footnotes mark partnered assets) within Takeda's own orexin franchise. TAK-881 origin remains unverified (uses Halozyme's rHuPH20; no provenance statement found)."
   ]
 }

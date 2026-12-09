@@ -110,7 +110,11 @@
       "phase": "2",
       "ta": "Immunology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 Verdant, NCT07773727 (ClinicalTrials.gov estimate)",
+        "zh": "II 期 Verdant NCT07773727 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-10"
+      },
       "src": "https://argenx.com/news/2026/press-release-3386023"
     },
     {
@@ -250,6 +254,10 @@
     [
       "Tensegrity: TSP-101 human anti-Fn14 mAb, joint development and option agreement, January 14, 2026",
       "https://tensegritypharma.com/news/tensegrity-pharma-signs-research-collaboration-agreement-with-argenx-on-tsp-101"
+    ],
+    [
+      "ClinicalTrials.gov NCT07773727 (ARGX-121 Verdant)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07773727"
     ]
   ],
   "gaps": [
@@ -263,6 +271,7 @@
     "The January 2026 corporate presentation predates 2026-06 and is used only for ARGX-121 antibody modality; Phase 2 status follows the October update.",
     "Efgartigimod is an engineered Fc fragment, represented as other rather than a full antibody; company descriptions of its FcRn mechanism and current filings remain unchanged.",
     "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
-    "No MMN filing date for empasiprubart was stated in the December 2, 2026 release; the CIDP timing comes from the Q3 2026 results release."
+    "No MMN filing date for empasiprubart was stated in the December 2, 2026 release; the CIDP timing comes from the Q3 2026 results release.",
+    "No stated next milestones for ARGX-118 and TSP-101 (Phase 1); next is null. ARGX-121 next uses the ClinicalTrials.gov primary-completion estimate of Verdant. ARGX-124's Phase 1 trial (NCT07377396) lists it only as a biological, so modality stays null."
   ]
 }

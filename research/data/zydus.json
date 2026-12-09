@@ -40,7 +40,11 @@
       "phase": "reg",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "FDA decision expected under BsUFA timeline",
+        "zh": "预计按 BsUFA 时间表作出 FDA 决定",
+        "when": "2027Q3"
+      },
       "src": "https://nsearchives.nseindia.com/corporate/Cadilahc_04112026123914_PressRelease.pdf"
     },
     {
@@ -58,7 +62,11 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 UNITE-ALS (NCT07023835) (ClinicalTrials.gov estimate)",
+        "zh": "II 期 UNITE-ALS(NCT07023835)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-03"
+      },
       "src": "https://clinical-trials-search.canada.ca/en/clinical-trial/301586-amyotrophic-lateral-sclerosis-als"
     },
     {
@@ -158,13 +166,22 @@
     [
       "Saroglitazar CRL, exchange filing, November 26, 2026",
       "https://nsearchives.nseindia.in/corporate/Cadilahc_26112026154721_SEIntimation26112026.pdf"
+    ],
+    [
+      "Formycon/Zydus release: FYB206 BLA accepted by FDA (Oct 13, 2026)",
+      "https://www.formycon.com/en/blog/press-release/formycon-and-zydus-fyb206-becomes-first-publicly-announced-keytruda-biosimilar-accepted-for-review-by-fda/"
+    ],
+    [
+      "ClinicalTrials.gov record NCT07023835",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07023835"
     ]
   ],
   "gaps": [
     "Saroglitazar priority-review release predates June 2026; November results still anticipate approval. Usnoflast company release is also older than June 2026; June 26 government trial record corroborates Phase 2.",
-    "No company-reported phase counts or dated FYB206/usnoflast next milestones were verified.",
     "Alvelestat phase 2 denotes its completed clinical stage; Phase 3 remains planned, contingent on Sentynl exercising its license option. Licensed origin describes the option-and-license arrangement, not confirmation that the option has been exercised.",
     "The December 2025 FYB206 license and April 2024 usnoflast discovery releases predate June 2026 and establish historical provenance only.",
-    "Saroglitazar received a CRL (not a rejection on efficacy) on November 26, 2026; it is kept as phase reg pending resubmission, with no company-stated resubmission or decision date. The December 7, 2026 RGB-17 romiplostim biosimilar asset purchase was not added as an item."
+    "Saroglitazar received a CRL (not a rejection on efficacy) on November 26, 2026; it is kept as phase reg pending resubmission, with no company-stated resubmission or decision date. The December 7, 2026 RGB-17 romiplostim biosimilar asset purchase was not added as an item.",
+    "No company-reported phase counts.",
+    "Saroglitazar (CRL November 2026): no resubmission or decision date stated; next null. FYB206 decision timing (Q3 2027) is Formycon's estimate from BsUFA timelines; usnoflast next is a ClinicalTrials.gov estimate."
   ]
 }

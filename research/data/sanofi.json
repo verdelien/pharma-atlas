@@ -44,15 +44,15 @@
         "zh": "补体C1s抑制"
       },
       "ind": {
-        "en": "IVIg-treated chronic inflammatory demyelinating polyneuropathy",
-        "zh": "接受IVIg治疗的慢性炎症性脱髓鞘性多发性神经病"
+        "en": "IVIg-treated chronic inflammatory demyelinating polyneuropathy (Phase 3 VITALIZE); the refractory-CIDP Phase 3 MOBILIZE was stopped for futility in June 2026",
+        "zh": "经 IVIg 治疗的慢性炎性脱髓鞘性多发性神经病(III 期 VITALIZE);针对难治性 CIDP 的 III 期 MOBILIZE 已于 2026 年 6 月因无效而终止"
       },
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "acquired",
       "next": {
-        "en": "Phase 3 CIDP data and US/EU submission",
-        "zh": "III期CIDP数据及美国/欧盟申报",
+        "en": "Phase 3 VITALIZE CIDP data, then US/EU submission (company guidance as of Sep 30, 2026); VITALIZE primary completion estimated 2027-07",
+        "zh": "III 期 VITALIZE CIDP 数据,随后在美国/欧盟提交申请(截至 2026 年 9 月 30 日的公司指引);VITALIZE 主要完成日期预计为 2027-07",
         "when": "2027"
       },
       "src": "https://www.sanofi.com/assets/dotcom/content-app/events/quaterly-results/2026/2026-q3-2026-results/2026_10_30_Sanofi_Q3_2026_Results.pdf"
@@ -116,7 +116,11 @@
       "phase": "3",
       "ta": "Rare disease",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2/3 HARBOR, NCT04910685 (ClinicalTrials.gov estimate)",
+        "zh": "II/III 期 HARBOR NCT04910685 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2032-09"
+      },
       "src": "https://www.sanofi.com/assets/dotcom/content-app/events/quaterly-results/2026/2026-q3-2026-results/2026_10_30_Sanofi_Q3_2026_Results.pdf"
     },
     {
@@ -266,15 +270,27 @@
     [
       "Tech Lane Ghent: lunsekimig discovered and developed at Sanofi Ghent",
       "https://techlanetour.be/sanofi"
+    ],
+    [
+      "ClinicalTrials.gov NCT04910685 (HARBOR, elenestinib)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT04910685"
+    ],
+    [
+      "Sanofi release, Jun 10, 2026: MOBILIZE Phase 3 (riliprubart, refractory CIDP) stopped after futility interim analysis",
+      "https://www.sanofi.com/en/media-room/press-releases/2026/2026-06-10-05-00-00-3309444"
+    ],
+    [
+      "ClinicalTrials.gov NCT06290141 (VITALIZE, riliprubart)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06290141"
     ]
   ],
   "gaps": [
-    "Unverified development codes are null. Elenestinib has no verified next milestone or date in the reviewed sources, so next is null.",
+    "Unverified development codes are null. Elenestinib has no company-stated next milestone; next uses the ClinicalTrials.gov primary-completion estimate for HARBOR (Phase 2/3).",
     "Frexalimab and duvakitug 2028 timing and programme discontinuations are stated in the company-hosted call transcript; the results website cautions that its transcript may contain errors.",
     "Lunsekimig's selected stage is Phase 3 COPD; its dated next milestone refers to a separate Phase 2 high-risk asthma programme. COPD readouts were indicated for 2029 in the transcript.",
-    "Brivekimig origin remains unverified: Sanofi's Q3 2026 collaborations slide lists no partner for it, but no source states where it was discovered. Riliprubart (acquired with Bioverativ) comes from BioPharma Dive. Lunsekimig (discovered at Sanofi Ghent) comes from a Ghent Tech Lane partner page, not a Sanofi release. Historical licensing/acquisition sources predate June 2026; current phases and milestones use Q3 2026 materials. Efdoralprin alfa is a fusion protein, mapped to other.",
+    "Brivekimig origin remains unverified: Sanofi's Q3 2026 collaborations slide lists no partner for it, but no source states where it was discovered. Riliprubart (acquired with Bioverativ) comes from BioPharma Dive (June 10, 2026). Lunsekimig (discovered at Sanofi Ghent) comes from a Ghent Tech Lane partner page, not a Sanofi release. Historical licensing/acquisition sources predate June 2026; current phases and milestones use Q3 2026 materials. Efdoralprin alfa is a fusion protein, mapped to other.",
     "approved 2026-11-18: venglustat (Infilbray, neurological manifestations of Type 3 Gaucher disease, US), removed; EU/Japan decisions still pending.",
     "Insmed assets (TPIP, brensocatib) are not added as items because the acquisition had not closed by 2026-12-08.",
-    "BioPharma Dive (June 10, 2026) reports that riliprubart failed one late-stage CIDP study. The Q3 2026 pipeline still lists Phase 3 VITALIZE, so the riliprubart phase/next fields should be re-checked in the next refresh (not changed in this origin pass)."
+    "Riliprubart checked (December 2026): Sanofi's own June 10, 2026 release confirms the refractory-CIDP Phase 3 MOBILIZE (NCT06290128) was stopped after an independent interim analysis found it unlikely to show enough efficacy (no safety signal). It said it would assess whether to continue VITALIZE. Sanofi's Q3 2026 pipeline (as of Sep 30) still lists Phase 3 VITALIZE (IVIg-treated CIDP) with CIDP data and US/EU submission in 2027, and ClinicalTrials.gov shows VITALIZE recruiting (updated Nov 17, 2026). So the phase stays 3, with MOBILIZE noted as stopped. No later Sanofi decision on VITALIZE was found."
   ]
 }

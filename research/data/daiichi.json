@@ -44,7 +44,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 HERTHENA-Breast04 (NCT07060807) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 HERTHENA-Breast04(NCT07060807)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2033-07"
+      },
       "src": "https://www.irwebcasting.com/20261030/6/db2bd35bb3/media/FY2026Q2_Financial_Results_Presentation_E.pdf"
     },
     {
@@ -62,7 +66,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2/3 REJOICE-Ovarian01 (NCT06161025) (ClinicalTrials.gov estimate)",
+        "zh": "II/III 期 REJOICE-Ovarian01(NCT06161025)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-02"
+      },
       "src": "https://www.irwebcasting.com/20261030/6/db2bd35bb3/media/FY2026Q2_Financial_Results_Presentation_E.pdf"
     },
     {
@@ -80,7 +88,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 1/2 DLL3 study (NCT04471727) (ClinicalTrials.gov estimate)",
+        "zh": "DLL3 I/II 期研究(NCT04471727)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-01"
+      },
       "src": "https://www.irwebcasting.com/20261030/6/db2bd35bb3/media/FY2026Q2_Financial_Results_Presentation_E.pdf"
     },
     {
@@ -98,7 +110,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 1/2 first-in-human study (NCT05875168) (ClinicalTrials.gov estimate)",
+        "zh": "I/II 期首次人体研究(NCT05875168)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-08"
+      },
       "src": "https://www.irwebcasting.com/20261030/6/db2bd35bb3/media/FY2026Q2_Financial_Results_Presentation_E.pdf"
     },
     {
@@ -116,7 +132,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 1/2 first-in-human study (NCT07220616) (ClinicalTrials.gov estimate)",
+        "zh": "I/II 期首次人体研究(NCT07220616)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2030-11"
+      },
       "src": "https://www.irwebcasting.com/20261030/6/db2bd35bb3/media/FY2026Q2_Financial_Results_Presentation_E.pdf"
     },
     {
@@ -218,6 +238,26 @@
     [
       "DS-1103a anti-SIRPα antibody established at Daiichi Sankyo research labs (2024 paper)",
       "https://pubmed.ncbi.nlm.nih.gov/38843278/"
+    ],
+    [
+      "ClinicalTrials.gov record NCT07060807",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07060807"
+    ],
+    [
+      "ClinicalTrials.gov record NCT06161025",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06161025"
+    ],
+    [
+      "ClinicalTrials.gov record NCT04471727",
+      "https://clinicaltrials.gov/api/v2/studies/NCT04471727"
+    ],
+    [
+      "ClinicalTrials.gov record NCT05875168",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05875168"
+    ],
+    [
+      "ClinicalTrials.gov record NCT07220616",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07220616"
     ]
   ],
   "gaps": [
@@ -225,9 +265,10 @@
     "The pipeline landing page resolved to a disclaimer; the complete pipeline overviews and detailed trial tables in the latest quarterly documents were used.",
     "Phase 1/2 and Phase 1b/2 studies are mapped to 2 for gocatamig, DS-3939, DS3790 and DS-7011; this describes combined trial design, not proof that every cohort has reached Phase 2.",
     "R-DXd is in Phase 2/3 REJOICE-Ovarian01, mapped to 3; additional Phase 3 ovarian trials marked in preparation are not treated as initiated.",
-    "No next milestone was verified for the other seven assets; next is null. IDeate-Lung02 guidance uses the company fiscal year, retained without converting it to a calendar period.",
     "Approved drugs including Enhertu, Datroway, quizartinib and valemetostat were excluded where no major new indication filing was verified. Trispecific gocatamig maps to modality other.",
     "DS-3939 origin is acquired for the gatipotuzumab antibody IP bought in 2025 after a 2018 license; the ADC uses Daiichi technology. DS3790 was discovered internally. These provenance releases predate June 2026. DS-7011 (made by Daiichi Sankyo in an academic collaboration with the University of Tokyo, 2025 paper) and DS-1103 (Daiichi research labs, 2024 paper) are internal, based on pre-June-2026 publications. Primary-host quarterly PDFs timed out; the loaded company webcast presentation supports current stages and IDeate-Lung02 FY2027 guidance.",
-    "December 2026 refresh: gocatamig modality set to trispecific because Merck's pipeline describes it as a tri-specific T-cell activating construct (TriTAC) targeting DLL3. Daiichi Sankyo press releases to Dec 1, 2026 showed no change to the other selected items."
+    "December 2026 refresh: gocatamig modality set to trispecific because Merck's pipeline describes it as a tri-specific T-cell activating construct (TriTAC) targeting DLL3. Daiichi Sankyo press releases to Dec 1, 2026 showed no change to the other selected items.",
+    "No company-stated next milestone for HER3-DXd, R-DXd, gocatamig, DS-3939 or DS3790; next uses ClinicalTrials.gov primary-completion estimates. DS-7011's registered Phase 1/2 SLE trial (NCT05638802) completed in April 2025 and no active Phase 2 trial was found, so next stays null; DS-1103 is Phase 1 (no estimate used). IDeate-Lung02 guidance uses the company fiscal year, retained without converting it to a calendar period.",
+    "Gocatamig: a Phase 3 trial with durvalumab in SCLC (NCT07908537) is registered but not yet recruiting; phase kept at 2 per the October 2026 company presentation."
   ]
 }

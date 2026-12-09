@@ -125,9 +125,9 @@
       "ta": "Immunology",
       "origin": null,
       "next": {
-        "en": "Atopic dermatitis 52-week results",
-        "zh": "特应性皮炎52周结果",
-        "when": "2028"
+        "en": "Phase 2b PossibILity 52-week topline results in atopic dermatitis, brought forward to year-end 2027",
+        "zh": "IIb 期 PossibILity 特应性皮炎 52 周顶线结果,已提前至 2027 年底",
+        "when": "2027Q4"
       },
       "src": "https://www.ucb.com/our-science/pipeline"
     },
@@ -246,6 +246,14 @@
     [
       "Alzforum: glovadalen (UCB-patented D1 PAM series)",
       "https://www.alzforum.org/therapeutics/glovadalen"
+    ],
+    [
+      "UCB IR update: galvokimig Phase 2b",
+      "https://ucb.com/Investors/IR-Update-Galvokimig-ph2b"
+    ],
+    [
+      "UCB H1 2026 pipeline overview",
+      "https://www.ucb.com/sites/default/files/2026-07/H1%20Pipeline%20Overview.pdf"
     ]
   ],
   "gaps": [
@@ -254,6 +262,8 @@
     "Code fields are null where not explicitly verified. Galvokimig is multispecific, represented by the allowed antibody modality.",
     "Approved products with only Phase 3 indication expansion studies, including bimekizumab and rozanolixizumab, are excluded under the brief's approved-asset rule.",
     "Rezanecel Phase 1/2 is represented as 2, based on the June 2026 acquisition release; planned Phase 3 initiation is not treated as underway. Cizutamig remains Phase 1 pending confirmation of Phase 2 initiation.",
-    "Bepranemab origin internal: UCB out-licensed it to Roche/Genentech in 2020 and regained global rights in 2024. Glovadalen internal per Alzforum (UCB-patented D1 PAM series; third-party source). Galvokimig origin remains unverified (null). Fenfluramine and STACCATO acquisition sources predate June 2026 and establish provenance only."
+    "Bepranemab origin internal: UCB out-licensed it to Roche/Genentech in 2020 and regained global rights in 2024. Glovadalen internal per Alzforum (UCB-patented D1 PAM series; third-party source). Galvokimig origin remains unverified (null). Fenfluramine and STACCATO acquisition sources predate June 2026 and establish provenance only.",
+    "Galvokimig next updated: UCB IR update says Phase 2b 52-week topline readout moved forward from 2028 to year-end 2027.",
+    "next not filled for fenfluramine (CDKL5 filed US March 2026/EU May 2026; no decision date stated) or glovadalen (H1 2026 pipeline: next steps under evaluation; no ongoing Phase 2 trial)."
   ]
 }

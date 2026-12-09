@@ -44,7 +44,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 ALKAZAR (NCT06765109) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 ALKAZAR(NCT06765109)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-12"
+      },
       "src": "https://www.gsk.com/en-gb/media/press-releases/nelkarmi-neladalkib-approved-in-the-us-for-previously-treated-advanced-alk-positive-non-small-cell-lung-cancer/"
     },
     {
@@ -62,7 +66,11 @@
       "phase": "3",
       "ta": "Metabolic",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 ZENITH-1 (F2–F3 MASH) (NCT07221227) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 ZENITH-1(F2–F3 期 MASH)(NCT07221227)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-03"
+      },
       "src": "https://www.gsk.com/en-gb/media/press-releases/gsk-showcases-progress-in-liver-portfolio-at-aasld-2026"
     },
     {
@@ -124,7 +132,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 BEHOLD-Ovarian03 (NCT07694427) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 BEHOLD-Ovarian03(NCT07694427)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-09"
+      },
       "src": "https://www.gsk.com/media/k3aasdat/q3-2026-pipeline-assets-and-clinical-trials-report-pdf.pdf"
     },
     {
@@ -142,7 +154,11 @@
       "phase": "3",
       "ta": "Respiratory",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 PERSIST ASTHMA-1 (NCT07780643) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 PERSIST ASTHMA-1(NCT07780643)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-02"
+      },
       "src": "https://www.gsk.com/media/k3aasdat/q3-2026-pipeline-assets-and-clinical-trials-report-pdf.pdf"
     },
     {
@@ -160,7 +176,11 @@
       "phase": "3",
       "ta": "Vaccines",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 immunogenicity trial (NCT07851246) (ClinicalTrials.gov estimate)",
+        "zh": "III 期免疫原性试验(NCT07851246)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-07"
+      },
       "src": "https://www.gsk.com/media/k3aasdat/q3-2026-pipeline-assets-and-clinical-trials-report-pdf.pdf"
     },
     {
@@ -178,7 +198,11 @@
       "phase": "2",
       "ta": "Immunology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2b food allergy trial (NCT07220811) (ClinicalTrials.gov estimate)",
+        "zh": "IIb 期食物过敏试验(NCT07220811)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-03"
+      },
       "src": "https://www.gsk.com/media/k3aasdat/q3-2026-pipeline-assets-and-clinical-trials-report-pdf.pdf"
     }
   ],
@@ -276,14 +300,38 @@
     [
       "GSK depemokimab EGPA Phase 3 release, Nov 25, 2026",
       "https://www.gsk.com/en-gb/media/press-releases/gsk-announces-positive-phase-iii-results-for-exdensur/"
+    ],
+    [
+      "ClinicalTrials.gov NCT06765109",
+      "https://clinicaltrials.gov/study/NCT06765109"
+    ],
+    [
+      "ClinicalTrials.gov NCT07221227",
+      "https://clinicaltrials.gov/study/NCT07221227"
+    ],
+    [
+      "ClinicalTrials.gov NCT07694427",
+      "https://clinicaltrials.gov/study/NCT07694427"
+    ],
+    [
+      "ClinicalTrials.gov NCT07780643",
+      "https://clinicaltrials.gov/study/NCT07780643"
+    ],
+    [
+      "ClinicalTrials.gov NCT07851246",
+      "https://clinicaltrials.gov/study/NCT07851246"
+    ],
+    [
+      "ClinicalTrials.gov NCT07220811",
+      "https://clinicaltrials.gov/study/NCT07220811"
     ]
   ],
   "gaps": [
     "The October 28, 2026 appendix reports 28 Phase I, 13 Phase II and 21 combined Phase III/registration assets; a separate Phase III/registration total split is not disclosed, so counts is null.",
-    "No specific next milestone was verified for efimosfermin, mocertatug rezetecan, felcorekibart, the mRNA flu vaccine or ozureprubart.",
+    "No company-stated readout date for neladalkib ALKAZAR, efimosfermin, mocertatug rezetecan, felcorekibart, the mRNA flu vaccine or ozureprubart (Q3 2026 roadmap lists programmes without dates per asset); next uses ClinicalTrials.gov primary-completion estimates (mRNA flu: Phase 3 immunogenicity study NCT07851246; ozureprubart: RAPT-sponsored Phase 2b).",
     "The IDRx, Aiolos, Hansoh and CureVac provenance releases predate June 2026; current stages use the October 2026 appendix and November liver update.",
     "Recently approved bepirovirsen, zidesamtinib (previously treated ROS1; its first-line filing is now a separate item) and the US dostarlimab rectal-cancer extension remain excluded. Efimosfermin is represented as other because it is an FGF21 protein analogue.",
-    "approved 2026-11-17: neladalkib (Nelkarmi; previously TKI-treated ALK-positive NSCLC, US accelerated approval), removed; kept as the ALKAZAR first-line Phase 3 programme (no readout date stated).",
+    "approved 2026-11-17: neladalkib (Nelkarmi; previously TKI-treated ALK-positive NSCLC, US accelerated approval), removed; kept as the ALKAZAR first-line Phase 3 programme.",
     "Depemokimab (Exdensur) EGPA Phase 3 OCEAN was positive on 2026-11-25 (filings planned H1 2027); not added as an item because it is a label expansion of an approved drug, but noted in watch."
   ]
 }

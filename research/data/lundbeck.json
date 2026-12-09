@@ -106,7 +106,11 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": null,
-      "next": null,
+      "next": {
+        "en": "Primary completion of BalanCeD Phase 2 Cushing's disease trial (NCT06471829) (ClinicalTrials.gov estimate)",
+        "zh": "BalanCeD 库欣病 II 期试验(NCT06471829)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-08"
+      },
       "src": "https://lundbeck-prod.adobemsbasic.com/global/our-science/pipeline"
     },
     {
@@ -124,7 +128,11 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of DARE2 Phase 2 (NCT07514858) (ClinicalTrials.gov estimate)",
+        "zh": "DARE2 II 期(NCT07514858)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-10"
+      },
       "src": "https://lundbeck-prod.adobemsbasic.com/global/our-science/pipeline"
     }
   ],
@@ -188,12 +196,20 @@
     [
       "Lundbeck AD/PD 2026 release: Lu AF28996 discovered by Lundbeck, March 2026",
       "https://www.morningstar.com/news/pr-newswire/20260316cg10623/lundbeck-advances-parkinsons-research-with-new-phase-1b-data-at-adpd-2026"
+    ],
+    [
+      "ClinicalTrials.gov NCT06471829 (BalanCeD Phase 2 Cushing's disease trial)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06471829"
+    ],
+    [
+      "ClinicalTrials.gov NCT07514858 (DARE2 Phase 2)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07514858"
     ]
   ],
   "gaps": [
     "No explicit company totals by phase verified; counts is null.",
-    "Origin of asedebart was not established in the reviewed sources; null. Eptinezumab and bocunebart (Lu AG09222) came with the 2019 Alder acquisition; those 2019 sources predate 2026-06 and are used for origin only. Lu AF28996 is internal per Lundbeck's March 2026 release (predates 2026-06).",
-    "No stated next milestone verified for eptinezumab's China registration, asedebart or Lu AF28996.",
+    "Origin of asedebart was not established in the reviewed sources (Lundbeck calls it 'Lundbeck's' antibody but does not say discovered in-house or licensed); null. Eptinezumab and bocunebart (Lu AG09222) came with the 2019 Alder acquisition; those 2019 sources predate 2026-06 and are used for origin only. Lu AF28996 is internal per Lundbeck's March 2026 release (predates 2026-06).",
+    "next not filled for eptinezumab's China registration (no decision date stated). Asedebart and Lu AF28996 next are ClinicalTrials.gov primary-completion estimates (BalanCeD in Cushing's disease, because the CAH trial's 2026-09 estimate has passed; DARE2), not company guidance.",
     "China registration is a geographic expansion of an approved medicine.",
     "The December 2024 Longboard acquisition release predates June 2026 and is used only for bexicaserin's historical origin."
   ]

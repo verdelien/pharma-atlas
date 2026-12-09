@@ -22,7 +22,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of TQB2102 Phase 3 HER2-low breast cancer trial (NCT06561607) (ClinicalTrials.gov estimate)",
+        "zh": "TQB2102 HER2 低表达乳腺癌 III 期试验(NCT06561607)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-01"
+      },
       "src": "https://www.en.sbpgroup.com/news-center/dynamic/25029.html"
     },
     {
@@ -37,7 +41,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of QL2107 Phase 3 PK-equivalence trial vs Keytruda (NCT07162883) (ClinicalTrials.gov estimate)",
+        "zh": "QL2107 对比 Keytruda 的 III 期药代动力学等效性试验(NCT07162883)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2026-12"
+      },
       "src": "https://euclinicaltrials.eu/ctis-public/view/2024-519883-42-00"
     }
   ],
@@ -95,6 +103,14 @@
     [
       "Cipla-issued QL2107 licensing release via PRNewswire, September 3, 2026",
       "https://www.prnewswire.com/news-releases/cipla-announces-exclusive-partnership-with-qilu-pharmaceutical-for-the-licensing-and-supply-of-biosimilar-to-keytruda-pembrolizumab-in-the-us-302869221.html"
+    ],
+    [
+      "ClinicalTrials.gov NCT06561607 (TQB2102 Phase 3 HER2-low breast cancer trial)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06561607"
+    ],
+    [
+      "ClinicalTrials.gov NCT07162883 (QL2107 Phase 3 PK-equivalence trial vs Keytruda)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07162883"
     ]
   ],
   "gaps": [
@@ -103,6 +119,6 @@
     "The Q2 transcript and press-release PDFs returned fetch errors, and the annual report timed out; the current Q2 presentation loaded successfully.",
     "Regulatory totals refer to generic filings and are not company counts by clinical phase.",
     "Both assets have Phase 3 programs in partner/global development. TQB2102 is filed in China, which is outside Cipla’s licensed territories; its phase here stays 3 rather than implying a Cipla-territory filing. QL2107-102 is a Phase 3 pharmacokinetic biosimilarity trial, not proof of a U.S. application.",
-    "No Cipla-territory next milestone/date was verified for either asset. QL2107 receptor-level target and specific licensed indications remain unverified; target is null. CTIS direct rendering was empty; indexed EMA registry text establishes phase."
+    "No Cipla-territory milestone was stated for either asset; next uses ClinicalTrials.gov primary-completion estimates of partner trials (TQB2102 HER2-low Phase 3; QL2107 Phase 3 PK study), not company guidance. QL2107 receptor-level target and specific licensed indications remain unverified; target is null. CTIS direct rendering was empty; indexed EMA registry text establishes phase."
   ]
 }

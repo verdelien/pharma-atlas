@@ -22,7 +22,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of KOMET-017 (NCT07007312) (ClinicalTrials.gov estimate)",
+        "zh": "KOMET-017(NCT07007312)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2031-11"
+      },
       "src": "https://www.kyowakirin.com/what_we_do/pipeline/index.html"
     },
     {
@@ -40,7 +44,11 @@
       "phase": "3",
       "ta": "Rare disease",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of AOBA (NCT06926491) (ClinicalTrials.gov estimate)",
+        "zh": "AOBA(NCT06926491)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-05"
+      },
       "src": "https://www.kyowakirin.com/what_we_do/pipeline/index.html"
     },
     {
@@ -58,7 +66,11 @@
       "phase": "3",
       "ta": "Rare disease",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of HURCULES (NCT06149403) (ClinicalTrials.gov estimate)",
+        "zh": "HURCULES(NCT06149403)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-03"
+      },
       "src": "https://www.kyowakirin.com/what_we_do/pipeline/index.html"
     },
     {
@@ -174,6 +186,18 @@
     [
       "Libmeldy Japan approval, November 30, 2026",
       "https://www.kyowakirin.com/media_center/news_releases/2026/pdf/e20261130_01.pdf"
+    ],
+    [
+      "Ziftomenib Phase 3 KOMET-017 NCT07007312 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07007312"
+    ],
+    [
+      "KK8398 Phase 3 AOBA NCT06926491 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06926491"
+    ],
+    [
+      "OTL-203 Phase 3 HURCULES NCT06149403 (ClinicalTrials.gov)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06149403"
     ]
   ],
   "gaps": [
@@ -181,6 +205,7 @@
     "Origin follows the company's In-House or Licensed classification, rather than original discovery before subsidiaries joined the group.",
     "OTL-201 is shown as Phase 2 on the company pipeline and described as Phase I/II-equivalent in results.",
     "Orchard's mechanism descriptions are undated and retain older proof-of-concept language; September/November 2026 Kyowa Kirin sources determine phases.",
-    "approved 2026-11-30: atidarsagene autotemcel (Libmeldy, OTL-200; metachromatic leukodystrophy, Japan), removed."
+    "approved 2026-11-30: atidarsagene autotemcel (Libmeldy, OTL-200; metachromatic leukodystrophy, Japan), removed.",
+    "next uses ClinicalTrials.gov primary-completion estimates for ziftomenib, infigratinib and OTL-203 (not company guidance). next remains null for tivozanib eyedrops (nAMD Phase 2 completed Sept 2026; DME trial estimate already past), OTL-201 (no active registered trial found) and Phase 1 KK2260/KK2845 (no stated milestone)."
   ]
 }

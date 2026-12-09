@@ -62,7 +62,11 @@
       "phase": "3",
       "ta": "Respiratory",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Windward Bio's global Phase 2 asthma trial Polaris (NCT07120503) (ClinicalTrials.gov estimate)",
+        "zh": "Windward Bio 全球 II 期哮喘试验 Polaris(NCT07120503)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-10"
+      },
       "src": "https://www.prnewswire.com/news-releases/kelun-biotech-announces-2026-interim-results-302852801.html"
     },
     {
@@ -80,7 +84,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 2 NSCLC trial with sac-TMT (NCT07697586) (ClinicalTrials.gov estimate)",
+        "zh": "联合 sac-TMT 的 NSCLC II 期试验(NCT07697586)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-08"
+      },
       "src": "https://www.prnewswire.com/news-releases/kelun-biotech-announces-2026-interim-results-302852801.html"
     },
     {
@@ -168,14 +176,23 @@
     [
       "Kelun-Biotech HKEX announcement, A400 manufacturing framework agreement, Dec 7, 2026",
       "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120701583.pdf"
+    ],
+    [
+      "ClinicalTrials.gov NCT07120503 (WIN378/SKB378 Polaris)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07120503"
+    ],
+    [
+      "ClinicalTrials.gov NCT07697586 (SKB264 + SKB118, NSCLC)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07697586"
     ]
   ],
   "gaps": [
     "Scope covers Kelun-Biotech's innovative pipeline; parent-company generics are not mapped. No complete company phase counts verified.",
     "China filing statuses and most phases use the August 2026 interim results; subsequent China regulatory decisions were not verified.",
     "SKB118 Phase 1/2 is represented as Phase 2; SKB378 asthma Phase 2/3 is represented as Phase 3, with COPD in Phase 2.",
-    "No stated next milestone verified for sac-TMT's China first-line filings, SKB378, SKB118 or SKB575.",
     "The January 2025 SKB378 disclosure predates June 2026 and is used only for historical joint-development origin.",
-    "December 2026 refresh: Kelun-Biotech's website blocks automated access; HKEX filings from 2026-11-18 to 2026-12-08 were reviewed. A Dec 7, 2026 filing restates that the A400 (lunbotinib) NDA is filed with commercialization expected in 1H 2027. The sac-TMT trial count comes from Merck's Dec 2, 2026 conference transcript."
+    "December 2026 refresh: Kelun-Biotech's website blocks automated access; HKEX filings from 2026-11-18 to 2026-12-08 were reviewed. A Dec 7, 2026 filing restates that the A400 (lunbotinib) NDA is filed with commercialization expected in 1H 2027. The sac-TMT trial count comes from Merck's Dec 2, 2026 conference transcript.",
+    "next not filled for sac-TMT first-line China filings (no stated NMPA decision date) or SKB575 (Phase 1).",
+    "SKB378 next uses Windward Bio's global Phase 2 asthma trial Polaris (ClinicalTrials.gov estimate), because Kelun's China Phase 2/3 trial was not found on ClinicalTrials.gov. SKB118 next uses the NCT07697586 estimate. Neither is company guidance."
   ]
 }

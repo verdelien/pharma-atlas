@@ -44,7 +44,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 GAD trial NCT07767903 (ClinicalTrials.gov estimate)",
+        "zh": "广泛性焦虑障碍(GAD)III 期试验 NCT07767903 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-10"
+      },
       "src": "https://www.otsuka.co.jp/en/research-and-development/pipeline/"
     },
     {
@@ -106,7 +110,11 @@
       "phase": "3",
       "ta": "Rare disease",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 PKU study (NCT06971731) (ClinicalTrials.gov estimate)",
+        "zh": "苯丙酮尿症(PKU)III 期研究(NCT06971731)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-03"
+      },
       "src": "https://www.otsuka.co.jp/en/research-and-development/pipeline/"
     },
     {
@@ -124,7 +132,11 @@
       "phase": "3",
       "ta": "Ophthalmology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 4FRONT-2 (NCT07064759, includes Japan) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 4FRONT-2(NCT07064759,包括日本)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-11"
+      },
       "src": "https://www.otsuka.co.jp/en/research-and-development/pipeline/"
     },
     {
@@ -164,7 +176,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 casdatifan + cabozantinib RCC study (NCT07011719) (ClinicalTrials.gov estimate)",
+        "zh": "casdatifan + cabozantinib 治疗肾细胞癌 III 期研究(NCT07011719)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-04"
+      },
       "src": "https://www.taiho.co.jp/en/science/pipeline/"
     },
     {
@@ -182,7 +198,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 STAR-121 (NCT05502237) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 STAR-121(NCT05502237)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-06"
+      },
       "src": "https://www.taiho.co.jp/en/science/pipeline/"
     },
     {
@@ -282,16 +302,41 @@
     [
       "TAS-205 discovery at Taiho, December 9, 2019",
       "https://www.taiho.co.jp/en/release/2019/20191209.html"
+    ],
+    [
+      "ClinicalTrials.gov record NCT07767903",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07767903"
+    ],
+    [
+      "ClinicalTrials.gov record NCT06971731",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06971731"
+    ],
+    [
+      "ClinicalTrials.gov record NCT07064759",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07064759"
+    ],
+    [
+      "ClinicalTrials.gov record NCT07011719",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07011719"
+    ],
+    [
+      "ClinicalTrials.gov record NCT05502237",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05502237"
+    ],
+    [
+      "Taiho release: TAS-205 Phase III did not meet primary endpoint (July 2025)",
+      "https://www.taiho.co.jp/en/release/2025/20250708.html"
     ]
   ],
   "gaps": [
     "No complete company-reported phase totals were verified; counts is null.",
     "ASTX030 discovery origin remains unverified.",
-    "No next milestone was verified for ulotaront, repinatrabit, zunibergene rocparvovec, casdatifan, domvanalimab or TAS-205. Ulefnersen has an undated regulatory discussion milestone.",
     "Methylone guidance concerns full-study completion, not a promised top-line release date.",
     "The April 2026 zipalertinib release and the 2025 integrated report and Taiho licence release predate June 2026; they establish the FDA target date, historical provenance and generic names. Current clinical stages are from September 2026 pipelines.",
     "No later company-confirmed zipalertinib action date was verified.",
     "The December 2019 Taiho release establishes TAS-205 internal discovery; current Phase 3 status comes from the September 2026 pipeline.",
-    "December 2026 origin pass: no Otsuka, Taiho or Astex source stating where ASTX030 (azacitidine/cedazuridine) was discovered was found; origin stays null."
+    "December 2026 origin pass: no Otsuka, Taiho or Astex source stating where ASTX030 (azacitidine/cedazuridine) was discovered was found; origin stays null.",
+    "Ulotaront: the schizophrenia Phase 3 (NCT06894212) reached primary completion October 2026 with no results announced as of early December 2026; next uses the earliest GAD Phase 3 estimate. Repinatrabit, zunibergene rocparvovec, casdatifan and domvanalimab next dates are ClinicalTrials.gov estimates, not company guidance. Ulefnersen has an undated regulatory discussion milestone.",
+    "TAS-205 (pizuglanstat): REACH-DMD (NCT04587908) missed its primary endpoint (Taiho release, July 8, 2025) and is completed, yet Taiho's pipeline still lists it as Phase III in Japan as of Sep 30, 2026; kept, next null (no stated milestone)."
   ]
 }

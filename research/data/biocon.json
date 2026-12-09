@@ -129,6 +129,7 @@
     "Pertuzumab and other already-approved biosimilars excluded from items; US portfolio page still labels pertuzumab under review, superseded by November 16 announcement.",
     "Rechecked November 2026 Q2 FY27 materials and the January oncology-portfolio disclosure. Direct pages/PDFs timed out or returned 502; indexed company text did not establish the three oncology biosimilars’ clinical phases, origins or future dates. These remain null.",
     "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
-    "Biosimilar origins set to internal as Biocon's own pipeline with no stated partner; semaglutide internal per Biocon's description of it as its 'vertically integrated drug product' (Q3 FY26 transcript, older than June 2026)."
+    "Biosimilar origins set to internal as Biocon's own pipeline with no stated partner; semaglutide internal per Biocon's description of it as its 'vertically integrated drug product' (Q3 FY26 transcript, older than June 2026).",
+    "next not filled: generic semaglutide filings have no stated regulatory decision dates; the three oncology biosimilars have undisclosed phases, so no ClinicalTrials.gov estimate applies."
   ]
 }

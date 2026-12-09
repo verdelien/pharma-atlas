@@ -22,7 +22,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "ENIGMA-TRS 1 Phase 3 topline 12-week data (Newron)",
+        "zh": "ENIGMA-TRS 1 III 期 12 周顶线数据(Newron)",
+        "when": "2027Q1"
+      },
       "src": "https://financialfilings.com/filings/eisai-co-ltd/interim-quarterly-report/2026/76086747/"
     },
     {
@@ -40,7 +44,11 @@
       "phase": "3",
       "ta": "Neuroscience",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of DIAN-TU Tau NexGen (NCT05269394) (ClinicalTrials.gov estimate)",
+        "zh": "DIAN-TU Tau NexGen(NCT05269394)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-04"
+      },
       "src": "https://media-us.eisai.com/2026-07-13-Eisai-Presents-Latest-Findings-Showed-Etalanetug-Reduced-Alzheimers-Disease-Tau-Tangle-Specific-Plasma-Biomarker-MTBR-tau243-at-Alzheimers-Association-International-Conference-R-AAIC-R-2026"
     },
     {
@@ -58,7 +66,11 @@
       "phase": "2",
       "ta": "Neuroscience",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of E2086 Phase 2 narcolepsy study (NCT07493265) (ClinicalTrials.gov estimate)",
+        "zh": "E2086 发作性睡病 II 期研究(NCT07493265)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-02"
+      },
       "src": "https://financialfilings.com/filings/eisai-co-ltd/interim-quarterly-report/2026/76086747/"
     },
     {
@@ -76,7 +88,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of MORAb-202 Phase 1/2 study (NCT04300556) (ClinicalTrials.gov estimate)",
+        "zh": "MORAb-202 I/II 期研究(NCT04300556)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2030-08"
+      },
       "src": "https://financialfilings.com/filings/eisai-co-ltd/interim-quarterly-report/2026/76086747/"
     },
     {
@@ -94,7 +110,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "co-developed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of E7386 Phase 1b/2 combination study (NCT04008797) (ClinicalTrials.gov estimate)",
+        "zh": "E7386 Ib/II 期联合用药研究(NCT04008797)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-03"
+      },
       "src": "https://financialfilings.com/filings/eisai-co-ltd/interim-quarterly-report/2026/76086747/"
     },
     {
@@ -112,7 +132,11 @@
       "phase": "2",
       "ta": "Immunology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of E6742 Phase 2 SLE study (NCT07515014) (ClinicalTrials.gov estimate)",
+        "zh": "E6742 系统性红斑狼疮 II 期研究(NCT07515014)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-08"
+      },
       "src": "https://financialfilings.com/filings/eisai-co-ltd/interim-quarterly-report/2026/76086747/"
     },
     {
@@ -198,6 +222,34 @@
     [
       "E2511 small molecule TrkA modulator: Eisai AD/PD poster, March 2024",
       "https://www.eisaimedicalinformation.com/-/media/Files/EisaiMedicalInformation/Neurology/Congress-Materials/ADPD-2024/Saxena-et-al_E2511-ADPD24-Poster_ver-6_FINAL.pdf?hash=e115b46b-6b50-4cef-905d-772ed2048de6"
+    ],
+    [
+      "ClinicalTrials.gov NCT05269394 (DIAN-TU Tau NexGen)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT05269394"
+    ],
+    [
+      "ClinicalTrials.gov NCT07493265 (E2086 Phase 2 narcolepsy study)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07493265"
+    ],
+    [
+      "ClinicalTrials.gov NCT04300556 (MORAb-202 Phase 1/2 study)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT04300556"
+    ],
+    [
+      "ClinicalTrials.gov NCT04008797 (E7386 Phase 1b/2 combination study)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT04008797"
+    ],
+    [
+      "ClinicalTrials.gov NCT07515014 (E6742 Phase 2 SLE study)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07515014"
+    ],
+    [
+      "Newron: ENIGMA-TRS 1 enrollment complete, topline Q1 2027 (Oct 22, 2026)",
+      "https://www.newron.com/news-and-media/regulatory-news/newron-completes-enrollment-pivotal-phase-3-enigma-trs-1-study"
+    ],
+    [
+      "Newron: FDA clinical hold update on ENIGMA-TRS 2 US sites (Oct 8, 2026)",
+      "https://www.newron.com/news-and-media/regulatory-news/newron-provides-update-fda-clinical-hold-and-phase-3-enigma-trs"
     ]
   ],
   "gaps": [
@@ -205,6 +257,8 @@
     "Etalanetug's phase 3 denotes a combined Phase II/III Tau NexGen trial, not a separate Phase III-only study. MORAb-202 Phase I/II and E7386 Phase Ib/II are represented as phase 2; subphases are compressed to the allowed schema.",
     "No company-reported totals by phase were verified; counts is null.",
     "Approved lecanemab, lemborexant, lenvatinib, taletrectinib and tasurgratinib were excluded: the reviewed pending geographic/formulation filings do not establish a major new indication filing. Lecanemab's asymptomatic-AD expansion remains Phase 3, not filed.",
-    "E2511 small molecule modality is explicit in the company March 2024 poster, older than June 2026; current phase remains Phase 1b in the November reference data. No company-stated future milestone dates were verified for the eight selected programs."
+    "E2511 small molecule modality is explicit in the company March 2024 poster, older than June 2026; current phase remains Phase 1b in the November reference data.",
+    "next for etalanetug, E2086, MORAb-202, E7386 and E6742 are ClinicalTrials.gov primary-completion estimates, not company guidance (MORAb-202 and E7386 trials are Phase 1/2). Evenamide next is partner Newron's stated ENIGMA-TRS 1 topline timing; an FDA clinical hold applies to US sites of ENIGMA-TRS 2 (Oct 2026).",
+    "next not filled for E2511 and E2025 (Phase 1; no company-stated milestone)."
   ]
 }

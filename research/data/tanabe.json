@@ -112,7 +112,11 @@
       "phase": "2",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 1/2 solid-tumour trial NCT06943521 (ClinicalTrials.gov estimate)",
+        "zh": "实体瘤 I/II 期试验 NCT06943521 主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-08"
+      },
       "src": "https://www.tanabe-pharma.com/en/develop/pipeline.html"
     },
     {
@@ -175,12 +179,19 @@
     [
       "ADC Therapeutics: Japan acceptance of loncastuximab filing, December 7, 2026",
       "https://ir.adctherapeutics.com/2026-12-07-ADC-Therapeutics-Licensing-Partner,-Tanabe-Pharma,-Receives-Acceptance-of-ZYNLONTA-Application-for-Relapsed-or-Refractory-DLBCL-in-Japan"
+    ],
+    [
+      "ClinicalTrials.gov NCT06943521 (MT-4561 Phase 1/2)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06943521"
     ]
   ],
   "gaps": [
     "No current quarterly results release located in company news; October pipeline and subsequent filing used.",
     "Pipeline table lags loncastuximab filing; filing announcement takes precedence. Mixed Phase 1/2 is represented as Phase 2.",
-    "No company phase totals or dated next milestones were verified. MT-3534 has no disclosed molecular target. ND0612 is described by its formulation and delivery mechanism.",
-    "The NeuroDerm wind-down release (November 19, 2026) does not state ND0612's status; ND0612 is kept as filed because the pipeline page still lists it as US filed. The loncastuximab Japanese filing was accepted per ADC Therapeutics (December 7, 2026); no decision date is stated."
+    "The NeuroDerm wind-down release (November 19, 2026) does not state ND0612's status; ND0612 is kept as filed because the pipeline page still lists it as US filed. The loncastuximab Japanese filing was accepted per ADC Therapeutics (December 7, 2026); no decision date is stated.",
+    "No company phase totals were verified. MT-3534 has no disclosed molecular target. ND0612 is described by its formulation and delivery mechanism.",
+    "next not filled for ND0612, loncastuximab tesirine and inebilizumab (IgG4-RD): filed, with no stated regulator decision date.",
+    "next not filled for MT-1803 (no active registered trial found on ClinicalTrials.gov; only completed BK1310 Phase 3 trials), unasnemab (NCT04683848 completed December 2024) and MT-3534 (Phase 1).",
+    "MT-4561 next is a ClinicalTrials.gov primary-completion estimate for its Phase 1/2 trial (NCT06943521), not company guidance."
   ]
 }

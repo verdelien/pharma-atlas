@@ -197,6 +197,7 @@
     "Targets for N1087 and the components of N0728 are not disclosed in the sources reviewed and are left null.",
     "All next-milestone dates for the Phase 3 trials are ClinicalTrials.gov primary-completion estimates, not company guidance; four of the five trials were 'not yet recruiting' as of December 2026.",
     "The chikungunya vaccine is a distribution/regulatory partnership (Bavarian Nordic manufactures; Eurofarma holds exclusive Brazil rights and files); 'licensed' reflects that arrangement. The 2027H2 launch timing is from the January 2026 deal release and was not restated in the July 2026 submission release.",
-    "eurofarma.com.br blocks automated browsing (Cloudflare); its pages were read through a text extractor."
+    "eurofarma.com.br blocks automated browsing (Cloudflare); its pages were read through a text extractor.",
+    "Final pass (Dec 2026): origin for N1087, EF190/N0999, the triple inhaler and N0728 still not stated in any opened source; left null."
   ]
 }

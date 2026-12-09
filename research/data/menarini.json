@@ -44,7 +44,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Phase 3 ELEGANT (NCT06492616) (ClinicalTrials.gov estimate)",
+        "zh": "III 期 ELEGANT(NCT06492616)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-08"
+      },
       "src": "https://www.menarini.com/content/dam/menarini-com/assets/about-us/documents/ITA_Company_Profile.pdf"
     },
     {
@@ -220,13 +224,17 @@
     [
       "Gan & Lee pipeline: bofanglutide among peptide-based biologics",
       "https://www.ganleepipeline.com/list/6"
+    ],
+    [
+      "ClinicalTrials.gov NCT06492616 (ELEGANT)",
+      "https://clinicaltrials.gov/study/NCT06492616"
     ]
   ],
   "gaps": [
     "No company-reported phase totals or current quarterly financial release verified for this private company.",
     "Bofanglutide modality (peptide) comes from licensor Gan & Lee's pipeline page, which lists it under peptide-based therapies.",
     "Bofanglutide Phase 3 refers to completed China pivotal development; a global program is planned with no stated start date.",
-    "No next milestone verified for MEN1611, MEN1309, MEN2312, MEN2501 or the elacestrant Phase 3 expansions.",
+    "Elacestrant next uses the ELEGANT ClinicalTrials.gov primary-completion estimate (no company date). No next for MEN1611 (registry primary completion April 2026 already passed, no new date) or Phase 1 MEN1309, MEN2312, MEN2501.",
     "MEN1611's Phase 2 breast cancer study is supported by a registry last updated March 2026, before June 2026; the company also lists earlier breast and colorectal studies.",
     "The October 5, 2026 company profile supports Phase 1 for MEN1309, MEN2312 and MEN2501, and Phase 3 for elacestrant ELEGANT/ADELA. It supersedes older profile phase labels.",
     "The 2014 MEN1309, 2018 MEN1611, 2020 elacestrant and January 2025 MEN2312 disclosures predate June 2026 and support historical origins only."

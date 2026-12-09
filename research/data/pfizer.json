@@ -68,7 +68,11 @@
       "phase": "3",
       "ta": "Metabolic",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of VESPER-4 (NCT07311850) (ClinicalTrials.gov estimate)",
+        "zh": "VESPER-4(NCT07311850)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-09"
+      },
       "src": "https://cdn.pfizer.com/pfizercom/product-pipeline/Q3%202026%20Pipeline%20Update_vfinal.pdf?VersionId=Ltaaulsg1IHmJvxHRLx.OXa.0v9KLY.4"
     },
     {
@@ -86,7 +90,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "licensed",
-      "next": null,
+      "next": {
+        "en": "Primary completion of Symbiotic-Lung-01 (NCT07222566) (ClinicalTrials.gov estimate)",
+        "zh": "Symbiotic-Lung-01(NCT07222566)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-02"
+      },
       "src": "https://cdn.pfizer.com/pfizercom/product-pipeline/Q3%202026%20Pipeline%20Update_vfinal.pdf?VersionId=Ltaaulsg1IHmJvxHRLx.OXa.0v9KLY.4"
     },
     {
@@ -104,7 +112,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "acquired",
-      "next": null,
+      "next": {
+        "en": "Primary completion of sigvotatug vedotin + pembrolizumab first-line Phase 3 (NCT06758401) (ClinicalTrials.gov estimate)",
+        "zh": "sigvotatug vedotin + pembrolizumab 一线 III 期试验(NCT06758401)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2028-09"
+      },
       "src": "https://cdn.pfizer.com/pfizercom/product-pipeline/Q3%202026%20Pipeline%20Update_vfinal.pdf?VersionId=Ltaaulsg1IHmJvxHRLx.OXa.0v9KLY.4"
     },
     {
@@ -122,7 +134,11 @@
       "phase": "3",
       "ta": "Oncology",
       "origin": "internal",
-      "next": null,
+      "next": {
+        "en": "Primary completion of FourLight-3 (NCT06760637) (ClinicalTrials.gov estimate)",
+        "zh": "FourLight-3(NCT06760637)主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2029-01"
+      },
       "src": "https://cdn.pfizer.com/pfizercom/product-pipeline/Q3%202026%20Pipeline%20Update_vfinal.pdf?VersionId=Ltaaulsg1IHmJvxHRLx.OXa.0v9KLY.4"
     },
     {
@@ -248,15 +264,31 @@
     [
       "Tivunatamig Phase 3 Symbiotic-GU-07 (urothelial)",
       "https://clinicaltrials.gov/study/NCT07954882"
+    ],
+    [
+      "ClinicalTrials.gov NCT07311850 (VESPER-4)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07311850"
+    ],
+    [
+      "ClinicalTrials.gov NCT07222566 (Symbiotic-Lung-01)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT07222566"
+    ],
+    [
+      "ClinicalTrials.gov NCT06758401 (sigvotatug vedotin + pembrolizumab first-line Phase 3)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06758401"
+    ],
+    [
+      "ClinicalTrials.gov NCT06760637 (FourLight-3)",
+      "https://clinicaltrials.gov/api/v2/studies/NCT06760637"
     ]
   ],
   "gaps": [
     "Discovery origin remains unverified for the 25-valent pneumococcal vaccine; origin is null.",
-    "No next company milestone/date was verified for Lyme vaccine, ritlecitinib, berobenatide, sigvotatug vedotin, atirmociclib or the 25-valent pneumococcal vaccine.",
+    "next not filled for the Lyme vaccine (EU filing; no decision date stated) or the 25-valent pneumococcal vaccine (its Phase 3 infant trials on ClinicalTrials.gov list only the code 'PG4', which could not be tied to PF-07872412). next for berobenatide, tivunatamig, sigvotatug vedotin and atirmociclib are ClinicalTrials.gov primary-completion estimates, not company guidance.",
     "The Metsera and 3SBio transaction releases predate 2026-06 and are used for historical origin/rights only; stages come from November 2026.",
     "The July/November reporting of sigvotatug is reconciled by retaining the ongoing first-line Phase 3 program and flagging the failed second-line trial. The pipeline snapshot includes additional indications and is not a count of distinct drugs.",
     "The 2025 Form 10-K predates June 2026 and supports sigvotatug acquisition provenance only.",
     "The ritlecitinib development code was not verified and is null. FDA acceptance of the vitiligo sNDA (December 2, 2026) resolves the earlier registration-vs-intent-to-submit discrepancy; the 2H 2027 PDUFA timing comes from trade press because Pfizer's release was bot-blocked.",
-    "Tivunatamig's Q4 2026 guidance to start two more Phase 3 trials: the pMMR endometrial study (NCT07578649) is recruiting and the urothelial study (NCT07954882, registered November 24, 2026) is not yet recruiting; no new company-stated milestone was verified, so next is null."
+    "Tivunatamig's Q4 2026 guidance to start two more Phase 3 trials: the pMMR endometrial study (NCT07578649) is recruiting and the urothelial study (NCT07954882, registered November 24, 2026) is not yet recruiting."
   ]
 }
