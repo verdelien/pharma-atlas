@@ -137,7 +137,7 @@
       },
       "phase": "3",
       "ta": "Infectious disease",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Two Phase 3 HIV PrEP study readouts",
         "zh": "两项III期HIV PrEP研究数据读出",
@@ -218,11 +218,15 @@
     [
       "Moderna Q3 2026 results release (SEC exhibit 99.1)",
       "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/exhibit9912026q3pressrelea.htm"
+    ],
+    [
+      "Merck CROI 2024 poster: \"We have invented\" MK-8527",
+      "https://www.croiconference.org/wp-content/uploads/sites/2/posters/2024/638.pdf"
     ]
   ],
   "gaps": [
     "No complete company-published phase-count series was verified; counts is null and no counts were derived from the selected items.",
-    "Alimatravir discovery origin remains unverified; null. No next milestone established for the other Phase 3 assets. Alimatravir's 2027 readout guidance is from August 2026.",
+    "Alimatravir origin is internal per Merck's CROI 2024 discovery poster. No next milestone established for the other Phase 3 assets. Alimatravir's 2027 readout guidance is from August 2026.",
     "Remigromig is described as Phase 2/3; phase 3 follows its placement in the November company pipeline PDF. The MSD pipeline page describes it as a tri-specific antibody, so modality is trispecific.",
     "Ifinatamab deruxtecan is Phase 3 rather than reg after voluntary BLA withdrawal. Patritumab deruxtecan uses breast cancer as its current Phase 3 indication, not an obsolete lung-cancer filing.",
     "Sac-TMT license origin is described in the opened TroFuse-005 release; dates are target dates, not guaranteed approvals.",

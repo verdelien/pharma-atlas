@@ -71,7 +71,7 @@
       },
       "phase": "3",
       "ta": "Infectious disease",
-      "origin": null,
+      "origin": "licensed",
       "next": null,
       "src": "https://s29.q4cdn.com/585078350/files/doc_financials/2026/q3/GILD-Q326-Prepared-Remarks-29-October-2026.pdf"
     },
@@ -177,7 +177,7 @@
       },
       "phase": "2",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://s29.q4cdn.com/585078350/files/doc_financials/2026/q3/GILD-Q326-Prepared-Remarks-29-October-2026.pdf"
     },
@@ -276,11 +276,19 @@
     [
       "Immunomedics acquisition completed including TROP-2 ADC Trodelvy, October 2020",
       "https://www.gilead.com/news/news-details/2020/gilead-sciences-completes-acquisition-of-immunomedics-inc"
+    ],
+    [
+      "Gilead licenses Rockefeller HIV bNAbs (2020)",
+      "https://www.gilead.com/news/news-details/2020/gilead-sciences-licenses-portfolio-of-hiv-antibodies-from-the-rockefeller-university"
+    ],
+    [
+      "J Med Chem: discovery of edecesertib by Gilead (PubMed)",
+      "https://pubmed.ncbi.nlm.nih.gov/40375634/"
     ]
   ],
   "gaps": [
     "reg is null within counts because no separate company registration count was verified; 24/12/13 are company-reported clinical programs and must not be interpreted as deduplicated assets.",
-    "Origins were not verified for the LEN/teropavimab/zinlirvimab combination, GS-3242/LEN combination and edecesertib; their origins are null. Separate codes for anito-cel, ISL/LEN, the three-drug regimen and edecesertib were not verified.",
+    "LEN/teropavimab/zinlirvimab set licensed because the two bNAbs were licensed from Rockefeller University (lenacapavir is Gilead's own). GS-3242/LEN origin remains unverified (null). Separate codes for anito-cel, ISL/LEN, the three-drug regimen and edecesertib were not verified.",
     "GS-3242/LEN oral and injectable Phase 2 programs are consolidated into one entry; individual broadly neutralizing antibodies are not duplicated.",
     "Gamgertamig is acquired via Ouro and subsequently co-developed with Lakefront. June's company release labels it Phase 2, whereas Q3 remarks discuss Phase 1 data; phase 2 follows the explicit development-stage statement, not the phase of the next data presentation.",
     "The April 2026 Arcellx acquisition source predates 2026-06 and is used for provenance only; current regulatory status uses October remarks. GS-8824 remains Phase 1 despite its strategic importance.",

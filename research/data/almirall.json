@@ -177,6 +177,7 @@
     "Origin of the anti-IL-13/OX40L bispecific remains unverified. Lebrikizumab, anti-IL-1RAP, anti-IL-21, IL-2muFc and readthrough-inducer licenses are explicit in company materials; source releases from 2023/2025 and the February 2026 deck predate 2026-06 and are used for provenance/mechanism only.",
     "The November release forecasts first PoC readouts this quarter without allocating them by molecule; no asset-specific readout date is inferred. Other next milestones remain null.",
     "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
-    "December 2026 refresh: IL-2mu-Fc Phase II AD met its primary endpoint (Nov 26, 2026). Start of the planned SLE and pyoderma gangrenosum proof-of-concept studies not yet confirmed by 2026-12-08; next milestones kept. Lebrikizumab paediatric EU decision not yet announced."
+    "December 2026 refresh: IL-2mu-Fc Phase II AD met its primary endpoint (Nov 26, 2026). Start of the planned SLE and pyoderma gangrenosum proof-of-concept studies not yet confirmed by 2026-12-08; next milestones kept. Lebrikizumab paediatric EU decision not yet announced.",
+    "December 2026 origin pass: anti-IL-13/OX40L bispecific origin still unresolved; Almirall lists both an EpimAb FIT-Ig bispecific licence and a Simcere multispecific partnership, and no source ties this molecule to either."
   ]
 }

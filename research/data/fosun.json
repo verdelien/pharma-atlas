@@ -21,7 +21,7 @@
       },
       "phase": "reg",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505529.PDF"
     },
@@ -39,7 +39,7 @@
       },
       "phase": "3",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "licensed",
       "next": null,
       "src": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505529.PDF"
     },
@@ -93,7 +93,7 @@
       },
       "phase": "2",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225505529.PDF"
     },
@@ -202,6 +202,18 @@
     [
       "Luvometinib adult NF1-PN NMPA approval, September 3, 2026",
       "https://fosunpharma.com/content/details37_16796.html"
+    ],
+    [
+      "Foritinib (SAF-189) independently developed, March 10, 2025",
+      "https://fosunpharma.com/en/content/details37_16133.html"
+    ],
+    [
+      "HLX22 developed by Henlius under license from AbClon (Alligator page)",
+      "https://alligatorbioscience.se/en/research-and-development/pipeline/hlx22/"
+    ],
+    [
+      "XH-S003 independently developed, March 13, 2025",
+      "https://fosunpharma.com/en/content/details37_16143.html"
     ]
   ],
   "gaps": [
@@ -211,6 +223,7 @@
     "AR1001 POLARIS-AD results were disclosed November 16/17, so the obsolete 2026H2 readout was removed. The prespecified monotherapy population met its significance threshold; the overall population did not. No subsequent dated milestone was verified. The November 17 filing says the expanded global option had not been exercised.",
     "HLX43 has an international Phase 2/3 squamous-NSCLC study initiated in May 2026, mapped to 3; this does not establish that every cohort has entered Phase 3. Other solid-tumor trials remain Phase 2. Origins for foritinib, HLX22 and FXS6837 remain null; internal origins were verified for luvometinib, HLX43 and FXS7553. Parent 2025 review predates June 2026 and is used only for provenance.",
     "approved 2026-08-27: velinotamig (GR1803) (relapsed/refractory multiple myeloma after 3+ lines, China conditional approval), removed.",
-    "approved 2026-09-03: luvometinib (adult NF1 plexiform neurofibromas, China), removed."
+    "approved 2026-09-03: luvometinib (adult NF1 plexiform neurofibromas, China), removed.",
+    "Origins: foritinib and FXS6837 (XH-S003) internal per Fosun 'independently developed' releases (March 2025); HLX22 licensed from AbClon per Alligator Bioscience (AbClon partner) page."
   ]
 }

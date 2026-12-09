@@ -54,7 +54,7 @@
     {
       "name": "utreglutide",
       "code": "GL0034",
-      "modality": null,
+      "modality": "peptide",
       "target": {
         "en": "GLP-1 receptor agonist",
         "zh": "GLP-1受体激动剂"
@@ -154,15 +154,19 @@
     [
       "Utreglutide name confirmation, November 12, 2025",
       "https://sunpharma.com/wp-content/uploads/2025/11/PR-AHA-25.pdf"
+    ],
+    [
+      "GL0034 pharmacology paper (Sun Pharma co-authors): GLP-1-based polypeptide with acyl group",
+      "https://pubmed.ncbi.nlm.nih.gov/35676825"
     ]
   ],
   "gaps": [
     "Counts is null: Sun reports five novel clinical entities but no complete phase-count breakdown. The four unapproved assets explicitly named in the latest innovative-medicines table are included; no fifth unapproved asset was inferred.",
     "Ilumya psoriatic arthritis is excluded because the October 2026 release confirms US approval. Lerodalcibep was not assigned an unverified regulatory stage in Sun territories.",
     "No dates were disclosed for Nidlegy approval/launch, Fibromun Phase 3 initiation or MM-II partnering. Q4 FY27 for Organon is a fiscal quarter and is preserved as such in watch.",
-    "GL0034 precise modality was not explicitly established in the opened sources and is null. Nidlegy and Fibromun immunocytokine fusion proteins and MM-II liposomes are mapped to other.",
+    "GL0034 modality (peptide) comes from the 2022 peer-reviewed pharmacology paper co-authored by Sun Pharma (a native-GLP-1-based polypeptide with an albumin-binding acyl group), not a company release. Nidlegy and Fibromun immunocytokine fusion proteins and MM-II liposomes are mapped to other.",
     "Fibromun is Phase 2 per the latest Sun table, despite older releases describing pivotal/Phase III trials. Nidlegy is reg based on the latest EMA filing row and documented MAA validation; no approval date was verified.",
     "Supporting sources older than 2026-06: Nidlegy mechanism/rights (July 2024), Fibromun mechanism/licensing (October 2024), MM-II mechanism/collaboration (April 2025), GL0034 internal discovery (June 2020), and utreglutide naming (November 2025). Stages and milestones use October 2026 materials.",
-    "The October 2026 pipeline also lists regulatory filing as the next glioblastoma milestone for Fibromun, without a date. GL0034 modality remains null because the reviewed company releases do not explicitly identify its molecular format."
+    "The October 2026 pipeline also lists regulatory filing as the next glioblastoma milestone for Fibromun, without a date."
   ]
 }

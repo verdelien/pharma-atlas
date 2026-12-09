@@ -21,7 +21,7 @@
       },
       "phase": "reg",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "IMNM sBLA planned by year-end 2026; paediatric gMG FDA decision February 2027; ITP data 2027H1 and Sjogren data 2027H2",
         "zh": "计划于 2026 年底前提交 IMNM sBLA;儿童 gMG 的 FDA 决定预计 2027 年 2 月作出;ITP 数据预计 2027 年上半年公布,干燥综合征数据预计 2027 年下半年公布",
@@ -43,7 +43,7 @@
       },
       "phase": "3",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "MMN Phase 3 EMPASSION met its primary endpoint (December 2, 2026); topline CIDP Phase 3 EMVIGORATE and EMNERGIZE results expected 2027H2",
         "zh": "MMN III 期EMPASSION研究达到主要终点(2026年12月2日);CIDP III 期EMVIGORATE和EMNERGIZE顶线结果预计于2027年下半年公布",
@@ -87,7 +87,7 @@
       },
       "phase": "2",
       "ta": "Rare disease",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Begin Phase 3 CMS study",
         "zh": "启动CMS III期研究",
@@ -109,7 +109,7 @@
       },
       "phase": "2",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://argenx.com/news/2026/press-release-3386023"
     },
@@ -127,7 +127,7 @@
       },
       "phase": "1",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Complete Phase 1 evaluation",
         "zh": "完成I期评估",
@@ -156,7 +156,7 @@
     {
       "name": "TSP-101",
       "code": null,
-      "modality": null,
+      "modality": "antibody",
       "target": {
         "en": "Fn14 inhibitor",
         "zh": "Fn14抑制剂"
@@ -167,7 +167,7 @@
       },
       "phase": "1",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "co-developed",
       "next": null,
       "src": "https://argenx.com/news/2026/press-release-3386023"
     }
@@ -242,14 +242,22 @@
     [
       "EMPASSION topline results, December 2, 2026",
       "https://argenx.com/news/2026/press-release-3413643"
+    ],
+    [
+      "2025 Form 20-F: wholly owned pipeline; all candidates emerged from IIP",
+      "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000032/argx-20251231.htm"
+    ],
+    [
+      "Tensegrity: TSP-101 human anti-Fn14 mAb, joint development and option agreement, January 14, 2026",
+      "https://tensegritypharma.com/news/tensegrity-pharma-signs-research-collaboration-agreement-with-argenx-on-tsp-101"
     ]
   ],
   "gaps": [
     "Phase-by-phase company totals were not verified; counts is null. The interactive pipeline rendered no results in the browser; its downloadable chart and dated filings were also reviewed.",
     "FB102 remains phase 2 because Phase 3 is planned; adimanebart remains phase 2 because CMS Phase 3 initiation was still prospective in the October update.",
     "ARGX-118 and TSP-101 phase 1 status follows the October update, superseding earlier preclinical entries. Airway inflammation and FcRn target are supported by the pipeline descriptions.",
-    "ARGX-124 and TSP-101 lead disease indications are undisclosed; the indication text explicitly records this absence. Their modalities remain null. Empasiprubart, adimanebart, ARGX-121 and ARGX-118 are explicitly described as antibodies in company materials.",
-    "Origins other than acquired FB102 and co-developed ARGX-118 remain unverified. The ARGX-118 page explicitly describes collaboration with Prof. Bart Lambrecht. FB102 Phase 3 timing is unspecified; other undisclosed codes remain null.",
+    "ARGX-124 and TSP-101 lead disease indications are undisclosed; the indication text records this absence. ARGX-124 modality remains null (described only as an FcRn pipeline candidate). Empasiprubart, adimanebart, ARGX-121 and ARGX-118 are explicitly described as antibodies in company materials.",
+    "Origins: efgartigimod, empasiprubart, adimanebart, ARGX-121 and ARGX-124 are internal per the 2025 20-F (wholly owned pipeline; every candidate emerged from argenx IIP collaborations with academic researchers). TSP-101 is co-developed: Tensegrity-originated antibody under a January 2026 joint research/development agreement with an argenx acquisition option (not reported as exercised). FB102 acquired; ARGX-118 co-developed per its page. FB102 Phase 3 timing is unspecified; other undisclosed codes remain null.",
     "Efgartigimod is represented once, combining the filed oMG/paediatric gMG uses with major Phase 3/registrational new indications. Its phase is reg for the highest verified stage; IMNM is not yet filed. IMNM filing and paediatric review dates follow Q3 results; Sjogren UNITY timing follows the half-year filing, without a newer verified forecast.",
     "Primary ITP is already approved in Japan, but the selected ADVANCE-NEXT development concerns further registration. No new item is created for an already approved adult gMG/CIDP use or delivery-device change. The February 2027 FDA date concerns paediatric gMG, not ocular MG.",
     "The January 2026 corporate presentation predates 2026-06 and is used only for ARGX-121 antibody modality; Phase 2 status follows the October update.",

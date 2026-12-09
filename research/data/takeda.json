@@ -75,7 +75,7 @@
       },
       "phase": "3",
       "ta": "Hematology",
-      "origin": null,
+      "origin": "licensed",
       "next": null,
       "src": "https://assets-dam.takeda.com/image/upload/v1793241392/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_Pipeline_table_en.pdf"
     },
@@ -206,14 +206,19 @@
     [
       "FY2025 filing: Nimbus acquisition provenance",
       "https://www.sec.gov/Archives/edgar/data/1395064/000139506425000095/tak-20250331.htm"
+    ],
+    [
+      "Mezagitamab from BioInvent n-CoDeR library, sublicensed via XOMA, April 8, 2025",
+      "https://www.bioinvent.com/en/press/bioinvent-receives-milestone-payment-takeda-moves-mezagitamab-phase-3-2317912"
     ]
   ],
   "gaps": [
     "No complete company-reported phase-count series was verified; counts is null rather than a manual tally.",
-    "Origin was not verified for TAK-881, mezagitamab and TAK-360; these origins are null. TAK-360 has no separate verified generic name or alternative code.",
+    "TAK-360 has no separate verified generic name or alternative code.",
     "Dated next milestones were not verified for most selected assets. TAK-928 has an announced Phase 3 study expansion without a stated date. Arcotatug's Japan filing is explicitly FY2027 (April 2027–March 2028), so next.when is null to avoid mislabeling it as calendar 2027.",
     "Already approved uses, regional-only filings of approved indications (including rusfertide in the EU), and unexercised option assets were excluded. TAK-881 is a new investigational formulation; vedolizumab's filed pediatric expansion was not selected within the eight-asset shortlist.",
     "The FY2025 SEC filing predates 2026-06 and is used only for the historical Nimbus/zasocitinib acquisition, not current development status.",
-    "Protein replacement and ligand-trap modalities are mapped to other because the allowed vocabulary has no recombinant/plasma protein category."
+    "Protein replacement and ligand-trap modalities are mapped to other because the allowed vocabulary has no recombinant/plasma protein category.",
+    "Mezagitamab origin set to licensed: BioInvent states it was identified from BioInvent's n-CoDeR library and Takeda holds a sublicense via XOMA (April 2025 partner release). TAK-881 and TAK-360 origins remain unverified (TAK-881 uses Halozyme's rHuPH20; no provenance statement found)."
   ]
 }

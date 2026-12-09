@@ -30,10 +30,10 @@
       "loe": [
         {
           "region": "EU",
-          "value": null,
-          "note": "No EU entry date verified from the company 2025 10-K or the wider sources searched.",
-          "src": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm",
-          "note_zh": "从公司2025年10-K或所检索的其他更广泛来源中,未核实欧盟进入日期。"
+          "value": "2031-12",
+          "note": "SPC expiry, not an announced biosimilar launch date: Luxembourg SPC LUC00071 (guselkumab, basic patent EP 06846836.2, owner Janssen Biotech) expires 2031-12-28. National register; other EU SPCs assumed parallel but not checked.",
+          "src": "https://patent.public.lu/fo-eregister-view/search/details/LUC00071_SPC/0/0/1/10/0/0/0/null_en_null/KHRpdGVsOihndXNlbGt1bWFiICkgQU5EIChyZWNodHNvb3J0OlNQQyApKSBBTkQgcGF0ZW50UmVjb3JkU2VxOjE=",
+          "note_zh": "这是 SPC 到期日,不是已公布的生物类似药上市日:卢森堡 SPC LUC00071(guselkumab,基础专利 EP 06846836.2,权利人 Janssen Biotech)于 2031-12-28 到期。来自国家登记簿;其他欧盟国家的 SPC 推定同步,但未逐一核对。"
         }
       ]
     },
@@ -42,10 +42,10 @@
       "loe": [
         {
           "region": "EU",
-          "value": null,
-          "note": "No EU entry date verified from the company 2025 10-K or the wider sources searched.",
-          "src": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm",
-          "note_zh": "从公司2025年10-K或所检索的其他更广泛来源中,未核实欧盟进入日期。"
+          "value": "2032-03",
+          "note": "SPC expiry, not an announced generic launch date: Luxembourg SPC LUC00123 (apalutamide, basic patent EP 11163948.0, owner Regents of the University of California) expires 2032-03-27. National register; other EU SPCs not checked.",
+          "src": "https://patent.public.lu/fo-eregister-view/search/detailsType/LUC00123/SPC",
+          "note_zh": "这是 SPC 到期日,不是已公布的仿制药上市日:卢森堡 SPC LUC00123(apalutamide,基础专利 EP 11163948.0,权利人 Regents of the University of California)于 2032-03-27 到期。来自国家登记簿;其他欧盟国家的 SPC 未核对。"
         }
       ]
     }

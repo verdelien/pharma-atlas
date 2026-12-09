@@ -83,7 +83,7 @@
       },
       "phase": "2",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://assets.neurocrine.com/asset/a9f841e9-6ace-4563-9287-20e0d7694c3c/NeurocrinePipelineChart_110326.pdf"
     },
@@ -137,7 +137,7 @@
       },
       "phase": "1",
       "ta": "Rare disease",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://assets.neurocrine.com/asset/a9f841e9-6ace-4563-9287-20e0d7694c3c/NeurocrinePipelineChart_110326.pdf"
     },
@@ -155,7 +155,7 @@
       },
       "phase": "1",
       "ta": "Metabolic",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://assets.neurocrine.com/asset/a9f841e9-6ace-4563-9287-20e0d7694c3c/NeurocrinePipelineChart_110326.pdf"
     },
@@ -232,11 +232,23 @@
     [
       "Q3 SEC filing",
       "https://www.sec.gov/Archives/edgar/data/914475/000091447526000054/nbix-20260930.htm"
+    ],
+    [
+      "Neurocrine Jan 2026 release: NBI-1065890 discovered and developed internally",
+      "https://neurocrine.gcs-web.com/node/22646/pdf"
+    ],
+    [
+      "Neurocrine June 2025 release: NBIP-01435 from Sentia research collaboration, Neurocrine exclusive rights",
+      "https://www.prnewswire.com/news-releases/neurocrine-biosciences-announces-initiation-of-phase-1-clinical-study-evaluating-nbip-01435-a-long-acting-corticotropin-releasing-factor-type-1-receptor-antagonist-302494787.html"
+    ],
+    [
+      "Neurocrine May 2026 release: NBIP-2118 internally discovered",
+      "https://neurocrine.gcs-web.com/node/22901/pdf"
     ]
   ],
   "gaps": [
     "No company-reported phase totals found; unverified full codes remain in company shorthand.",
-    "Origins of NBI-890, NBIP-1435 and NBIP-2118 were not established; null. Osavampator is licensed from Takeda; NBI-355 is covered by the Xenon collaboration.",
+    "NBI-890 and NBIP-2118 are internally discovered per Neurocrine releases. NBIP-1435 came from a 2021 research collaboration with Sentia Medical Sciences with exclusive Neurocrine rights (10-K calls it an internal discovery collaboration); recorded as internal. Osavampator is licensed from Takeda; NBI-355 is covered by the Xenon collaboration.",
     "The November chart identifies NBIP-1968 as a proprietary GIP/GLP-1-preferring triple agonist with lighter glucagon activity.",
     "No stated next milestones verified for early assets; Phase 3 readouts remain guided to 2027 without a quarter."
   ]

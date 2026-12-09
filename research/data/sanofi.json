@@ -49,7 +49,7 @@
       },
       "phase": "3",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "acquired",
       "next": {
         "en": "Phase 3 CIDP data and US/EU submission",
         "zh": "III期CIDP数据及美国/欧盟申报",
@@ -93,7 +93,7 @@
       },
       "phase": "3",
       "ta": "Respiratory",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Phase 2 high-risk asthma data",
         "zh": "II期高风险哮喘数据",
@@ -258,14 +258,23 @@
     [
       "Insmed acquisition agreement, November 24, 2026",
       "https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-24-06-30-00-3409002"
+    ],
+    [
+      "BioPharma Dive, June 10, 2026: riliprubart acquired with Bioverativ (2018); failed a late-stage CIDP study",
+      "https://www.biopharmadive.com/news/sanofi-rilipubart-cidp-fail-vigil/822472/"
+    ],
+    [
+      "Tech Lane Ghent: lunsekimig discovered and developed at Sanofi Ghent",
+      "https://techlanetour.be/sanofi"
     ]
   ],
   "gaps": [
     "Unverified development codes are null. Elenestinib has no verified next milestone or date in the reviewed sources, so next is null.",
     "Frexalimab and duvakitug 2028 timing and programme discontinuations are stated in the company-hosted call transcript; the results website cautions that its transcript may contain errors.",
     "Lunsekimig's selected stage is Phase 3 COPD; its dated next milestone refers to a separate Phase 2 high-risk asthma programme. COPD readouts were indicated for 2029 in the transcript.",
-    "Origins remain unverified for riliprubart, lunsekimig and brivekimig. Historical licensing/acquisition sources predate June 2026; current phases and milestones use Q3 2026 materials. Efdoralprin alfa is a fusion protein, mapped to other.",
+    "Brivekimig origin remains unverified: Sanofi's Q3 2026 collaborations slide lists no partner for it, but no source states where it was discovered. Riliprubart (acquired with Bioverativ) comes from BioPharma Dive. Lunsekimig (discovered at Sanofi Ghent) comes from a Ghent Tech Lane partner page, not a Sanofi release. Historical licensing/acquisition sources predate June 2026; current phases and milestones use Q3 2026 materials. Efdoralprin alfa is a fusion protein, mapped to other.",
     "approved 2026-11-18: venglustat (Infilbray, neurological manifestations of Type 3 Gaucher disease, US), removed; EU/Japan decisions still pending.",
-    "Insmed assets (TPIP, brensocatib) are not added as items because the acquisition had not closed by 2026-12-08."
+    "Insmed assets (TPIP, brensocatib) are not added as items because the acquisition had not closed by 2026-12-08.",
+    "BioPharma Dive (June 10, 2026) reports that riliprubart failed one late-stage CIDP study. The Q3 2026 pipeline still lists Phase 3 VITALIZE, so the riliprubart phase/next fields should be re-checked in the next refresh (not changed in this origin pass)."
   ]
 }

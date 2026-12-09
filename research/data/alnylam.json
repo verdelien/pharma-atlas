@@ -21,7 +21,7 @@
       },
       "phase": "3",
       "ta": "Cardiovascular",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Potential ATTR-CM launch by 2030, subject to positive data and regulatory approval",
         "zh": "若数据积极并获监管批准,ATTR-CM有望于2030年前上市",
@@ -61,7 +61,7 @@
       },
       "phase": "2",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://investors.alnylam.com/press-release?id=db6ecd67-f517-425f-ab01-177f9e4aab44"
     },
@@ -79,7 +79,7 @@
       },
       "phase": "2",
       "ta": "Hematology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Phase 1 healthy-volunteer data at ASH in December; Phase 2 HHT results at full-year earnings in February 2027",
         "zh": "12月ASH大会公布I期健康志愿者数据;2027年2月全年业绩公布时披露II期HHT结果",
@@ -101,7 +101,7 @@
       },
       "phase": "2",
       "ta": "Metabolic",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://investors.alnylam.com/sites/default/files/pdfs/alnylam-q3-2026-earnings-presentation.pdf"
     },
@@ -141,7 +141,7 @@
       },
       "phase": "1",
       "ta": "Metabolic",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Phase 1 results at full-year earnings",
         "zh": "I 期结果将在全年业绩发布时公布",
@@ -198,12 +198,16 @@
     [
       "Cemdisiran FDA approval, November 19, 2026",
       "https://investors.alnylam.com/press-release?id=10d98b15-1f66-4478-a56b-acc5dfc93feb"
+    ],
+    [
+      "Q2 2024 results: Regeneron opted out of mivelsiran, Alnylam holds full global rights",
+      "https://www.businesswire.com/news/home/20240801842774/en/"
     ]
   ],
   "gaps": [
     "No explicit totals by phase verified.",
-    "Origins are null where discovery provenance was not explicit; out-licensing alone was not treated as an origin.",
-    "Cemdisiran C5 and zilebesiran AGT targets are explicit in the Q3 filing. Remaining undisclosed development codes and discovery origins remain null; no compound-specific readout dates were verified for zilebesiran, mivelsiran or ALN-4324.",
+    "Origin internal for nucresiran, ALN-6400, ALN-4324 and ALN-2232 rests on the October 2026 pipeline legend: they carry no partner footnote, i.e. Alnylam-owned/-led. Mivelsiran is internal because Regeneron opted out of co-development in 2024 (Q2 2024 release, before June 2026) and Alnylam holds full global rights; Regeneron keeps royalties.",
+    "Cemdisiran C5 and zilebesiran AGT targets are explicit in the Q3 filing. Remaining undisclosed development codes remain null; no compound-specific readout dates were verified for zilebesiran, mivelsiran or ALN-4324.",
     "Nucresiran guidance is a conditional launch by 2030, not a 2030 trial readout. ALN-6400 next records the nearer December 2026 Phase 1 presentation separately from February 2027 Phase 2 data.",
     "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation.",
     "approved 2026-11-18: cemdisiran (Livsayis, Regeneron) (generalized myasthenia gravis), removed. Partner-led cemdisiran ± pozelimab programmes in PNH and geographic atrophy remain on the October 2026 pipeline, but their phases could not be read from the page text, so they are not kept as an item."

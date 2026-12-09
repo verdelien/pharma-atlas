@@ -18,7 +18,7 @@
       },
       "phase": "reg",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "acquired",
       "next": {
         "en": "Regulatory decisions",
         "zh": "监管决定",
@@ -193,6 +193,10 @@
     [
       "Dysport Phase III BEOND migraine data and filing status, December 8, 2026",
       "https://ipsen.com/press-release/late-breaking-phase-iii-beond-data-at-ehc-demonstrate-dysport-potential-to-become-the-first-and-only-botulinum-toxin-to-prevent-both-episodic-and-chronic-migraine-in-adults-3416919"
+    ],
+    [
+      "Ipsen 2025 URD: acquisition of Speywood (Porton International), development of Dysport",
+      "https://ipsen.com/wp-content/uploads/2026/04/IPSEN-UNIVERSAL-REGISTRATION-DOCUMENT-2025-ENGLISH.pdf"
     ]
   ],
   "gaps": [
@@ -201,6 +205,6 @@
     "Potravitug is represented as Phase 2; Q3 results describe Phase II/III development without establishing a completed transition to the Phase III component.",
     "IPN01203 and IPN60300 are represented as Phase 1 within their Phase I/II studies. Corabotase’s Phase 3 entry refers to glabellar lines; other indications are in Phase 2.",
     "The April 2026 annual filing and AACR release used for provenance and mechanism predate June 2026; current-stage evidence uses the July/October pipeline materials.",
-    "Dysport (abobotulinumtoxinA) migraine: the company says regulatory submissions are underway with decisions expected H2 2027; filing jurisdictions and acceptance dates were not stated. Origin and molecular target text are left null."
+    "Dysport (abobotulinumtoxinA) migraine: the company says regulatory submissions are underway with decisions expected H2 2027; filing jurisdictions and acceptance dates were not stated. Molecular target text is left null; origin (acquired) from the 2025 URD: Dysport came with the 1994 Speywood (Porton International) acquisition."
   ]
 }

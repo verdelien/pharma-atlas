@@ -70,7 +70,7 @@
       },
       "phase": "1",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.drreddysbiologics.com/pipeline"
     }
@@ -140,9 +140,10 @@
   "gaps": [
     "No phase-by-phase company totals were verified; counts is null. Pipeline webpages are undated and the US page explicitly warns that it is not continuously updated.",
     "The global page still lists abatacept in Phase 3, while the February company release documents US FDA review and the October release documents Indian approval. It is excluded as an already approved asset without a verified filed new indication. Denosumab regulatory status was not sufficiently reconciled for inclusion.",
-    "Daratumumab and pembrolizumab molecular targets, DRL-BIO-012 target and origin, exact daratumumab lead cancer indication, and additional asset codes were not stated in the reviewed pipeline and are null or explicitly described as unspecified.",
+    "Daratumumab and pembrolizumab molecular targets, DRL-BIO-012 target, exact daratumumab lead cancer indication, and additional asset codes were not stated in the reviewed pipeline and are null or explicitly described as unspecified.",
     "The US webpage gives broad launch horizons rather than dated trial milestones; these were not converted into catalyst dates. No next milestone dates were verified for the three biosimilars.",
     "The February abatacept and December 2025 Coya partnership sources predate 2026-06; newer September/October sources support current context.",
-    "COYA 302 is Phase 2/3, mapped to 3; Coya conducts clinical development and granted Dr. Reddy an exclusive commercial license. The December 2023 origin source predates June 2026; September 2026 guidance still anticipates ALSTARS results in early Q2 2027."
+    "COYA 302 is Phase 2/3, mapped to 3; Coya conducts clinical development and granted Dr. Reddy an exclusive commercial license. The December 2023 origin source predates June 2026; September 2026 guidance still anticipates ALSTARS results in early Q2 2027.",
+    "DRL-BIO-012 origin is internal because it appears in the Biosimilar Pipeline table without the in-licensed (*) or co-developed (**) marker. Its reference product is not named."
   ]
 }

@@ -10,6 +10,27 @@
           "note": "No specific LOE year verified. In the company Q2 FY27 call on 30 October 2026, an analyst asked whether Ilumya LOE should be 2030 or later with secondary protection; management answered only that it was not in the foreseeable future. The analyst-suggested 2030 is not company guidance or an FDA-determined exclusivity expiration.",
           "src": "https://nsearchives.nseindia.com/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf",
           "note_zh": "未核实具体的独占期结束年份。在公司2027财年第二季度2026年10月30日的电话会上,有分析师询问Ilumya的独占期结束是否应为2030年或更晚(含二级保护);管理层仅回答近期不会发生。分析师提出的2030年并非公司指引,也不是FDA确定的独占期到期日。"
+        },
+        {
+          "region": "EU",
+          "value": "2033-02",
+          "note": "SPC expiry, not an announced biosimilar date: Luxembourg SPC LUC00092 (tildrakizumab, owner Merck Sharp & Dohme) expires 2033-02-21. EU product is marketed by licensee Almirall (Ilumetri).",
+          "src": "https://patent.public.lu/fo-eregister-view/search/details/LUC00092_SPC/0/0/1/10/0/0/0/null_en_null/KHRpdGVsOih0aWxkcmFraXp1bWFiICkgQU5EIChyZWNodHNvb3J0OlNQQyApKSBBTkQgcGF0ZW50UmVjb3JkU2VxOjE=",
+          "note_zh": "这是 SPC 到期日,不是已公布的生物类似药日期:卢森堡 SPC LUC00092(tildrakizumab,权利人 Merck Sharp & Dohme)于 2033-02-21 到期。欧盟产品由被许可方 Almirall 销售(Ilumetri)。"
+        },
+        {
+          "region": "Japan",
+          "value": "2028-06",
+          "note": "Re-examination period end: MHLW lists Ilumya 100mg syringe (Sun Pharma Japan) approved 2020-06-29 with an 8-year re-examination period. Patents may last longer; no biosimilar date announced.",
+          "src": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc5171&dataType=1&pageNo=1",
+          "note_zh": "这是再审查期结束日:MHLW 显示 Ilumya 100mg 预充针(Sun Pharma Japan)于 2020-06-29 获批,再审查期 8 年。专利可能更长;尚未公布生物类似药日期。"
+        },
+        {
+          "region": "US",
+          "value": null,
+          "note": "FDA Purple Book (BLA 761067, approved 2018-03-20) shows no reference-product exclusivity expiry date and no patents. Management said on the Q2 FY27 call that LOE is not in the foreseeable future, without a year.",
+          "src": "https://purplebooksearch.fda.gov/index.cfm?blaNo=761067&event=productdetails",
+          "note_zh": "FDA Purple Book(BLA 761067,2018-03-20 获批)没有列出参照产品独占期到期日,也没有列出专利。管理层在 FY27 第二季度电话会上表示 LOE 不在可预见的未来,但未给出年份。"
         }
       ]
     }

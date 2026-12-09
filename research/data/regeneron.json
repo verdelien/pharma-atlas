@@ -21,7 +21,7 @@
       },
       "phase": "3",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Adjuvant Phase 3 results",
         "zh": "辅助治疗III期结果",
@@ -43,7 +43,7 @@
       },
       "phase": "3",
       "ta": "Cardiovascular",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Initiate an additional Phase 3 anticoagulation study",
         "zh": "启动另一项III期抗凝研究",
@@ -65,7 +65,7 @@
       },
       "phase": "3",
       "ta": "Cardiovascular",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/regn-20260930.htm"
     },
@@ -83,7 +83,7 @@
       },
       "phase": "3",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.regeneron.com/science/investigational-pipeline"
     },
@@ -155,7 +155,7 @@
       },
       "phase": "2",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Confirmatory Phase 3 planned",
         "zh": "计划开展确证性III期",
@@ -177,7 +177,7 @@
       },
       "phase": "2",
       "ta": "Cardiovascular",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Phase 3 start in POTS",
         "zh": "启动POTS III 期研究",
@@ -250,11 +250,31 @@
     [
       "ClinicalTrials.gov NCT07854782 (ALN-CIDEB Phase 3)",
       "https://clinicaltrials.gov/study/NCT07854782"
+    ],
+    [
+      "Fianlimab release: invented with VelocImmune (Sept 2022)",
+      "https://investor.regeneron.com/news-releases/news-release-details/fianlimab-lag-3-inhibitor-combined-libtayor-cemiplimab"
+    ],
+    [
+      "Blood paper (Regeneron authors): cenvacibart/amrecibart developed on VelocImmune",
+      "https://ashpublications.org/blood/article/148/15/1867/569096/Anticoagulation-with-the-mechanistically-distinct"
+    ],
+    [
+      "REGN1908-1909 release: invented with VelocImmune",
+      "https://investor.regeneron.com/news-releases/news-release-details/regeneron-announces-positive-phase-2-data-evaluating-fel-d-1/"
+    ],
+    [
+      "Ubamatamab release: built on Regeneron VelociBi platform (Sept 2022)",
+      "https://newsroom.regeneron.com/news-releases/news-release-details/novel-regeneron-bispecific-antibodies-show-encouraging-anti"
+    ],
+    [
+      "Circulation abstract (Regeneron): REGN7544 developed using VelocImmune",
+      "https://doi.org/10.1161/circ.152.suppl_3.4365558"
     ]
   ],
   "gaps": [
     "Counts is null: the landing page reports about 50 molecules and 13 Phase 3 programs but no complete numerical Phase 1/2/registration series; an October corporate deck states 12 Phase 3 programs. These snapshots were not combined into invented counts.",
-    "Origins were not verified for fianlimab, cenvacibart, amrecibart, REGN1908-1909, ubamatamab and baloncibart. General platform statements were not taken as proof of each asset's internal origin.",
+    "Origins for fianlimab, REGN1908-1909, ubamatamab, cenvacibart/amrecibart and baloncibart are set to internal from asset-specific Regeneron statements (VelocImmune/VelociBi invention); the factor XI and baloncibart sources are Regeneron-authored papers/abstracts and the ubamatamab and fianlimab releases date from 2022.",
     "The pipeline HTML omits numerical phase labels in extraction; phases use the quarterly filing and corporate deck. Olatorepatide and ALN-CIDEB remain phase 2 until their planned phase 3 starts are confirmed.",
     "Cemdisiran monotherapy and pozelimab combination indications are consolidated to avoid repeating cemdisiran as separate assets. Pozelimab is already approved in another disease.",
     "Future milestone dates remain unverified for amrecibart, REGN1908-1909, nex-z and ubamatamab. Cenvacibart's next stated company milestone is an additional Phase 3 start in Q4 2026.",

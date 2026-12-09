@@ -126,7 +126,7 @@
       },
       "phase": "3",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "licensed",
       "next": null,
       "src": "https://www.shionogi.com/content/dam/shionogi/global/innovation/pipeline/pdf/fy2026/E_2026.2Q_%E9%96%8B%E7%99%BA%E3%83%91%E3%82%A4%E3%83%97%E3%83%A9%E3%82%A4%E3%83%B3.pdf"
     },
@@ -243,13 +243,17 @@
     [
       "Shionogi planned acquisition of F2G, Dec 1, 2026",
       "https://www.shionogi.com/global/en/news/2026/12/202612011.html"
+    ],
+    [
+      "OncoTherapy 2015: S-588410 out-licensed to Shionogi",
+      "https://www.oncotherapy.co.jp/wp-content/uploads/2021/09/20150223_02.pdf"
     ]
   ],
   "gaps": [
     "No published phase counts or dated next milestones verified. Phase II/III represented as Phase 3.",
     "Selection emphasizes drug programs; digital medical-device programs excluded.",
     "All ten selected phases were rechecked against the working October 29, 2026 PDF. The three filing statuses, six Phase III/II–III entries and Phase II S-337395 were confirmed. The PDF contains no dated future milestones for these entries; next remains null. Tapinarof paediatric approval is separate from the retained infant Phase III programme.",
-    "S-588410 origin and molecular antigen targets remain unverified. Olorofim, zatolmilast, SR-0379 and tapinarof provenance uses historical sources older than June 2026; current phases use the October 29 pipeline. No dated next milestones were established.",
+    "S-588410 molecular antigen targets remain unverified; origin licensed from OncoTherapy Science (2015 OncoTherapy release). Olorofim, zatolmilast, SR-0379 and tapinarof provenance uses historical sources older than June 2026; current phases use the October 29 pipeline. No dated next milestones were established.",
     "The F2G acquisition (olorofim global rights) was announced 2026-12-01 and had not closed by 2026-12-08, so olorofim origin stays 'licensed'. No olorofim filing date stated."
   ]
 }

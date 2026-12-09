@@ -7,9 +7,9 @@
         {
           "region": "US",
           "value": null,
-          "note": "2025 10-K: licensed US process patents expire in 2026 and 2038; orphan exclusivity ends 2028. These do not establish an overall biosimilar-entry date; reference-product exclusivity expiry was not verified.",
+          "note": "No biosimilar-entry date verified. 2025 10-K: licensed US process patents expire 2026 and 2038 (dosing patents pending). FDA orphan database lists Rylaze approved 2021-06-30 with orphan exclusivity end date 'TBD' (https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=773420); the Purple Book (BLA 761179) shows no reference-product exclusivity date. EU (Enrylaze, authorised 2023-09-15) not verified.",
           "src": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm",
-          "note_zh": "2025年10-K:已许可的美国工艺专利于2026年和2038年到期;孤儿药独占期于2028年结束。这些不能确定整体的生物类似药进入日期;未核实参照产品独占期到期。"
+          "note_zh": "未核实到生物类似药进入日期。2025 年 10-K:授权的美国工艺专利分别于 2026 年和 2038 年到期(给药专利申请中)。FDA 孤儿药数据库显示 Rylaze 于 2021-06-30 获批,孤儿药独占期结束日期为“TBD”(https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=773420);Purple Book(BLA 761179)没有列出参照产品独占期日期。欧盟(Enrylaze,2023-09-15 获批)未核实。"
         }
       ]
     },

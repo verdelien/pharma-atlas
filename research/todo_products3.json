@@ -1,0 +1,936 @@
+{
+ "generated": "2026-12-09",
+ "rows": {
+  "jnj": [
+   {
+    "b": "Tremfya",
+    "g": "guselkumab",
+    "v": 5.155,
+    "loe": [
+     [
+      "US",
+      "2031",
+      "Compound patent; biologic, the Purple Book lists no patents (J&J 2026 US patent table)"
+     ],
+     [
+      "EU",
+      "To be verified",
+      ""
+     ]
+    ],
+    "need": [
+     "loe:EU"
+    ]
+   },
+   {
+    "b": "Erleada",
+    "g": "apalutamide",
+    "v": 3.574,
+    "loe": [
+     [
+      "US",
+      "2030-09",
+      "Compound patent 8445507; several other patents run to 2040 (J&J 2026 US patent table)"
+     ],
+     [
+      "EU",
+      "To be verified",
+      ""
+     ]
+    ],
+    "need": [
+     "loe:EU"
+    ]
+   }
+  ],
+  "daiichi": [
+   {
+    "b": "Lixiana / Savaysa",
+    "g": "edoxaban",
+    "v": 0.94,
+    "loe": [
+     [
+      "EU / Japan",
+      "To be verified",
+      ""
+     ],
+     [
+      "EU",
+      "2027-12",
+      "Ireland: edoxaban SPC 2015/045 expires 2027-12-19 after pediatric extension. National protection only; not a uniform EU launch date."
+     ]
+    ],
+    "need": [
+     "loe:EU / Japan"
+    ]
+   }
+  ],
+  "csl": [
+   {
+    "b": "Kcentra and peri-operative bleeding",
+    "g": "prothrombin complex concentrate",
+    "v": 0.913,
+    "loe": [
+     [
+      "All",
+      "To be verified",
+      ""
+     ]
+    ],
+    "need": [
+     "loe:All"
+    ]
+   }
+  ],
+  "ono": [
+   {
+    "b": "Qinlock and Romvimza",
+    "g": "ripretinib; vimseltinib",
+    "v": 0.312,
+    "loe": [
+     [
+      "All",
+      "To be verified",
+      ""
+     ]
+    ],
+    "need": [
+     "loe:All"
+    ]
+   }
+  ],
+  "shionogi": [
+   {
+    "b": "Overseas subsidiaries and exports",
+    "g": "incl. Fetroja / Fetcroja (cefiderocol)",
+    "v": 0.433,
+    "loe": [
+     [
+      "All",
+      "To be verified",
+      ""
+     ]
+    ],
+    "need": [
+     "loe:All"
+    ]
+   }
+  ],
+  "jazz": [
+   {
+    "b": "Rylaze / Enrylaze",
+    "g": "asparaginase erwinia chrysanthemi (recombinant)",
+    "v": 0.403,
+    "loe": [
+     [
+      "All",
+      "To be verified",
+      ""
+     ]
+    ],
+    "need": [
+     "loe:All"
+    ]
+   }
+  ],
+  "servier": [
+   {
+    "b": "Oncology",
+    "g": "Voranigo, Tibsovo, Onivyde (ex-US), Lonsurf (ex-Japan) and others",
+    "v": 2.494,
+    "loe": [
+     [
+      "All",
+      "To be verified",
+      ""
+     ]
+    ],
+    "need": [
+     "loe:All"
+    ]
+   }
+  ],
+  "chiesi": [
+   {
+    "b": "Rare diseases",
+    "g": "Lamzede, Filsuvez, Elfabrio and others",
+    "v": 1.023,
+    "loe": [
+     [
+      "All",
+      "To be verified",
+      ""
+     ]
+    ],
+    "need": [
+     "loe:All"
+    ]
+   }
+  ],
+  "leo": [
+   {
+    "b": "Strategic dermatology brands",
+    "g": "Adtralza / Adbry (tralokinumab), Anzupgo (delgocitinib), Spevigo (spesolimab)",
+    "v": 0.458,
+    "loe": [
+     [
+      "All",
+      "To be verified",
+      ""
+     ]
+    ],
+    "need": [
+     "loe:All"
+    ]
+   }
+  ],
+  "menarini": [
+   {
+    "b": "Oncology",
+    "g": "Orserdu (elacestrant), Elzonris (tagraxofusp) and others",
+    "v": 0.711,
+    "loe": [
+     [
+      "All",
+      "To be verified",
+      ""
+     ]
+    ],
+    "need": [
+     "loe:All"
+    ]
+   }
+  ],
+  "eurofarma": [
+   {
+    "b": "Semaglutide (Extensior / Poviztra)",
+    "g": "semaglutide",
+    "v": null,
+    "loe": [
+     [
+      "All",
+      "To be verified",
+      ""
+     ]
+    ],
+    "need": [
+     "v",
+     "loe:All"
+    ]
+   },
+   {
+    "b": "Genfar generics (Latin America outside Brazil)",
+    "g": "about 350 generic products across 12 therapeutic classes",
+    "v": null,
+    "loe": [
+     [
+      "All",
+      "—",
+      "Generics portfolio"
+     ]
+    ],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "intas": [
+   {
+    "b": "Udenyca",
+    "g": "pegfilgrastim-cbqv",
+    "v": null,
+    "loe": [
+     [
+      "All",
+      "—",
+      "Biosimilars"
+     ]
+    ],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Generics and biosimilars (Accord Healthcare)",
+    "g": "portfolio sold in Europe, US and other markets",
+    "v": null,
+    "loe": [
+     [
+      "All",
+      "—",
+      "Generics and biosimilars"
+     ]
+    ],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "sun": [
+   {
+    "b": "Ilumya",
+    "g": "tildrakizumab",
+    "v": 0.796,
+    "loe": [
+     [
+      "All",
+      "To be verified",
+      ""
+     ]
+    ],
+    "need": [
+     "loe:All"
+    ]
+   }
+  ],
+  "alkem": [
+   {
+    "b": "PAN",
+    "g": "pantoprazole",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "CLAVAM",
+    "g": "amoxicillin + clavulanic acid",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "PAN-D",
+    "g": "pantoprazole + domperidone",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "A TO Z NS",
+    "g": "multivitamins and multiminerals",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "TAXIM-O",
+    "g": "cefixime",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "aurobindo": [
+   {
+    "b": "Dazublys",
+    "g": "trastuzumab",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Zefylti",
+    "g": "filgrastim",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Dyrupeg",
+    "g": "pegfilgrastim",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Bevqolva",
+    "g": "bevacizumab",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "biocon": [
+   {
+    "b": "Ogivri",
+    "g": "trastuzumab",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Abevmy",
+    "g": "bevacizumab",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Fulphila",
+    "g": "pegfilgrastim",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Semglee",
+    "g": "insulin glargine",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Hulio",
+    "g": "adalimumab",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "cipla": [
+   {
+    "b": "Foracort",
+    "g": "budesonide/formoterol fumarate",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Duolin",
+    "g": "salbutamol/ipratropium bromide",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Dytor",
+    "g": "torsemide",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Budecort",
+    "g": "budesonide",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Urimax D",
+    "g": "tamsulosin hydrochloride/dutasteride",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "drreddys": [
+   {
+    "b": "Omez",
+    "g": "omeprazole",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Nicotinell",
+    "g": "nicotine",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Zytorvi",
+    "g": "toripalimab",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "BixiBat",
+    "g": "elobixibat",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "VONO",
+    "g": "vonoprazan",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "glenmark": [
+   {
+    "b": "Ryaltris",
+    "g": "olopatadine hydrochloride + mometasone furoate",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Candid",
+    "g": "clotrimazole",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Telma",
+    "g": "telmisartan",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Ascoril",
+    "g": "",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Klenzit",
+    "g": "",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "hypera": [
+   {
+    "b": "Buscopan",
+    "g": "hyoscine butylbromide (scopolamine butylbromide)",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Neosaldina",
+    "g": "dipyrone (metamizole) + isometheptene mucate + caffeine",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Benegrip",
+    "g": "dipyrone (metamizole) + chlorpheniramine maleate + caffeine",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Engov",
+    "g": "mepyramine maleate + aluminium hydroxide + acetylsalicylic acid + caffeine",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Epocler Flaconete",
+    "g": "choline citrate + betaine + racemethionine",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "kedrion": [
+   {
+    "b": "Gammaked",
+    "g": "immune globulin (human), 10%",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Gammaplex",
+    "g": "immune globulin intravenous (human), 10%",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Ryplazim",
+    "g": "plasminogen, human-tvmh",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Coagadex",
+    "g": "coagulation factor X (human)",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Kedrab",
+    "g": "rabies immune globulin (human)",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "lupin": [
+   {
+    "b": "Xopenex HFA",
+    "g": "levalbuterol tartrate",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Luforbec",
+    "g": "beclometasone dipropionate/formoterol fumarate",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "NaMuscla",
+    "g": "mexiletine",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Zaxine",
+    "g": "rifaximin",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Intrarosa",
+    "g": "prasterone",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "mankind": [
+   {
+    "b": "Moxikind-CV",
+    "g": "amoxicillin + clavulanic acid",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Amlokind-AT",
+    "g": "amlodipine + atenolol",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Dydroboon",
+    "g": "dydrogesterone",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Candiforce",
+    "g": "itraconazole",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Nurokind-Gold",
+    "g": "multivitamins and minerals",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "octapharma": [
+   {
+    "b": "Octagam",
+    "g": "immune globulin intravenous (human)",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Panzyga",
+    "g": "immune globulin intravenous (human)-ifas",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Wilate",
+    "g": "von Willebrand factor/coagulation factor VIII complex (human)",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Nuwiq",
+    "g": "antihemophilic factor (recombinant)",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Cutaquig",
+    "g": "immune globulin subcutaneous (human)-hipp",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "tanabe": [
+   {
+    "b": "Radicava / Radicut",
+    "g": "edaravone",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Simponi",
+    "g": "golimumab",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Uplizna",
+    "g": "inebilizumab",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Tenelia",
+    "g": "teneligliptin hydrobromide hydrate",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Canaglu",
+    "g": "canagliflozin",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "torrent": [
+   {
+    "b": "Shelcal 500",
+    "g": "calcium + cholecalciferol (vitamin D3)",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Chymoral Forte",
+    "g": "trypsin + chymotrypsin",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Nexpro",
+    "g": "esomeprazole",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Veloz",
+    "g": "rabeprazole",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Losar",
+    "g": "losartan",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   }
+  ],
+  "zydus": [
+   {
+    "b": "Lipaglyn",
+    "g": "saroglitazar magnesium",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Bilypsa",
+    "g": "saroglitazar magnesium",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Oxemia",
+    "g": "desidustat",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Ujvira",
+    "g": "trastuzumab emtansine",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   },
+   {
+    "b": "Nulibry",
+    "g": "fosdenopterin",
+    "v": null,
+    "loe": [],
+    "need": [
+     "v"
+    ]
+   }
+  ]
+ }
+}

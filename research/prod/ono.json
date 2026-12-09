@@ -33,6 +33,20 @@
           "note": "No single regional LOE date verified for the combined Qinlock/Romvimza row. Deciphera 2023 Form 10-K (patent status at 31 January 2024) describes separate portfolios: Qinlock US patents expiring in 2030, 2034, 2040 and 2042; vimseltinib US patents in 2034-2040. These historical patent ranges do not establish a common generic-entry date.",
           "src": "https://www.sec.gov/Archives/edgar/data/1654151/000165415124000004/dcph-20231231.htm",
           "note_zh": "未核实Qinlock/Romvimza合并行存在单一的区域独占期结束日期。Deciphera 2023年10-K(截至2024年1月31日的专利状态)描述了各自独立的组合:Qinlock美国专利分别于2030、2034、2040和2042年到期;vimseltinib美国专利为2034-2040年。这些历史专利区间不能确定共同的仿制药进入日期。"
+        },
+        {
+          "region": "US",
+          "value": "2034",
+          "note": "Orange Book compound patents, not announced generic entry: Qinlock US 8,461,179 expires 2034-05-15 (incl. extension); Romvimza US 9,181,223 expires 2034-03-14, NCE exclusivity to 2030-02-14. Later method/formulation patents run to 2042 (Qinlock) and 2045 (Romvimza).",
+          "src": "https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files",
+          "note_zh": "这是 Orange Book 化合物专利,不是已公布的仿制药进入日:Qinlock US 8,461,179 于 2034-05-15 到期(含延长);Romvimza US 9,181,223 于 2034-03-14 到期,NCE 独占期至 2030-02-14。后续的用途/制剂专利分别到 2042 年(Qinlock)和 2045 年(Romvimza)。"
+        },
+        {
+          "region": "EU",
+          "value": "2036-11",
+          "note": "SPC expiry for Qinlock, not an announced generic date: Luxembourg SPC LUC00253 (ripretinib) expires 2036-11-24. Romvimza SPC application LUC50045 (vimseltinib) pending, would expire 2039-03-14: https://patent.public.lu/fo-eregister-view/search/details/LUC50045_SPC/0/0/1/10/0/0/0/null_en_null/KHRpdGVsOih2aW1zZWx0aW5pYiApIEFORCAocmVjaHRzb29ydDpTUEMgKSkgQU5EIHBhdGVudFJlY29yZFNlcTox",
+          "src": "https://patent.public.lu/fo-eregister-view/search/details/LUC00253_SPC/0/0/1/10/0/0/0/null_en_null/KHRpdGVsOihyaXByZXRpbmliICkgQU5EIChyZWNodHNvb3J0OlNQQyApKSBBTkQgcGF0ZW50UmVjb3JkU2VxOjE=",
+          "note_zh": "这是 Qinlock 的 SPC 到期日,不是已公布的仿制药日期:卢森堡 SPC LUC00253(ripretinib)于 2036-11-24 到期。Romvimza 的 SPC 申请 LUC50045(vimseltinib)审查中,获批后将于 2039-03-14 到期:https://patent.public.lu/fo-eregister-view/search/details/LUC50045_SPC/0/0/1/10/0/0/0/null_en_null/KHRpdGVsOih2aW1zZWx0aW5pYiApIEFORCAocmVjaHRzb29ydDpTUEMgKSkgQU5EIHBhdGVudFJlY29yZFNlcTox"
         }
       ]
     },

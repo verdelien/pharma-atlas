@@ -61,7 +61,7 @@
       },
       "phase": "3",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "licensed",
       "next": {
         "en": "Gastric/GEJ Phase 3 readout in company fiscal 2029",
         "zh": "胃癌/GEJ III 期结果将在公司 2029 财年公布",
@@ -83,7 +83,7 @@
       },
       "phase": "2",
       "ta": "Rare disease",
-      "origin": null,
+      "origin": "acquired",
       "next": null,
       "src": "https://www.astellas.com/content/dam/astellas-com/global/en/confidential-documents/financial-results/2q2026_sup_en.pdf"
     },
@@ -101,7 +101,7 @@
       },
       "phase": "1",
       "ta": "Ophthalmology",
-      "origin": null,
+      "origin": "acquired",
       "next": {
         "en": "Phase 3/pivotal study start in company fiscal 2026–2027",
         "zh": "III 期/关键性研究将在公司 2026–2027 财年启动",
@@ -214,12 +214,24 @@
     [
       "Setidegrasib Phase 3 initiation, September 2026",
       "https://newsroom.astellas.com/2026-09-24-astellas-doses-first-patient-in-phase-3-study-of-setidegrasib-in-previously-treated-kras-g12d-mutated-advanced-non-small-cell-lung-cancer"
+    ],
+    [
+      "Astellas completes Audentes acquisition (Jan 2020)",
+      "https://newsroom.astellas.com/2020-01-15-Astellas-Completes-Acquisition-of-Audentes-Therapeutics"
+    ],
+    [
+      "Audentes acquisition call deck (AT845 in Audentes pipeline)",
+      "https://www.astellas.com/content/dam/astellas-com/global/en/documents/other-ir-meeting/conference-call-acquisition-of-audentes-fy2019.pdf"
+    ],
+    [
+      "Astellas completes Ocata Therapeutics tender offer (Feb 2016)",
+      "https://www.sec.gov/Archives/edgar/data/1140098/000119312516456606/d136269dex991.htm"
     ]
   ],
   "gaps": [
     "No complete company-published phase-count breakdown was verified; counts is null.",
     "The dynamic pipeline page returned no asset rows; the October supplement and results presentation were read instead.",
-    "Origins of ASP2138, AT845 and ASP7317 remain unverified. Setidegrasib is explicitly described as discovered and advanced through Astellas in-house R&D in its September release. Legacy-company names alone are not treated as acquisition proof.",
+    "Origins from the Astellas pipeline page licensor field: ASP2138 lists Xencor as licensor (\"discovered through collaborative research\"), recorded as licensed; AT845 is \"In-house [Audentes Therapeutics]\" and ASP7317 \"In-house [Ocata Therapeutics]\", recorded as acquired with the 2020 Audentes and 2016 Ocata acquisition releases (older provenance sources). Setidegrasib is explicitly described as discovered and advanced through Astellas in-house R&D in its September release.",
     "ASP7317 is Phase 1b in the detailed presentation, mapped to 1; AT845 is listed in Phase 2. No calendar-year conversion of fiscal milestone guidance was inferred.",
     "ASP546C is Phase 1 in the Astellas supplement; the presentation describes a global Phase 1b/2 trial and a separate Evopoint Phase 3 trial in China, outside Astellas rights. Phase 1 records the company-listed Astellas stage.",
     "Marketed assets with unfiled indication expansions and same-indication geographic filings were excluded. PADCEV is retained for filed muscle-invasive bladder-cancer expansion; its MIBC approvals already obtained in the US/EU are not pending milestones.",

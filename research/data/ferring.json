@@ -21,7 +21,7 @@
       },
       "phase": "3",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "licensed",
       "next": null,
       "src": "https://www.ferring.com/science-innovation/research-and-development/clinical-trials-pipeline/"
     }
@@ -68,13 +68,17 @@
     [
       "Gameto proposed acquisition, October 27, 2026",
       "https://ferring.com/ferring-pharmaceuticals-and-gameto-sign-agreement-for-proposed-acquisition"
+    ],
+    [
+      "Ferring–FKD Therapies commercialisation-rights agreement (May 2018)",
+      "https://www.ferring.com/ferring-signs-global-agreement-to-commercialise-novel-gene-therapy-for-bladder-cancer-patients/"
     ]
   ],
   "gaps": [
     "Annual report is March 2026, older than June 2026; no newer interim financial release located.",
     "Global pipeline lists CELESTIAL studies without termination status; annual report says discontinued in 2025, so excluded.",
     "The annual-report URL was replaced with the working PDF linked from the company March 10, 2026 results release (the obsolete /sites/16/ path was removed).",
-    "Removed follitropin delta (COCO): the annual report describes a Phase 3b comparison of ovarian-stimulation dosing regimens for an approved infertility medicine, not a major new indication. One distinct qualifying asset remains. Nadofaragene origin and next milestone remain unverified. Its mechanism source is March 2026, older than June 2026; counts remain null.",
+    "Removed follitropin delta (COCO): the annual report describes a Phase 3b comparison of ovarian-stimulation dosing regimens for an approved infertility medicine, not a major new indication. One distinct qualifying asset remains. Nadofaragene next milestone remains unverified; origin licensed per the 2018 Ferring release (option on global commercialisation rights to FKD Therapies’ gene therapy; older provenance source). Its mechanism source is March 2026, older than June 2026; counts remain null.",
     "Gameto's in vitro maturation programme not added as an item: the deal has not closed and Ferring's release states no development phase."
   ]
 }

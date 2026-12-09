@@ -61,7 +61,7 @@
     {
       "name": "Neutrophil elastase inhibitor",
       "code": null,
-      "modality": null,
+      "modality": "small molecule",
       "target": {
         "en": "Neutrophil elastase",
         "zh": "中性粒细胞弹性蛋白酶"
@@ -72,7 +72,7 @@
       },
       "phase": "2",
       "ta": "Respiratory",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.chiesi.com/en/our-solutions/our-pipeline.html"
     },
@@ -97,7 +97,7 @@
     {
       "name": "DDR inhibitor",
       "code": null,
-      "modality": null,
+      "modality": "small molecule",
       "target": {
         "en": "DDR (subtype not specified)",
         "zh": "DDR(亚型未说明)"
@@ -108,7 +108,7 @@
       },
       "phase": "1",
       "ta": "Respiratory",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.chiesi.com/en/our-solutions/our-pipeline.html"
     }
@@ -163,6 +163,18 @@
     [
       "Oak Hill Bio: OHB-607 license/development agreement, January 9, 2024",
       "https://oakhill-dev.squarespace.com/news-archive/chiesi-group-and-oak-hill-bio-announce-license-and-development-agreement"
+    ],
+    [
+      "J Med Chem 2025: discovery of inhaled small-molecule NE inhibitor CHF-6333 for bronchiectasis",
+      "https://pubs.acs.org/doi/10.1021/acs.jmedchem.5c02638"
+    ],
+    [
+      "ClinicalTrials.gov: Chiesi-sponsored CHF6333 Phase 1/2 in bronchiectasis",
+      "https://clinicaltrials.gov/study/NCT06166056"
+    ],
+    [
+      "J Med Chem 2026 (Chiesi Centro Ricerche): inhaled small-molecule DDR1/2 inhibitors for IPF",
+      "https://pubmed.ncbi.nlm.nih.gov/41715301"
     ]
   ],
   "gaps": [
@@ -170,7 +182,7 @@
     "No phase-by-phase company counts or dated upcoming asset milestones were verified; counts and next are null.",
     "The latest financial release located was April 23, 2026, covering FY2025, before 2026-06; newer interim group results were not located. The Haisco 2023 and UCB 2021 sources support provenance only, not current phases.",
     "Approved products, unfiled expansion studies and reformulations are excluded. The unnamed primary-hyperoxaluria Phase 1/2 program was not assigned an invented asset name.",
-    "Origins remain unverified for the unnamed neutrophil elastase and DDR inhibitors; their modalities/codes remain null. Oral insulin is co-developed with Elgan per explicit company-release language. OHB-607 is licensed under the Oak Hill agreement.",
+    "The pipeline does not name its NE and DDR inhibitors (and lists no partner for either). They are matched to Chiesi's own published programs: inhaled NE inhibitor CHF-6333 for bronchiectasis (Chiesi-sponsored trial) and Chiesi-discovered inhaled DDR1/2 kinase inhibitors for IPF; on that basis origin = internal and modality = small molecule. The specific DDR clinical candidate is not named in the sources, so the DDR match is less certain. Codes remain null. Oral insulin is co-developed with Elgan per explicit company-release language. OHB-607 is licensed under the Oak Hill agreement.",
     "The June 2025 Elgan release and January 2024 Oak Hill release predate 2026-06; they establish provenance and identity only, with current phases rechecked on the company pipeline. Insulin receptor-level target is not verified. OHB-607 is recombinant IGF-1 with IGFBP-3; modality stays other. DDR subtype remains unspecified.",
     "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved."
   ]

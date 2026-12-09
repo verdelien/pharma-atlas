@@ -83,7 +83,7 @@
       },
       "phase": "2",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Signal-confirming Phase 2 start",
         "zh": "确认信号的II期启动",
@@ -105,7 +105,7 @@
       },
       "phase": "2",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.ucb.com/our-science/pipeline"
     },
@@ -238,6 +238,14 @@
     [
       "Candid acquisition: cizutamig Phase 1, June 17, 2026",
       "https://www.ucb.com/newsroom/press-releases/article/ucb-completes-acquisition-of-candid-therapeutics-strengthening-next-generation-immunology-pipeline"
+    ],
+    [
+      "UCB regains bepranemab rights from Roche/Genentech (2024)",
+      "https://www.ucb.com/newsroom/press-releases/article/ucb-announces-bepranemab-phase-2a-study-results-accepted-for-late-breaking-presentation-at-clinical-trials-on-alzheimer-s-disease-ctad-2024-meeting"
+    ],
+    [
+      "Alzforum: glovadalen (UCB-patented D1 PAM series)",
+      "https://www.alzforum.org/therapeutics/glovadalen"
     ]
   ],
   "gaps": [
@@ -246,6 +254,6 @@
     "Code fields are null where not explicitly verified. Galvokimig is multispecific, represented by the allowed antibody modality.",
     "Approved products with only Phase 3 indication expansion studies, including bimekizumab and rozanolixizumab, are excluded under the brief's approved-asset rule.",
     "Rezanecel Phase 1/2 is represented as 2, based on the June 2026 acquisition release; planned Phase 3 initiation is not treated as underway. Cizutamig remains Phase 1 pending confirmation of Phase 2 initiation.",
-    "Origins remain unverified for bepranemab, glovadalen and galvokimig. Fenfluramine and STACCATO acquisition sources predate June 2026 and establish provenance only."
+    "Bepranemab origin internal: UCB out-licensed it to Roche/Genentech in 2020 and regained global rights in 2024. Glovadalen internal per Alzforum (UCB-patented D1 PAM series; third-party source). Galvokimig origin remains unverified (null). Fenfluramine and STACCATO acquisition sources predate June 2026 and establish provenance only."
   ]
 }

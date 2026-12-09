@@ -137,7 +137,7 @@
       },
       "phase": "2",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.biontech.com/int/en/home/pipeline-and-products/pipeline.html"
     },
@@ -155,7 +155,7 @@
       },
       "phase": "1",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.biontech.com/int/en/home/pipeline-and-products/pipeline.html"
     }
@@ -200,6 +200,10 @@
     [
       "BioNTech statement on PRESERVE-003, 2026-12-03",
       "https://www.biontech.com/int/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html"
+    ],
+    [
+      "Pipeline and products page: BNT116/BNT211 rights fully owned, built on BioNTech platforms",
+      "https://www.biontech.com/int/en/home/pipeline-and-products.html"
     ]
   ],
   "gaps": [
@@ -207,7 +211,7 @@
     "No complete company phase-count breakdown verified.",
     "Autogene cevumeran's terminated colorectal trial is excluded; pancreatic development remains active.",
     "BNT324/elfetabart is corrected to Phase 3 for mCRPC and B7-H3, based on the Q3 2026 report; Phase 2 combination studies do not determine its highest asset phase.",
-    "BNT116 and BNT211 discovery origins remain unverified. No precise forward date was verified for most assets. Trastuzumab pamirtecan’s BLA plans are under discussion after October data; no obsolete 2026 filing promise is assigned.",
+    "BNT116 and BNT211 origin set to internal: BioNTech's pipeline page lists rights as fully owned and describes them as built on its own FixVac/CARVac platforms; no explicit 'discovered in-house' statement. No precise forward date was verified for most assets. Trastuzumab pamirtecan’s BLA plans are under discussion after October data; no obsolete 2026 filing promise is assigned.",
     "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
     "Gotistobart: the first PRESERVE-003 interim OS analysis passed without modification on 2026-12-03, and both companies remain blinded to the results."
   ]

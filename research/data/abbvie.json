@@ -61,7 +61,7 @@
       },
       "phase": "3",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Regulatory submissions supported by extension data",
         "zh": "以延长期数据支持上市申报",
@@ -83,7 +83,7 @@
       },
       "phase": "3",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "licensed",
       "next": {
         "en": "Phase 3 colorectal cancer readout",
         "zh": "III 期结直肠癌数据读出",
@@ -246,11 +246,19 @@
     [
       "RINVOQ alopecia areata US submission, April 28, 2026",
       "https://news.abbvie.com/2026-04-28-AbbVie-Submits-Application-to-FDA-for-Upadacitinib-RINVOQ-R-for-Adults-and-Adolescents-with-Severe-Alopecia-Areata"
+    ],
+    [
+      "AdisInsight: lutikizumab originator Abbott",
+      "https://adisinsight.springer.com/drugs/800035747"
+    ],
+    [
+      "MabDesign/Pierre Fabre: telisotuzumab licensed to Abbott",
+      "https://mabdesign.fr/en/experts-corner-adcs-adcs-bispecific-2/"
     ]
   ],
   "gaps": [
     "The corporate pipeline page did not expose its asset table to the browser; the complete October 30 investor pipeline PDF was used instead. No full phase-count series was verified; counts is null.",
-    "Origins of lutikizumab, Temab-A and ABBV-706 remain unverified; origin is null. Upadacitinib is explicitly described as discovered and developed by AbbVie in the 2018 release, used only for provenance.",
+    "Lutikizumab origin internal per AdisInsight (originator Abbott, AbbVie's former parent). Temab-A set licensed because its telisotuzumab antibody was licensed from Pierre Fabre (2010); the ADC itself was built by AbbVie. ABBV-706 origin remains unverified (null). Upadacitinib is explicitly described as discovered and developed by AbbVie in the 2018 release, used only for provenance.",
     "The 2021 TeneoOne release predates 2026-06 and is used only for acquisition origin; current stage and BLA come from Q3 2026 materials.",
     "No dated next milestone was verified for ABBV-706, zumilokibart or ABBV-295; next is null. Zumilokibart remains Phase 2 in the October pipeline grid despite being described broadly as late-stage in the results release.",
     "REGENXBIO’s November 2026 update brings the subretinal sura-vec readout to Q4 2026; this newer partner disclosure is used over the October AbbVie slide timing.",

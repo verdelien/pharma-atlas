@@ -39,7 +39,7 @@
       },
       "phase": "reg",
       "ta": "Metabolic",
-      "origin": null,
+      "origin": "licensed",
       "next": null,
       "src": "https://doc.irasia.com/listco/hk/cspc/announcement/a260618b.pdf"
     },
@@ -111,7 +111,7 @@
       },
       "phase": "3",
       "ta": "Cardiovascular",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800389.pdf"
     },
@@ -242,12 +242,20 @@
     [
       "Q3 2026 business update, November 18, 2026",
       "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800389.pdf"
+    ],
+    [
+      "CSPC Dec 2018 release: exclusive China licence to TG103 from TJ Biopharma",
+      "https://www.cspc.cn/details/details_92_3245.html"
+    ],
+    [
+      "CSPC Nov 2023 announcement: SYH2053 independently developed by the Group",
+      "https://doc.irasia.com/listco/hk/cspc/announcement/a231130.pdf"
     ]
   ],
   "gaps": [
     "Only partial phase-count disclosure was found (including 16 marketing applications); no complete phase-count object is provided.",
     "KN026 is represented only for its new breast-cancer program; an existing gastric-cancer approval is excluded.",
     "Efmedaglutide alfa is a recombinant GLP-1/Fc fusion protein, mapped to other rather than peptide under the permitted modality vocabulary.",
-    "The November 18 Q3 business update was reviewed. All selected stages remain consistent with the filings; no dated upcoming milestone was established. Origins for efmedaglutide alfa and SYH2053 remain null. JMT101, CM326 and JSKN003 provenance releases predate June 2026."
+    "The November 18 Q3 business update was reviewed. All selected stages remain consistent with the filings; no dated upcoming milestone was established. JMT101, CM326 and JSKN003 provenance releases predate June 2026."
   ]
 }

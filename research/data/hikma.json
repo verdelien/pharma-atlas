@@ -18,7 +18,7 @@
       },
       "phase": "reg",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "acquired",
       "next": {
         "en": "Update on outcomes of epinephrine nasal-spray regulatory filings",
         "zh": "肾上腺素鼻喷雾剂监管申报结果更新",
@@ -69,10 +69,14 @@
     [
       "September 9, 2026 nasal-spray filing announcement",
       "https://www.hikma.com/news/hikma-advances-its-epinephrine-nasal-spray-with-multi-market-regulatory-filings/"
+    ],
+    [
+      "Hikma acquisition of Insys nasal-spray assets incl. epinephrine nasal spray, August 2019",
+      "https://www.hikma.com/news/hikma-acquisition-expands-nasal-spray-capabilities-and-pipeline"
     ]
   ],
   "gaps": [
     "Only one named unapproved asset was verified; more than 300 pipeline products are reported in aggregate without conventional clinical phase totals.",
-    "Epinephrine nasal-spray origin, development code and receptor detail were not explicitly established and remain null."
+    "Epinephrine nasal-spray development code and receptor detail were not explicitly established and remain null. Origin (acquired from Insys, 2019) comes from a release predating 2026-06, used for origin only."
   ]
 }

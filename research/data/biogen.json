@@ -145,7 +145,7 @@
       },
       "phase": "2",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "internal",
       "next": {
         "en": "Evaluate next development steps after Phase 2 proof of concept",
         "zh": "II期概念验证后评估下一步开发计划",
@@ -218,6 +218,10 @@
     [
       "Litifilimab Phase 3 topline results, December 3, 2026",
       "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program"
+    ],
+    [
+      "J Med Chem 2021 (Biogen R&D authors): discovery of BIIB091",
+      "https://pubmed.ncbi.nlm.nih.gov/34734694/"
     ]
   ],
   "gaps": [
@@ -226,7 +230,7 @@
     "Antisense oligonucleotides salanersen, zorevunersen and diranersen map to other, not siRNA. Dapirolizumab is a PEG-conjugated antibody Fab fragment, represented as antibody.",
     "Diranersen remains Phase 2 with planned Phase 3 advancement; a planned confirmatory trial is not classified as already initiated.",
     "Approved therapies, including lecanemab, tofersen and omaveloxolone, are excluded absent a verified filed major new indication. Multiple felzartamab/litifilimab indications are consolidated into one asset each.",
-    "BIIB091 origin remains unverified. Q3 2026 Form 10-Q says next steps are being explored after Phase 2 proof of concept; no date or Phase 3 commitment is assigned. No forward milestone verified for dapirolizumab, salanersen or BIIB145. The September 2025 litifilimab discovery release predates 2026-06 and supports origin only.",
+    "BIIB091 origin is internal per a 2021 Biogen-authored discovery paper. Q3 2026 Form 10-Q says next steps are being explored after Phase 2 proof of concept; no date or Phase 3 commitment is assigned. No forward milestone verified for dapirolizumab, salanersen or BIIB145. The September 2025 litifilimab discovery release predates 2026-06 and supports origin only.",
     "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
     "December 3, 2026: litifilimab TOPAZ-1/2 (SLE) failed primary endpoints; item refocused on CLE, where AMETHYST met its primary endpoint. The Biogen release page returns 403 to scripted access; its text was read via search extraction. No CLE filing date stated."
   ]

@@ -18,7 +18,7 @@
       },
       "phase": "3",
       "ta": "Immunology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://clinicaltrials.gov/study/NCT04944979"
     },
@@ -103,13 +103,18 @@
     [
       "2024 sustainability report, published July 2025: internal plasminogen and Factor V development",
       "https://www.kedrion.com/wp-content/uploads/2025/07/SUSTAINABILITY_REPORT_24.pdf"
+    ],
+    [
+      "QIVIGY FDA approval: developed in Kedrion research labs, September 29, 2025",
+      "https://www.kedrion.com/kedrion-biopharma-receives-fda-approval-for-qivigy-and-confirms-its-plan-to-increase-investments-in-the-us-throughout-its-global-operations/"
     ]
   ],
   "gaps": [
     "No published numerical phase totals or dated 2026 quarterly/half-year financial report were verified; only three disclosed development assets are included.",
     "Current clinical phases for Factor V and plasminogen eye drops were not verified. The 2024 sustainability report describes Factor V as preclinical; no later clinical transition was established.",
-    "IVIg uses the pediatric Phase 3 programme; the SPS clinical phase was not established. IVIg discovery provenance and a specific molecular target remain unverified.",
+    "IVIg uses the pediatric Phase 3 programme; the SPS clinical phase was not established. A specific IVIg molecular target remains unverified.",
     "No dated future milestones were verified for the selected programmes.",
-    "The pediatric registry update and Factor V release date from May 2026, before June 2026; the R&D page is undated. Internal provenance uses the 2024 sustainability report published in July 2025."
+    "The pediatric registry update and Factor V release date from May 2026, before June 2026; the R&D page is undated. Internal provenance uses the 2024 sustainability report published in July 2025.",
+    "IVIg origin set to internal: Kedrion states QIVIGY was developed in its research labs (September 2025 release, older than June 2026)."
   ]
 }

@@ -93,7 +93,7 @@
       },
       "phase": "2",
       "ta": "Hematology",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.csl.com/research-and-development/product-pipeline"
     },
@@ -147,7 +147,7 @@
       },
       "phase": "2",
       "ta": "Vaccines",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.csl.com/research-and-development/product-pipeline"
     }
@@ -206,6 +206,14 @@
     [
       "Vifor acquisition completed: 2023 annual report, note 2",
       "https://investors.csl.com/annualreport/2023/123/"
+    ],
+    [
+      "CSL Behring 2020 release: CSL Behring's investigational plasma-derived hemopexin (CSL889)",
+      "https://newsroom.csl.com/2020-11-02-Orphan-Drug-Designation-Granted-for-CSL-Behrings-Investigational-Plasma-Derived-Hemopexin-Therapy-for-Sickle-Cell-Disease"
+    ],
+    [
+      "CSL Seqirus release: cell-based adjuvanted H5N8 pre-pandemic vaccine on CSL Seqirus platform",
+      "https://cslseqirus.us/news/csl-seqirus-us-government-award-to-manufacture-and-assess-influenza-a-h5n8-pre-pandemic-vaccine"
     ]
   ],
   "gaps": [
@@ -215,6 +223,7 @@
     "The 2020 Vitaeris source predates 2026-06 and is used only for clazakizumab provenance; current phase/indication comes from the July 2026 pipeline.",
     "Registration/Post Registration combines filed and already marketed products. Those entries and approved-product Phase 3 extensions without a verified major new-indication filing were excluded; Horizon 2 is a manufacturing yield initiative rather than a drug asset.",
     "Plasma proteins and modified factor X are mapped to other under the required modality vocabulary.",
-    "Origin remains unverified for anumigilimab, hemopexin and CSL404. CSL787 denotes the co-developed immunoglobulin/nebulizer combination. Vamifeport came through Vifor; the 2021/2023 provenance sources predate June 2026 and are not used for current phases. Separate codes remain unverified."
+    "CSL787 denotes the co-developed immunoglobulin/nebulizer combination. Vamifeport came through Vifor; the 2021/2023 provenance sources predate June 2026 and are not used for current phases. Separate codes remain unverified.",
+    "Anumigilimab origin remains unverified: no company statement on discovery origin was found (only CSL-authored scientific papers). Hemopexin (CSL889) and CSL404 are set to internal based on CSL's own descriptions (2020 hemopexin release; CSL Seqirus H5N8 release, which does not use the CSL404 code)."
   ]
 }

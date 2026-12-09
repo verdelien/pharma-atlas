@@ -6,10 +6,10 @@
       "loe": [
         {
           "region": "All",
-          "value": null,
-          "note": "No single regional LOE date verified. Company October 2026 results supplement, Revenue by segment, identifies Overseas subsidiaries/Export as an organizational revenue aggregate spanning US, EU, China and other business. It is not solely cefiderocol; a Fetroja/Fetcroja date cannot be assigned to the entire row.",
+          "value": "Regional revenue aggregate; no single date",
+          "note": "Shionogi's segment table (FY2026 Q2 supplement) reports Overseas subsidiaries/Export as a geographic aggregate across US, Europe, China and others, incl. but not limited to Fetroja/Fetcroja (cefiderocol); no single LOE date applies.",
           "src": "https://www.shionogi.com/content/dam/shionogi/global/investors/ir-library/presentation/2026/2q/E_2026.2Q_Supplement.pdf",
-          "note_zh": "未核实存在单一的区域独占期结束日期。公司2026年10月业绩补充材料“按分部划分的收入”将海外子公司/出口列为跨美国、欧盟、中国及其他业务的组织性收入汇总。它并非仅指cefiderocol;Fetroja/Fetcroja的日期不能适用于整行。"
+          "note_zh": "Shionogi 的分部表(FY2026 第二季度补充资料)把海外子公司/出口作为地区合计披露,覆盖美国、欧洲、中国等,包括但不限于 Fetroja/Fetcroja(cefiderocol);不存在单一的 LOE 日期。"
         }
       ]
     }

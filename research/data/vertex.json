@@ -87,7 +87,7 @@
       },
       "phase": "3",
       "ta": "Metabolic",
-      "origin": null,
+      "origin": "acquired",
       "next": null,
       "src": "https://www.vrtx.com/en-global/our-science/pipeline/"
     },
@@ -239,6 +239,10 @@
     [
       "Povetacicept PDUFA extension, November 30, 2026 (trade press)",
       "https://www.hcplive.com/view/fda-extends-povetacicept-review-in-iga-nephropathy-to-february-2027"
+    ],
+    [
+      "Vertex FY2024 Form 10-K: T1D program/zimislecel via Semma acquisition",
+      "https://www.sec.gov/Archives/edgar/data/875320/000087532025000053/vrtx-20241231.htm"
     ]
   ],
   "gaps": [
@@ -247,8 +251,9 @@
     "Povetacicept’s priority-review filing supersedes the Phase 3 label on the general pipeline page.",
     "No next milestone was verified for zimislecel; next is null. VX-407 2027 results timing is from the Q3 presentation. Early-2027 inaxaplin guidance maps to 2027H1.",
     "Suzetrigine’s unfiled Phase 3 neuropathic-pain expansion and same-indication geographic/pediatric expansions of approved products are excluded under the brief’s approved-asset rule.",
-    "Origins remain unverified for zimislecel, VX-993, VX-407 and VX-017. Historical 2024 acquisition/license sources and the 2025 VX-993 mechanism source predate June 2026; current stages and guidance use the November 2026 pipeline/results.",
+    "Historical 2024 acquisition/license sources and the 2025 VX-993 mechanism source predate June 2026; current stages and guidance use the November 2026 pipeline/results.",
     "Povetacicept is an engineered fusion protein mapped to other. VX-670 is an oligonucleotide-peptide conjugate mapped to other; the previous target text described modality rather than a molecular target, so target is null.",
-    "Vertex's November 25, 2026 PDUFA-extension release was bot-blocked (403) in curl and browser; the new February 28, 2027 date is cited from trade press."
+    "Vertex's November 25, 2026 PDUFA-extension release was bot-blocked (403) in curl and browser; the new February 28, 2027 date is cited from trade press.",
+    "Zimislecel origin set to acquired from the FY2024 Form 10-K (T1D program established via 2019 Semma acquisition; filing predates June 2026). Origins for VX-993, VX-407 and VX-017 remain unverified: company sources describe them as 'our' programmes but do not state discovery provenance."
   ]
 }

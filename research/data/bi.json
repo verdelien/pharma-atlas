@@ -258,6 +258,7 @@
     "BI 765423 origin is supported by a company-authored release hosted on idw; the company website was not reachable. No news-reported catalyst date is used.",
     "The November 9, 2026 Zealand/company release states global obesity regulatory submissions are being advanced, without a date; survodutide stays Phase 3 because acceptance of an application was not verified. Next is null for the other assets where no specific forward milestone was verified.",
     "Origin remains null for vicadrostat/empagliflozin and verducatib. Obrixtamig is the lead of the company-described in-house T-cell engager platform; that source is undated and only indexed text was readable.",
-    "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved."
+    "Validator limitation: research/check.py rejects null origins/phases even though BRIEF.md permits them. Unverified fields remain null rather than guessed; these validation findings are intentionally unresolved.",
+    "December 2026 origin pass: boehringer-ingelheim.com pages returned empty content to curl and the browser; vicadrostat/empagliflozin and verducatib origins remain null."
   ]
 }

@@ -79,7 +79,7 @@
       },
       "phase": "1",
       "ta": "Oncology",
-      "origin": null,
+      "origin": "acquired",
       "next": null,
       "src": "https://oncology-pipeline.serviermedical.us/early-stage-oncology.html"
     },
@@ -97,7 +97,7 @@
       },
       "phase": "1",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://servier.com/en/research-innovation/our-development-pipeline/"
     }
@@ -182,13 +182,21 @@
     [
       "IDEAYA NDA acceptance release, Nov 30, 2026",
       "https://ir.ideayabio.com/2026-11-30-IDEAYA-Biosciences-Announces-FDA-Acceptance-of-New-Drug-Application-for-Darovasertib-in-Combination-with-Crizotinib-for-Patients-with-Metastatic-Uveal-Melanoma"
+    ],
+    [
+      "Servier acquisition of BN104 from BioNova, May 23, 2025",
+      "https://servier.com/en/newsroom/acquire-precision-therapy-acute-leukemias-bionovapharmaceuticals/"
+    ],
+    [
+      "NeurologyLive, October 19, 2026: Servier says S230815 was developed by Servier scientists",
+      "https://neurologylive.com/view/first-in-human-trial-begins-antisense-oligonucleotide-kcnt1-related-epilepsy"
     ]
   ],
   "gaps": [
     "The most recent verified financial release covers 2024/25 and was published January 27, 2026, before June 2026; a later interim/annual release was not verified.",
     "The pipeline publishes early/late development totals, not a verified complete Phase 1/2/3/registration split; counts is null.",
     "S243249 and S230815 are Phase 1/2 trials, represented conservatively as phase 1 rather than assuming that Phase 2 portions have started. Regulator records corroborate their trial titles; dedicated company trial pages returned 403.",
-    "S243249 and S230815 origins were not verified; origin is null. ASO S230815 maps to other in the allowed modality vocabulary.",
+    "ASO S230815 maps to other in the allowed modality vocabulary. S243249 (BN104) is acquired per Servier's May 2025 asset purchase release (before June 2026). S230815 is internal per a Servier R&D head statement quoted by NeurologyLive (October 2026).",
     "Darovasertib is co-developed with IDEAYA; Servier holds regulatory/commercial rights outside the U.S. A rolling U.S. NDA submission had started, but no completed Servier-territory filing was verified.",
     "The April 23 Day One acquisition source predates June 2026; it establishes acquired provenance for Emi-Le and DAY301.",
     "Next milestone dates were not verified for selected assets; next is null. Unverified codes are null.",

@@ -10,7 +10,7 @@
     {
       "name": "generic semaglutide (regional registrations)",
       "code": null,
-      "modality": null,
+      "modality": "peptide",
       "target": null,
       "ind": {
         "en": "Type 2 diabetes; approved in Canada (July 2026), Brazil and South Africa (November 2026); further emerging-market registrations pending",
@@ -99,12 +99,20 @@
     [
       "Aspen release: generic semaglutide approvals in Brazil and South Africa (November 2026, reposted December 2)",
       "https://novuspressbulletin.co.za/blog/regulatory-approvals-for-aspen-s-generic-injectable-semaglutide-in-brazil-and-south-africa"
+    ],
+    [
+      "Aspen Canada: Health Canada approval of generic semaglutide (Jul 2026)",
+      "https://aspenpharma.ca/2026/07/21/aspen-pharmacare-canada-receives-health-canada-approval-for-a-generic-equivalent-of-ozempic/"
+    ],
+    [
+      "Generics Bulletin: Dr Reddy's API bottleneck for Aspen's Canadian semaglutide",
+      "https://insights.citeline.com/generics-bulletin/products/generics/glp-1s/dr-reddys-bottleneck-stalls-aspens-canadian-semaglutide-ambitions-I4RNLISBV5DOVDF6I7NGL7ACLE/"
     ]
   ],
   "gaps": [
     "No comprehensive asset-by-phase pipeline page found. FY2026 report/presentation landing pages returned 403; reachable company financial-results release used. Only two distinct development assets retained.",
     "Semaglutide: Brazil and South Africa approvals (Aspen release, November 2026) and Canada (July 2026) verified; the remaining pending markets are not named by Aspen, so the item stays 'reg' for further regional registrations. The JSE SENS PDF returned 403; the Aspen release text was read from the Novus press-bulletin repost.",
-    "No published phase totals located. Semaglutide modality, target, origin and next milestone remain unverified and null. Alimatravir target and modality follow MSD/ Merck descriptions; 2027 readouts follow its August 2026 guidance.",
+    "No published phase totals located. Semaglutide modality set to peptide (generic of Ozempic). Its target, origin and next milestone remain unverified and null; trade press reports its Canadian API comes from Dr Reddy's, so own development is not assumed. Alimatravir target and modality follow MSD/ Merck descriptions; 2027 readouts follow its August 2026 guidance.",
     "Viramal license announcement predates June 2026 and does not name assets/stages; excluded from items.",
     "The supplied checker rejects null phase/origin values although the research brief permits them; unsupported values are retained as null rather than invented to satisfy validation."
   ]

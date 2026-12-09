@@ -1,0 +1,202 @@
+{
+  "id": "eurofarma",
+  "asof": "2026-12",
+  "summary": {
+    "en": "Eurofarma does not publish an asset-level pipeline; its disclosed late-stage work is mostly incremental (new formulations and fixed-dose combinations of established drugs in Phase 3 trials it sponsors in Brazil) plus in-licensed or distributed innovative products such as Bavarian Nordic's chikungunya vaccine, now under Anvisa review. Growth from innovation relies heavily on partnerships (Novo Nordisk, SK Biopharmaceuticals, Eisai, Bavarian Nordic) rather than proprietary new molecules.",
+    "zh": "Eurofarma 不公布逐个资产的管线;已披露的后期项目以改良型为主(在巴西自主发起的 III 期试验中,对成熟药物开发新剂型和固定剂量复方),另有引进或代理的创新产品,例如正在接受 Anvisa 审评的 Bavarian Nordic 基孔肯雅疫苗。创新带来的增长主要依靠合作(Novo Nordisk、SK Biopharmaceuticals、Eisai、Bavarian Nordic),而不是自有新分子。"
+  },
+  "counts": null,
+  "items": [
+    {
+      "name": "CHIKV VLP chikungunya vaccine (Vimkunya)",
+      "code": "CHIKV VLP",
+      "modality": "vaccine",
+      "target": {
+        "en": "Chikungunya virus (virus-like particle, adjuvanted recombinant protein)",
+        "zh": "基孔肯雅病毒(病毒样颗粒,含佐剂重组蛋白)"
+      },
+      "ind": {
+        "en": "Prevention of chikungunya disease in people aged 12 and older (Brazil)",
+        "zh": "预防 12 岁及以上人群的基孔肯雅热(巴西)"
+      },
+      "phase": "reg",
+      "ta": "Vaccines",
+      "origin": "licensed",
+      "next": {
+        "en": "Possible Brazil launch after Anvisa approval (partner guidance at deal signing)",
+        "zh": "Anvisa 批准后可能在巴西上市(合作方在签约时给出的指引)",
+        "when": "2027H2"
+      },
+      "src": "https://www.bavarian-nordic.com/investor/news/news.aspx?news=7547"
+    },
+    {
+      "name": "N1087 (oral minoxidil)",
+      "code": "N1087",
+      "modality": "small molecule",
+      "target": null,
+      "ind": {
+        "en": "Female pattern hair loss (MINORA-WOMEN); also male androgenetic alopecia (MINORA-MEN)",
+        "zh": "女性型脱发(MINORA-WOMEN);另有男性雄激素性脱发(MINORA-MEN)"
+      },
+      "phase": "3",
+      "ta": "Other",
+      "origin": null,
+      "next": {
+        "en": "Primary completion of MINORA-WOMEN Phase 3 (ClinicalTrials.gov estimate); not yet recruiting",
+        "zh": "MINORA-WOMEN III 期主要完成日期(ClinicalTrials.gov 估计);尚未开始招募",
+        "when": "2028-07"
+      },
+      "src": "https://clinicaltrials.gov/study/NCT07303322"
+    },
+    {
+      "name": "EF190 / N0999 (cyproterone acetate 2 mg + ethinyl estradiol 0.02 mg)",
+      "code": "EF190",
+      "modality": "small molecule",
+      "target": {
+        "en": "Antiandrogenic progestogen plus low-dose estrogen",
+        "zh": "抗雄激素孕激素加低剂量雌激素"
+      },
+      "ind": {
+        "en": "Moderate acne vulgaris in women (PANDORA); also contraception (Phase 3, not yet recruiting)",
+        "zh": "女性中度寻常痤疮(PANDORA);另有避孕适应症(III 期,尚未开始招募)"
+      },
+      "phase": "3",
+      "ta": "Women's health",
+      "origin": null,
+      "next": {
+        "en": "Primary completion of PANDORA Phase 3 (ClinicalTrials.gov estimate)",
+        "zh": "PANDORA III 期主要完成日期(ClinicalTrials.gov 估计)",
+        "when": "2027-02"
+      },
+      "src": "https://clinicaltrials.gov/study/NCT06905210"
+    },
+    {
+      "name": "Fluticasone/formoterol/glycopyrronium triple inhaler",
+      "code": null,
+      "modality": "small molecule",
+      "target": {
+        "en": "Inhaled corticosteroid + LABA + LAMA fixed combination",
+        "zh": "吸入糖皮质激素 + LABA + LAMA 固定复方"
+      },
+      "ind": {
+        "en": "COPD (TRIPLAR, versus Trimbow)",
+        "zh": "COPD(TRIPLAR,对照 Trimbow)"
+      },
+      "phase": "3",
+      "ta": "Respiratory",
+      "origin": null,
+      "next": {
+        "en": "Primary completion of TRIPLAR Phase 3 (ClinicalTrials.gov estimate); not yet recruiting",
+        "zh": "TRIPLAR III 期主要完成日期(ClinicalTrials.gov 估计);尚未开始招募",
+        "when": "2028-08"
+      },
+      "src": "https://clinicaltrials.gov/study/NCT06234345"
+    },
+    {
+      "name": "N0728 (fixed-dose combination)",
+      "code": "N0728",
+      "modality": "small molecule",
+      "target": null,
+      "ind": {
+        "en": "Lower urinary tract symptoms with benign prostatic hyperplasia (BENIPRO, versus Vesomni)",
+        "zh": "良性前列腺增生伴下尿路症状(BENIPRO,对照 Vesomni)"
+      },
+      "phase": "3",
+      "ta": "Other",
+      "origin": null,
+      "next": {
+        "en": "Primary completion of BENIPRO Phase 3 (ClinicalTrials.gov estimate); not yet recruiting",
+        "zh": "BENIPRO III 期主要完成日期(ClinicalTrials.gov 估计);尚未开始招募",
+        "when": "2028-04"
+      },
+      "src": "https://clinicaltrials.gov/study/NCT06546735"
+    }
+  ],
+  "watch": [
+    {
+      "k": "catalyst",
+      "en": "Anvisa decision on the chikungunya vaccine: Eurofarma filed in June 2026; Bavarian Nordic had guided to a possible Brazil launch in the second half of 2027.",
+      "zh": "Anvisa 对基孔肯雅疫苗的决定:Eurofarma 于 2026 年 6 月递交申请;Bavarian Nordic 此前给出的指引是可能在 2027 年下半年于巴西上市。",
+      "src": "https://www.bavarian-nordic.com/investor/news/news.aspx?news=7547"
+    },
+    {
+      "k": "deal",
+      "en": "Recent innovative launches are partner products: XCOPRI (cenobamate, from a licensing partnership with SK Biopharmaceuticals, launched in Brazil in Q3 2026), DAYVIGO (lemborexant, commercialised for Eisai) and the Novo Nordisk semaglutide brands Poviztra and Extensior.",
+      "zh": "近期上市的创新产品都来自合作方:XCOPRI(cenobamate,来自与 SK Biopharmaceuticals 的授权合作,2026 年第三季度在巴西上市)、DAYVIGO(lemborexant,为 Eisai 商业化)以及 Novo Nordisk 的 semaglutide 品牌 Poviztra 和 Extensior。",
+      "src": "https://api.mziq.com/mzfilemanager/v2/d/e2099532-604d-434f-8c2f-7d67d77b3183/e7abd5b6-5dc4-51cb-84a1-3a4b73cad64b?origin=2"
+    },
+    {
+      "k": "concentration",
+      "en": "Brazil was 76% of 9M26 net revenue (R$9.6 billion total) and prescription drugs 60%; Brazilian retail growth was driven mainly by the semaglutide brands distributed for Novo Nordisk.",
+      "zh": "2026 年前 9 个月净收入共 96 亿雷亚尔,其中巴西占 76%,处方药占 60%;巴西零售渠道的增长主要来自为 Novo Nordisk 经销的 semaglutide 品牌。",
+      "src": "https://api.mziq.com/mzfilemanager/v2/d/e2099532-604d-434f-8c2f-7d67d77b3183/e7abd5b6-5dc4-51cb-84a1-3a4b73cad64b?origin=2"
+    },
+    {
+      "k": "balance",
+      "en": "Net debt/EBITDA was 2.73x at Q3 2026, 0.24x below end-2025; R&D spend (incl. capitalised) was R$554 million in 9M26, 5.8% of net revenue.",
+      "zh": "2026 年第三季度末净负债/EBITDA 为 2.73 倍,比 2025 年底低 0.24 倍;2026 年前 9 个月研发支出(含资本化)为 5.54 亿雷亚尔,占净收入的 5.8%。",
+      "src": "https://api.mziq.com/mzfilemanager/v2/d/e2099532-604d-434f-8c2f-7d67d77b3183/e7abd5b6-5dc4-51cb-84a1-3a4b73cad64b?origin=2"
+    },
+    {
+      "k": "deal",
+      "en": "The company says products from partnerships and licences represent more than 10% of total revenue and it seeks further in-licensing, co-development and M&A.",
+      "zh": "公司表示,来自合作和授权的产品占总收入的 10% 以上,并将继续寻求引进、合作开发和并购。",
+      "src": "https://eurofarma.com.br/novos-negocios-e-parcerias"
+    }
+  ],
+  "sources": [
+    [
+      "Eurofarma Q3 2026 / 9M26 results release (Portuguese)",
+      "https://api.mziq.com/mzfilemanager/v2/d/e2099532-604d-434f-8c2f-7d67d77b3183/e7abd5b6-5dc4-51cb-84a1-3a4b73cad64b?origin=2"
+    ],
+    [
+      "Eurofarma Q1 2026 results release (Portuguese)",
+      "https://api.mziq.com/mzfilemanager/v2/d/e2099532-604d-434f-8c2f-7d67d77b3183/73cced04-00ca-bb45-23fa-b96552b7409c?origin=2"
+    ],
+    [
+      "Eurofarma research and development page",
+      "https://eurofarma.com.br/research-and-development"
+    ],
+    [
+      "Eurofarma new business and partnerships page",
+      "https://eurofarma.com.br/novos-negocios-e-parcerias"
+    ],
+    [
+      "Bavarian Nordic: chikungunya vaccine submitted in Brazil, July 13, 2026",
+      "https://www.bavarian-nordic.com/investor/news/news.aspx?news=7547"
+    ],
+    [
+      "Bavarian Nordic: distribution agreement with Eurofarma, January 23, 2026",
+      "https://globenewswire.com/news-release/2026/01/23/3224417/0/en/Bavarian-Nordic-Signs-Distribution-Agreement-with-Eurofarma-to-Expand-Access-to-Chikungunya-Vaccine-in-Brazil.html"
+    ],
+    [
+      "Eurofarma press release: chikungunya vaccine submitted to Anvisa (Portuguese), July 2026",
+      "https://eurofarma.com.br/sala-de-imprensa/eurofarma-traz-ao-brasil-vacina-inovadora-contra-chikungunya"
+    ],
+    [
+      "Eurofarma/Eisai DAYVIGO alliance, August 17, 2026",
+      "https://eurofarma.com/press-room/eurofarma-announces-alliance-with-eisai-for-dayvigo"
+    ],
+    [
+      "Anvisa: XCOPRI (cenobamate) approval, March 2026",
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-novo-medicamento-para-epilepsia-1"
+    ],
+    [
+      "ClinicalTrials.gov: MINORA-MEN (N1087, male androgenetic alopecia)",
+      "https://clinicaltrials.gov/study/NCT07529977"
+    ],
+    [
+      "ClinicalTrials.gov: N0999 contraception Phase 3",
+      "https://clinicaltrials.gov/study/NCT07714616"
+    ]
+  ],
+  "gaps": [
+    "Eurofarma publishes no pipeline page, phase counts or named investigational products; items are reconstructed from ClinicalTrials.gov records it sponsors and partner releases, so counts is null and the list may miss undisclosed projects (including any 'radical innovation' new molecules the R&D page mentions without naming).",
+    "Per the Q1 2026 results release, Eurofarma reprioritised its pipeline and discontinued projects with lower economic attractiveness; which projects were dropped is not disclosed.",
+    "The Phase 3 programmes appear to be incremental reformulations/fixed-dose combinations of established drugs; origin (internal vs licensed) is not stated in the trial records and is left null.",
+    "Targets for N1087 and the components of N0728 are not disclosed in the sources reviewed and are left null.",
+    "All next-milestone dates for the Phase 3 trials are ClinicalTrials.gov primary-completion estimates, not company guidance; four of the five trials were 'not yet recruiting' as of December 2026.",
+    "The chikungunya vaccine is a distribution/regulatory partnership (Bavarian Nordic manufactures; Eurofarma holds exclusive Brazil rights and files); 'licensed' reflects that arrangement. The 2027H2 launch timing is from the January 2026 deal release and was not restated in the July 2026 submission release.",
+    "eurofarma.com.br blocks automated browsing (Cloudflare); its pages were read through a text extractor."
+  ]
+}

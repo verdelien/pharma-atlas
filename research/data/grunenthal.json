@@ -95,7 +95,7 @@
       },
       "phase": "1",
       "ta": "Neuroscience",
-      "origin": null,
+      "origin": "internal",
       "next": null,
       "src": "https://www.grunenthal.com/science/clinical-trial-transparency/data-clinical-trials"
     }
@@ -140,12 +140,16 @@
     [
       "NOP Phase 2 initiation and early-2028 results guidance, October 20, 2026",
       "https://www.grunenthal.com/press-room/press-releases/2026/phase-ii-trial-in-acute-pain-with-nociceptin-agonist"
+    ],
+    [
+      "Grünenthal proprietary NaV1.8 inhibitor Phase I release (Feb 2026)",
+      "https://prnewswire.com/news-releases/grunenthals-proprietary-nav-1-8-inhibitor-enters-clinical-development-302691460.html"
     ]
   ],
   "gaps": [
     "Latest financial release verified is March 2026, older than June 2026; no newer interim results verified.",
     "Counts by phase not published in reviewed sources.",
     "Pipeline narrative still describes planned Phase 2 starts; current company trial register establishes tegacorat and GRT7040 Phase 2 status.",
-    "Qutenza acquisition provenance uses a February 2025 company release, older than June 2026. GRT7041 origin, Qutenza/rexlemestrocel-L molecular targets and the exact modalities of GRT7040/GRT7041 remain unverified. GRT7040 timing is stated as early 2028; when retains the year without guessing a quarter. Other next dates remain unverified."
+    "Qutenza acquisition provenance uses a February 2025 company release, older than June 2026. Qutenza/rexlemestrocel-L molecular targets and the exact modalities of GRT7040/GRT7041 remain unverified (releases say only \"compound\"/\"orally administered\"). GRT7041 internal origin rests on Grünenthal’s February 2026 \"proprietary\" release, older than June 2026. GRT7040 timing is stated as early 2028; when retains the year without guessing a quarter. Other next dates remain unverified."
   ]
 }
